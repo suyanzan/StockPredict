@@ -1,134 +1,134 @@
 {
   "version": 1,
   "status": "ready",
-  "brief_date": "2026-11-28",
-  "generated_at": "2026-11-28T07:45:44+08:00",
+  "brief_date": "2026-11-29",
+  "generated_at": "2026-11-29T07:52:05+08:00",
   "articles": [
     {
-      "id": "tw-gdp-forecast-1328",
+      "id": "tw-stocks-preelection-week",
       "category": "economy",
-      "published_date": "2026-11-27",
-      "published_at": "2026-11-27T16:10:00+08:00",
+      "published_date": "2026-11-28",
+      "published_at": "2026-11-28T02:39:18+08:00",
       "title": {
-        "zh-TW": "主計總處上修今年經濟成長預估至13.28%，明年估6.51%",
-        "en": "DGBAS raises Taiwan's 2026 GDP growth forecast to 13.28%, sees 6.51% in 2027"
+        "zh-TW": "國安基金逾300億元進場台積電，台股選前週漲9.09%；法人選後看回歸基本面",
+        "en": "Stabilization fund buys over NT$30bn of TSMC as TAIEX gains 9.09% for the week; brokers eye fundamentals after vote"
       },
       "summary": {
-        "zh-TW": "主計總處11月27日公布最新預測，將今年經濟成長率上修2.23個百分點至13.28%，為近半世紀新高；明年預估6.51%。同時預估今年商品出口約9,386億美元、年增46.67%，明年約1.11兆美元，有望首度突破1兆美元。以上數字均為官方預估，尚非實績。",
-        "en": "Taiwan's statistics agency on Nov 27 lifted its 2026 growth forecast by 2.23 points to 13.28%, the highest in nearly half a century, and projected 6.51% for 2027. It also forecast 2026 goods exports of about US$938.6bn (+46.67%) and roughly US$1.11tn in 2027, which would be a first above US$1tn. These figures are official forecasts, not final results."
+        "zh-TW": "經濟日報報導，選前最後交易日11月27日國安基金買進台積電逾300億元，抵銷外資賣壓，加權指數收漲156點至39,308點，全週漲3,274點、9.09%。外資當日賣超296.2億元、連10日賣超；外資台指期淨空單增至107,503口創新高。11月29日另一篇報導中，五位投顧主管預期選後短多、回歸基本面，屬分析師看法。",
+        "en": "Economic Daily News said the stabilization fund bought over NT$30bn of TSMC on Nov 27, the last pre-election session, offsetting foreign selling. The TAIEX rose 156 points to 39,308, up 9.09% for the week. Foreigners sold NT$29.6bn, a 10th straight day, and net futures shorts hit a record 107,503. A Nov 29 piece said five brokerage analysts expect a short-term post-election rally — an opinion."
       },
       "impact": {
-        "zh-TW": "官方數據反映AI伺服器與零組件出口仍是台灣成長主軸；主計總處也列出美國出口管制、融資成本、AI應用進度及關稅為變數，高基期下明年預估能否實現仍待觀察。",
-        "en": "The forecast shows AI server and component exports remain Taiwan's main growth engine. DGBAS itself flags US export controls, financing costs, AI adoption pace and tariffs as risks, so next year's projection against a high base is not assured."
+        "zh-TW": "護盤資金與投信買盤支撐權值股，但外資現貨持續賣超且期貨空單創高，顯示多空分歧；選後走勢仍取決於11月營收、費半與匯率等因素，分析師上看4萬點僅為預估。",
+        "en": "Government-linked and fund buying is propping up heavyweights, but persistent foreign cash selling and record futures shorts show a split market. Post-election direction still hinges on November sales, the SOX and the NT dollar; the 40,000 target is only an analyst forecast."
+      },
+      "sources": [
+        {
+          "publisher": "經濟日報／聯合新聞網 UDN",
+          "url": "https://udn.com/news/story/7251/9906793"
+        },
+        {
+          "publisher": "經濟日報／聯合新聞網 UDN",
+          "url": "https://udn.com/news/story/7251/9908324"
+        }
+      ]
+    },
+    {
+      "id": "openai-countersues-apple",
+      "category": "ai",
+      "published_date": "2026-11-28",
+      "published_at": "2026-11-28T09:31:00+08:00",
+      "title": {
+        "zh-TW": "OpenAI反告蘋果竊取商業機密，控其向供應商施壓",
+        "en": "OpenAI countersues Apple over trade secrets, alleges pressure on suppliers"
+      },
+      "summary": {
+        "zh-TW": "中央社綜合外電報導，OpenAI於美國加州聯邦法院反告蘋果，指控蘋果回聘一名前員工取得其新裝置與硬體路線圖機密，並要求供應商列出OpenAI專案與人員，部分未具名供應商因此調整合作。OpenAI表示正開發可與蘋果競爭的AI個人裝置。蘋果否認指控，稱反訴意在轉移焦點。蘋果7月曾先控告OpenAI竊密。以上均為訴訟主張，尚未經法院認定。",
+        "en": "CNA, citing wires, said OpenAI countersued Apple in California federal court, alleging Apple rehired an ex-employee to get its device and hardware-roadmap secrets and pressed suppliers to list OpenAI projects, leading some unnamed suppliers to change dealings. OpenAI says it is building AI devices that could rival Apple's. Apple, which sued OpenAI in July, denies it. All are unproven claims."
+      },
+      "impact": {
+        "zh-TW": "AI硬體競爭延伸至供應鏈，共同服務蘋果與OpenAI的代工及零組件廠可能面臨客戶選邊壓力；起訴文件未點名任何供應商，對個別台廠影響屬推論。",
+        "en": "AI hardware rivalry is spilling into the supply chain, and contract makers serving both Apple and OpenAI may face pressure to choose sides. The filings name no suppliers, so any impact on specific Taiwanese firms is inference."
       },
       "sources": [
         {
           "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202611270148.aspx"
-        },
-        {
-          "publisher": "聯合新聞網 UDN",
-          "url": "https://udn.com/news/story/7240/9906532"
+          "url": "https://www.cna.com.tw/news/afe/202611280014.aspx"
         },
         {
           "publisher": "經濟日報（中央社稿）",
-          "url": "https://money.udn.com/money/story/10869/9906301"
+          "url": "https://money.udn.com/money/story/5599/9907103"
         }
       ]
     },
     {
-      "id": "us-remote-access-chip-rule",
-      "category": "ai",
-      "published_date": "2026-11-27",
-      "published_at": "2026-11-27T10:19:00+08:00",
-      "title": {
-        "zh-TW": "美國新規限制遠端存取先進晶片，傳Nvidia買家須排除中企租用",
-        "en": "US rule curbs remote access to advanced chips; Nvidia buyers reportedly must exclude Chinese renters"
-      },
-      "summary": {
-        "zh-TW": "中央社綜合CNBC報導，美國商務部產業安全局發布暫行最終規則限制遠端存取先進AI晶片。據匿名消息來源，新雲端業者若出租算力給中國企業，將無法購買Nvidia晶片，部分賣家正為原租給中企的GPU另尋買家。Nvidia與BIS未即時回應。",
-        "en": "Citing CNBC, CNA reported that the US Commerce Department's BIS issued an interim final rule restricting remote access to advanced AI chips. Anonymous sources said neoclouds renting compute to Chinese firms cannot buy Nvidia chips, and some sellers are seeking new buyers for affected GPUs. Nvidia and BIS did not immediately comment."
-      },
-      "impact": {
-        "zh-TW": "規範若嚴格執行，海外資料中心的客戶組成審查將更嚴，可能影響部分AI伺服器出貨節奏與去化；買家排除條件來自匿名消息，實際執行範圍仍待官方確認。",
-        "en": "If enforced strictly, customer vetting at overseas data centers tightens, which could affect some AI server shipment timing. The buyer conditions come from anonymous sources, so the actual enforcement scope awaits official confirmation."
-      },
-      "sources": [
-        {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/aopl/202611270034.aspx"
-        }
-      ]
-    },
-    {
-      "id": "china-industrial-profits-oct",
-      "category": "economy",
-      "published_date": "2026-11-27",
-      "published_at": "2026-11-27T11:48:00+08:00",
-      "title": {
-        "zh-TW": "中國10月工業利潤年增20.1%，電子業受AI算力需求帶動",
-        "en": "China's October industrial profits rise 20.1% as AI demand lifts electronics"
-      },
-      "summary": {
-        "zh-TW": "中國國家統計局公布，1至10月規模以上工業企業利潤年增16.0%，10月單月年增20.1%。電腦、通信及電子設備製造業利潤年增100%，拉動整體9.7個百分點；汽車製造業則年減26.0%。統計局將電子業成長歸因於AI算力需求。",
-        "en": "China's statistics bureau said above-scale industrial profits rose 16.0% y/y in January–October and 20.1% in October alone. Computer, communications and electronics manufacturing profits doubled, adding 9.7 points, while auto manufacturing fell 26.0%. The bureau attributed electronics gains to AI computing demand."
-      },
-      "impact": {
-        "zh-TW": "數據顯示AI相關電子製造的獲利動能跨區擴散，但成長集中於少數產業，汽車等傳統產業仍疲弱；外資、港澳台投資企業利潤僅增0.2%，對台廠的直接意涵有限。",
-        "en": "The data show AI-linked electronics profits spreading across regions, but gains are concentrated while autos and other traditional sectors stay weak. Profits at foreign and HK/Macau/Taiwan-invested firms rose only 0.2%, limiting direct read-through for Taiwanese firms."
-      },
-      "sources": [
-        {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/acn/202611270062.aspx"
-        }
-      ]
-    },
-    {
-      "id": "us-stocks-ai-rebound-1127",
+      "id": "tw-nuclear-referendum-passes",
       "category": "economy",
       "published_date": "2026-11-28",
-      "published_at": "2026-11-28T04:02:00+08:00",
+      "published_at": "2026-11-28T22:05:00+08:00",
       "title": {
-        "zh-TW": "AI股領漲科技股反彈，美股四大指數收紅、費半漲4.69%",
-        "en": "AI stocks lead tech rebound; US indexes close higher, SOX up 4.69%"
+        "zh-TW": "廢除非核家園公投初步計票通過，經濟部：核電依三原則審慎推動",
+        "en": "Referendum to scrap Taiwan's nuclear-free policy passes in preliminary count; ministry pledges cautious approach"
       },
       "summary": {
-        "zh-TW": "美股27日在動盪一週後收高，Micron、AMD與SanDisk等AI相關股大漲。道瓊上漲1.18%至50,774.94點，標普500漲1.60%至7,297.49點，那斯達克漲2.31%至24,129.50點，費城半導體指數漲4.69%至9,186.707點。",
-        "en": "After a volatile week, US stocks closed higher on Nov 27, led by AI-related names such as Micron, AMD and SanDisk. The Dow rose 1.18% to 50,774.94, the S&P 500 1.60% to 7,297.49, the Nasdaq 2.31% to 24,129.50, and the Philadelphia Semiconductor Index 4.69% to 9,186.707."
+        "zh-TW": "與九合一選舉同日舉行的第22案「廢除非核家園」公投，依中選會晚間7時39分統計，同意票5,044,088張、不同意票3,165,564張，同意票超過門檻5,000,959張，最終以中選會公告為準。經濟部表示尊重結果，將持續推動能源轉型並穩定供電，核電議題依核安無虞、核廢有解、社會共識三原則審慎推動。",
+        "en": "Referendum No. 22 to abolish the nuclear-free homeland policy, held with the Nov 28 local elections, drew 5,044,088 yes and 3,165,564 no votes as of 7:39 pm, clearing the 5,000,959 threshold; the final official tally governs. The economics ministry said it respects the result, will keep power stable, and will weigh nuclear issues on safety, waste solutions and social consensus."
       },
       "impact": {
-        "zh-TW": "費半大漲可能改善下週一台股半導體與記憶體族群的開盤氣氛，但這是單日跌深反彈；本週AI投資報酬疑慮與外資連續賣超台股的情況尚未改變。",
-        "en": "The SOX jump may improve sentiment for Taiwan's semiconductor and memory names at Monday's open, but it is a one-day rebound after steep losses; AI return worries and persistent foreign selling of Taiwan stocks have not changed."
+        "zh-TW": "結果為AI資料中心與半導體用電需求增加下的能源政策討論增添變數；經濟部未宣布具體重啟時程，核電能否及何時恢復運轉仍不確定，相關電力設備需求屬推論。",
+        "en": "The vote adds a new variable to energy policy as AI data centers and chipmaking lift power demand. The ministry announced no restart timeline, so whether and when nuclear output returns is uncertain; any boost to power-equipment demand is inference."
       },
       "sources": [
         {
           "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202611280006.aspx"
+          "url": "https://www.cna.com.tw/news/afe/202611280198.aspx"
         }
       ]
     },
     {
-      "id": "memory-cost-us-smartphones",
+      "id": "us-black-friday-online-sales",
       "category": "economy",
-      "published_date": "2026-11-27",
-      "published_at": null,
+      "published_date": "2026-11-29",
+      "published_at": "2026-11-29T01:04:00+08:00",
       "title": {
-        "zh-TW": "Counterpoint：記憶體漲價衝擊Android，iPhone美國市占升至57%",
-        "en": "Counterpoint: memory price rises hit Android; iPhone's US share climbs to 57%"
+        "zh-TW": "Adobe：美國黑色星期五網購年增11%至131億美元，實體店來客減2.2%",
+        "en": "Adobe: US Black Friday online sales rise 11% to $13.1bn; store visits fall 2.2%"
       },
       "summary": {
-        "zh-TW": "科技新報引述Counterpoint Research，美國第三季智慧型手機出貨年減9%，記憶體與零組件成本上升對利潤較薄的低階Android機種衝擊最大。Apple是唯一出貨未衰退的主要品牌，市占由50%升至57%；Motorola由12%降至8%。分析師預期記憶體成本將持續偏高。",
-        "en": "TechNews, citing Counterpoint Research, said US smartphone shipments fell 9% y/y in Q3 as higher memory and component costs hit thin-margin low-end Android models hardest. Apple was the only major brand without a decline, lifting share from 50% to 57%, while Motorola slipped from 12% to 8%. Analysts expect memory costs to stay elevated."
+        "zh-TW": "中央社綜合外電報導，Adobe Analytics數據顯示美國黑色星期五線上消費年增11%至131億美元，高於其先前約129億美元的預估，電子產品與遊戲為表現最強類別之一；PassBy數據顯示實體店來客數年減2.2%。Adobe預估網路星期一線上消費年增6.2%至151億美元，並稱來自AI聊天機器人的流量購買轉換率高出68%，屬公司數據與預估。",
+        "en": "CNA, citing wires, said Adobe Analytics data showed US Black Friday online spending rose 11% to $13.1bn, above its earlier ~$12.9bn estimate, with electronics and gaming among the strongest categories. PassBy data showed store visits down 2.2%. Adobe forecasts Cyber Monday online spending up 6.2% to $15.1bn and says AI chatbot traffic converts 68% better — company data and projections."
       },
       "impact": {
-        "zh-TW": "記憶體報價上漲有利供應端，但也壓抑終端需求與低階機種出貨；分析師對第四季銷售偏弱與成本續高的看法屬預估，需留意漲價對消費性電子需求的反噬。",
-        "en": "Higher memory prices favor suppliers but weigh on end demand and low-end device shipments. Analysts' views of weak Q4 sales and persistently high costs are forecasts; watch for demand destruction in consumer electronics."
+        "zh-TW": "線上消費優於預期顯示美國年終需求仍有韌性，電子與遊戲類別強勁對消費性電子供應鏈情緒偏正面；但實體客流下滑，且網路星期一數字仍為預估，整體假期銷售待後續數據確認。",
+        "en": "Better-than-expected online spending suggests resilient US holiday demand, and strength in electronics and gaming is mildly positive for consumer-electronics supply chains. But store traffic fell and Cyber Monday figures are still forecasts, so overall holiday sales await confirmation."
       },
       "sources": [
         {
-          "publisher": "科技新報 TechNews",
-          "url": "https://technews.tw/2026/11/27/q326-us-smartphone-market/"
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/aopl/202611290012.aspx"
+        }
+      ]
+    },
+    {
+      "id": "sp-france-outlook-negative",
+      "category": "economy",
+      "published_date": "2026-11-28",
+      "published_at": null,
+      "title": {
+        "zh-TW": "標普將法國主權信評展望下調至負面，維持A+評等",
+        "en": "S&P cuts France's sovereign outlook to negative, affirms A+ rating"
+      },
+      "summary": {
+        "zh-TW": "Investing.com轉載路透報導，標普全球於美國時間11月27日將法國信評展望由「穩定」調降為「負面」，同時確認A+/A-1評等。標普指出預算壓力升高、經濟成長疲弱，以及利息成本上升使赤字更難縮減。",
+        "en": "Investing.com, carrying a Reuters report, said S&P Global on Nov 27 (US time) revised France's outlook to negative from stable while affirming its A+/A-1 rating. S&P cited mounting budget pressure, weak growth and higher interest costs that make cutting the deficit harder."
+      },
+      "impact": {
+        "zh-TW": "展望轉負意味未來仍有降評可能，歐洲主權債利差與歐元區財政風險值得留意；對持有海外債券的台灣金融機構評價影響屬推論，程度取決於部位與避險。",
+        "en": "A negative outlook leaves room for a future downgrade, keeping euro-area sovereign spreads and fiscal risk in focus. Any effect on Taiwanese financial firms holding overseas bonds is inference and depends on their positions and hedging."
+      },
+      "sources": [
+        {
+          "publisher": "Investing.com（Reuters）",
+          "url": "https://www.investing.com/news/economy-news/sp-revises-france-outlook-to-negative-on-mounting-budget-pressures-weak-growth-5053881"
         }
       ]
     }
@@ -145,18 +145,17 @@
         "en": "Semiconductors"
       },
       "reason": {
-        "zh-TW": "主計總處上修成長主要依賴AI相關出口，費半單日大漲也牽動晶圓代工族群；台積電為台灣AI晶片製造核心，屬產業推論，報導未直接提及。",
-        "en": "DGBAS's upgrade rests on AI-related exports and the SOX surge affects foundry sentiment; TSMC is the core of Taiwan's AI chip manufacturing. Industry inference — not named in the reports."
+        "zh-TW": "報導直接指出國安基金選前買進台積電逾300億元，外資同日亦以台積電為主要賣超標的；法人並預期其11月營收維持高檔，屬預估。",
+        "en": "Reports say the stabilization fund bought over NT$30bn of TSMC before the vote while foreigners sold it heavily; analysts expect November sales to stay near records, which is a forecast."
       },
       "risk": {
-        "zh-TW": "美國出口管制擴大、AI投資報酬疑慮與外資持續賣超，可能壓抑評價。",
-        "en": "Wider US export controls, doubts over AI returns and persistent foreign selling could weigh on valuation."
+        "zh-TW": "外資持續賣超與期貨空單創高，護盤資金退場後股價波動可能放大；AI投資報酬疑慮仍在。",
+        "en": "Persistent foreign selling and record futures shorts could amplify swings once support buying fades; doubts over AI returns persist."
       },
       "article_ids": [
-        "tw-gdp-forecast-1328",
-        "us-stocks-ai-rebound-1127"
+        "tw-stocks-preelection-week"
       ],
-      "relationship": "industry_inference"
+      "relationship": "direct"
     },
     {
       "symbol": "2317.TW",
@@ -165,92 +164,90 @@
         "en": "Hon Hai Precision"
       },
       "sector": {
-        "zh-TW": "電子代工／AI伺服器",
-        "en": "EMS / AI servers"
+        "zh-TW": "電子代工",
+        "en": "EMS / contract manufacturing"
       },
       "reason": {
-        "zh-TW": "AI伺服器出口是官方預估出口創高的主要動能，而美國遠端存取新規可能改變海外資料中心客戶結構；鴻海為主要AI伺服器組裝廠，屬產業推論。",
-        "en": "AI server exports drive the record export forecast, while the US remote-access rule may reshape overseas data-center customers; Hon Hai is a major AI server assembler. Industry inference only."
+        "zh-TW": "OpenAI指控蘋果向供應商施壓，AI硬體競爭延伸至代工鏈；鴻海為蘋果主要組裝廠，美國網購電子類別亦強。屬產業推論，起訴文件未點名任何供應商。",
+        "en": "OpenAI alleges Apple pressed suppliers, extending AI hardware rivalry into the assembly chain; Hon Hai is a major Apple assembler, and US online electronics sales were strong. Industry inference — the filings name no suppliers."
       },
       "risk": {
-        "zh-TW": "出口管制執行細節不明、客戶審查趨嚴可能延後出貨，毛利率亦受組裝業競爭影響。",
-        "en": "Unclear enforcement details and stricter customer vetting may delay shipments; assembly competition pressures margins."
+        "zh-TW": "大客戶間法律衝突可能使接單更複雜；消費性電子需求與組裝毛利仍受競爭及成本壓力。",
+        "en": "Legal conflict between big customers could complicate orders; consumer demand and assembly margins face competition and cost pressure."
       },
       "article_ids": [
-        "tw-gdp-forecast-1328",
-        "us-remote-access-chip-rule"
+        "openai-countersues-apple",
+        "us-black-friday-online-sales"
       ],
       "relationship": "industry_inference"
     },
     {
-      "symbol": "2408.TW",
+      "symbol": "1519.TW",
       "name": {
-        "zh-TW": "南亞科",
-        "en": "Nanya Technology"
+        "zh-TW": "華城",
+        "en": "Fortune Electric"
       },
       "sector": {
-        "zh-TW": "記憶體",
-        "en": "Memory"
+        "zh-TW": "重電／電力設備",
+        "en": "Heavy electrical equipment"
       },
       "reason": {
-        "zh-TW": "Counterpoint指出記憶體成本上升，美股Micron與SanDisk領漲，反映記憶體報價題材受關注；南亞科為台灣DRAM廠，屬產業推論。",
-        "en": "Counterpoint cites rising memory costs, and Micron and SanDisk led the US rally, keeping memory pricing in focus; Nanya is a Taiwanese DRAM maker. Industry inference only."
+        "zh-TW": "廢除非核家園公投初步通過，經濟部強調強化供電與電網穩定，能源政策調整可能牽動電網與變壓器需求討論；華城為變壓器廠，屬產業推論，報導未提及。",
+        "en": "The nuclear referendum passed in a preliminary count and the ministry stresses grid stability, which may revive debate over grid and transformer demand; Fortune Electric makes transformers. Industry inference — not named in the report."
       },
       "risk": {
-        "zh-TW": "記憶體價格循環波動大，漲價抑制手機等終端需求可能反過來影響後續報價。",
-        "en": "Memory prices are highly cyclical, and price rises that dampen phone demand could later pressure pricing."
+        "zh-TW": "核電重啟時程與方式未定，政策落實可能延宕；重電股評價偏高，題材降溫時波動大。",
+        "en": "Nuclear restart timing and form are undecided and policy could stall; heavy-electrical stocks trade at rich valuations and swing when themes cool."
       },
       "article_ids": [
-        "memory-cost-us-smartphones",
-        "us-stocks-ai-rebound-1127"
+        "tw-nuclear-referendum-passes"
       ],
       "relationship": "industry_inference"
     },
     {
-      "symbol": "3711.TW",
+      "symbol": "2357.TW",
       "name": {
-        "zh-TW": "日月光投控",
-        "en": "ASE Technology"
+        "zh-TW": "華碩",
+        "en": "ASUS"
       },
       "sector": {
-        "zh-TW": "半導體封測",
-        "en": "Semiconductor packaging & testing"
+        "zh-TW": "電腦及週邊／品牌",
+        "en": "PCs & peripherals / brand"
       },
       "reason": {
-        "zh-TW": "AI晶片需求帶動台灣出口及中國電子業獲利，先進封裝與測試為AI晶片供應鏈關鍵環節；日月光投控為全球封測大廠，屬產業推論。",
-        "en": "AI chip demand lifts Taiwan's exports and China's electronics profits, and advanced packaging and testing are key AI supply-chain steps; ASE is a global leader. Industry inference only."
+        "zh-TW": "Adobe數據顯示美國黑色星期五電子產品與遊戲類別表現強勁，與消費性電腦及電競產品需求相關；華碩為電腦與電競品牌廠，屬產業推論，報導未提及。",
+        "en": "Adobe data show electronics and gaming were among the strongest US Black Friday categories, relevant to consumer PC and gaming demand; ASUS is a PC and gaming brand. Industry inference — not named in the report."
       },
       "risk": {
-        "zh-TW": "成熟製程與消費性電子需求偏弱，加上產能擴充的折舊壓力，可能抵銷AI相關成長。",
-        "en": "Weak mature-node and consumer demand plus depreciation from capacity expansion could offset AI-related growth."
+        "zh-TW": "折扣促銷可能壓縮品牌毛利，記憶體等零組件成本上升亦可能抑制需求；假期銷售數據仍待確認。",
+        "en": "Heavy discounting may squeeze brand margins, and rising memory and component costs could curb demand; holiday sales data are not final."
       },
       "article_ids": [
-        "tw-gdp-forecast-1328",
-        "china-industrial-profits-oct"
+        "us-black-friday-online-sales"
       ],
       "relationship": "industry_inference"
     },
     {
-      "symbol": "2308.TW",
+      "symbol": "2881.TW",
       "name": {
-        "zh-TW": "台達電",
-        "en": "Delta Electronics"
+        "zh-TW": "富邦金",
+        "en": "Fubon Financial"
       },
       "sector": {
-        "zh-TW": "電源／資料中心基礎設施",
-        "en": "Power / data-center infrastructure"
+        "zh-TW": "金融保險",
+        "en": "Financials / insurance"
       },
       "reason": {
-        "zh-TW": "主計總處指AI基礎設施與設備仍供不應求，資料中心電源與散熱屬相關設備；台達電為電源管理大廠，屬產業推論，報導未直接提及。",
-        "en": "DGBAS says AI infrastructure and equipment remain in short supply, which includes data-center power and cooling; Delta is a leading power-management firm. Industry inference — not named in the reports."
+        "zh-TW": "標普下調法國展望使歐洲主權債風險受關注，而壽險業持有大量海外債券；法人選後亦點名金融股。富邦金屬大型金控，屬產業推論，報導未提及。",
+        "en": "S&P's outlook cut on France puts European sovereign risk in focus, and Taiwanese life insurers hold large overseas bond books; analysts also named financials post-election. Fubon is a major financial group. Industry inference."
       },
       "risk": {
-        "zh-TW": "AI資本支出若因融資成本或監管趨嚴而放緩，資料中心相關訂單可能遞延；評價對AI題材敏感。",
-        "en": "If AI capex slows on financing costs or tighter regulation, data-center orders could be deferred; valuation is sensitive to AI sentiment."
+        "zh-TW": "海外債券評價、匯率避險成本與利率變動可能影響獲利；實際歐債曝險未於報導中揭露。",
+        "en": "Overseas bond valuations, FX hedging costs and rate moves could hit earnings; actual European sovereign exposure is not disclosed in the reports."
       },
       "article_ids": [
-        "tw-gdp-forecast-1328",
-        "us-remote-access-chip-rule"
+        "sp-france-outlook-negative",
+        "tw-stocks-preelection-week"
       ],
       "relationship": "industry_inference"
     }
