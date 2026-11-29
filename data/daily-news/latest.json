@@ -1,253 +1,247 @@
 {
   "version": 1,
   "status": "ready",
-  "brief_date": "2026-11-29",
-  "generated_at": "2026-11-29T07:52:05+08:00",
+  "brief_date": "2026-11-30",
+  "generated_at": "2026-11-30T07:50:37+08:00",
   "articles": [
     {
-      "id": "tw-stocks-preelection-week",
-      "category": "economy",
-      "published_date": "2026-11-28",
-      "published_at": "2026-11-28T02:39:18+08:00",
-      "title": {
-        "zh-TW": "國安基金逾300億元進場台積電，台股選前週漲9.09%；法人選後看回歸基本面",
-        "en": "Stabilization fund buys over NT$30bn of TSMC as TAIEX gains 9.09% for the week; brokers eye fundamentals after vote"
-      },
-      "summary": {
-        "zh-TW": "經濟日報報導，選前最後交易日11月27日國安基金買進台積電逾300億元，抵銷外資賣壓，加權指數收漲156點至39,308點，全週漲3,274點、9.09%。外資當日賣超296.2億元、連10日賣超；外資台指期淨空單增至107,503口創新高。11月29日另一篇報導中，五位投顧主管預期選後短多、回歸基本面，屬分析師看法。",
-        "en": "Economic Daily News said the stabilization fund bought over NT$30bn of TSMC on Nov 27, the last pre-election session, offsetting foreign selling. The TAIEX rose 156 points to 39,308, up 9.09% for the week. Foreigners sold NT$29.6bn, a 10th straight day, and net futures shorts hit a record 107,503. A Nov 29 piece said five brokerage analysts expect a short-term post-election rally — an opinion."
-      },
-      "impact": {
-        "zh-TW": "護盤資金與投信買盤支撐權值股，但外資現貨持續賣超且期貨空單創高，顯示多空分歧；選後走勢仍取決於11月營收、費半與匯率等因素，分析師上看4萬點僅為預估。",
-        "en": "Government-linked and fund buying is propping up heavyweights, but persistent foreign cash selling and record futures shorts show a split market. Post-election direction still hinges on November sales, the SOX and the NT dollar; the 40,000 target is only an analyst forecast."
-      },
-      "sources": [
-        {
-          "publisher": "經濟日報／聯合新聞網 UDN",
-          "url": "https://udn.com/news/story/7251/9906793"
-        },
-        {
-          "publisher": "經濟日報／聯合新聞網 UDN",
-          "url": "https://udn.com/news/story/7251/9908324"
-        }
-      ]
-    },
-    {
-      "id": "openai-countersues-apple",
+      "id": "spacex-google-compute",
       "category": "ai",
-      "published_date": "2026-11-28",
-      "published_at": "2026-11-28T09:31:00+08:00",
+      "published_date": "2026-11-29",
+      "published_at": "2026-11-29T23:29:00+08:00",
       "title": {
-        "zh-TW": "OpenAI反告蘋果竊取商業機密，控其向供應商施壓",
-        "en": "OpenAI countersues Apple over trade secrets, alleges pressure on suppliers"
+        "zh-TW": "馬斯克稱Google有意向SpaceX租用更多算力，雙方既有合約月付9.2億美元",
+        "en": "Musk says Google wants to rent more compute from SpaceX, on top of a $920m-a-month deal"
       },
       "summary": {
-        "zh-TW": "中央社綜合外電報導，OpenAI於美國加州聯邦法院反告蘋果，指控蘋果回聘一名前員工取得其新裝置與硬體路線圖機密，並要求供應商列出OpenAI專案與人員，部分未具名供應商因此調整合作。OpenAI表示正開發可與蘋果競爭的AI個人裝置。蘋果否認指控，稱反訴意在轉移焦點。蘋果7月曾先控告OpenAI竊密。以上均為訴訟主張，尚未經法院認定。",
-        "en": "CNA, citing wires, said OpenAI countersued Apple in California federal court, alleging Apple rehired an ex-employee to get its device and hardware-roadmap secrets and pressed suppliers to list OpenAI projects, leading some unnamed suppliers to change dealings. OpenAI says it is building AI devices that could rival Apple's. Apple, which sued OpenAI in July, denies it. All are unproven claims."
+        "zh-TW": "中央社綜合外電報導，SpaceX執行長馬斯克在X發文稱Google有興趣向SpaceX租用更多算力，未提供細節，Google未於報導中證實。路透先前報導，雙方合約涵蓋約11萬顆輝達GPU，期間2026年10月至2029年6月，每月9.2億美元；SpaceX文件顯示與Anthropic及Google算力合約合計逾700億美元。SpaceX本月另稱將投資逾740億美元興建德州與亞利桑那超級電腦，屬公司計畫。",
+        "en": "CNA, citing wires, said Elon Musk posted on X that Google wants to rent more SpaceX compute, without details or Google confirmation. Reuters earlier reported their deal covers about 110,000 Nvidia GPUs from Oct 2026 to Jun 2029 at $920m a month; filings put SpaceX's Anthropic and Google contracts above $70bn. SpaceX also plans over $74bn for Texas and Arizona supercomputers."
       },
       "impact": {
-        "zh-TW": "AI硬體競爭延伸至供應鏈，共同服務蘋果與OpenAI的代工及零組件廠可能面臨客戶選邊壓力；起訴文件未點名任何供應商，對個別台廠影響屬推論。",
-        "en": "AI hardware rivalry is spilling into the supply chain, and contract makers serving both Apple and OpenAI may face pressure to choose sides. The filings name no suppliers, so any impact on specific Taiwanese firms is inference."
+        "zh-TW": "雲端業者持續向外部租用GPU算力，顯示AI運算需求仍強；但追加租用僅為馬斯克說法，超級電腦屬未來計畫，對伺服器與晶片供應鏈的實際拉貨仍待訂單確認，屬推論。",
+        "en": "Cloud giants renting outside GPU capacity suggests AI compute demand is still strong. But extra rental is only Musk's claim and the supercomputers are plans, so any lift to server and chip suppliers awaits real orders — inference."
       },
       "sources": [
         {
           "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202611280014.aspx"
-        },
-        {
-          "publisher": "經濟日報（中央社稿）",
-          "url": "https://money.udn.com/money/story/5599/9907103"
+          "url": "https://www.cna.com.tw/news/aopl/202611290182.aspx"
         }
       ]
     },
     {
-      "id": "tw-nuclear-referendum-passes",
-      "category": "economy",
-      "published_date": "2026-11-28",
-      "published_at": "2026-11-28T22:05:00+08:00",
+      "id": "samsung-humanoid-ces",
+      "category": "ai",
+      "published_date": "2026-11-29",
+      "published_at": "2026-11-29T18:35:00+08:00",
       "title": {
-        "zh-TW": "廢除非核家園公投初步計票通過，經濟部：核電依三原則審慎推動",
-        "en": "Referendum to scrap Taiwan's nuclear-free policy passes in preliminary count; ministry pledges cautious approach"
+        "zh-TW": "路透：三星向董事會展示人形機器人原型，傳擬於1月CES發表",
+        "en": "Reuters: Samsung shows humanoid robot prototype to board, reportedly eyes January CES debut"
       },
       "summary": {
-        "zh-TW": "與九合一選舉同日舉行的第22案「廢除非核家園」公投，依中選會晚間7時39分統計，同意票5,044,088張、不同意票3,165,564張，同意票超過門檻5,000,959張，最終以中選會公告為準。經濟部表示尊重結果，將持續推動能源轉型並穩定供電，核電議題依核安無虞、核廢有解、社會共識三原則審慎推動。",
-        "en": "Referendum No. 22 to abolish the nuclear-free homeland policy, held with the Nov 28 local elections, drew 5,044,088 yes and 3,165,564 no votes as of 7:39 pm, clearing the 5,000,959 threshold; the final official tally governs. The economics ministry said it respects the result, will keep power stable, and will weigh nuclear issues on safety, waste solutions and social consensus."
+        "zh-TW": "中央社引述路透報導，知情人士稱三星26日在首爾機器人研究中心向董事會展示人形機器人原型，共同執行長盧泰文出席，展示重點為全身控制與手臂、手部抓取物品；三星據報計畫2027年1月於CES公開。三星7月成立機器人體驗部門，3月曾表示最遲2030年讓工廠由AI主導並導入人形機器人。消息來自知情人士，非三星正式宣布。",
+        "en": "CNA, citing Reuters sources, said Samsung showed a humanoid robot prototype to its board on Nov 26 at its Seoul robotics center, with co-CEO Roh Tae-moon present, focusing on whole-body control and grasping. Samsung reportedly plans a January 2027 CES unveiling. It set up a robotics unit in July and aims for AI-led factories by 2030. This is from sources, not a Samsung announcement."
       },
       "impact": {
-        "zh-TW": "結果為AI資料中心與半導體用電需求增加下的能源政策討論增添變數；經濟部未宣布具體重啟時程，核電能否及何時恢復運轉仍不確定，相關電力設備需求屬推論。",
-        "en": "The vote adds a new variable to energy policy as AI data centers and chipmaking lift power demand. The ministry announced no restart timeline, so whether and when nuclear output returns is uncertain; any boost to power-equipment demand is inference."
+        "zh-TW": "大型電子廠加入人形機器人競賽，與宇樹、特斯拉等競爭，可能帶動精密傳動、感測與控制零組件的關注；發表時程仍屬傳聞，商用量產時點未知，對台廠受惠屬產業推論。",
+        "en": "A major electronics group joining the humanoid race against Unitree and Tesla may draw attention to precision motion, sensing and control parts. The debut timing is still reported, mass production timing unknown, and any benefit to Taiwanese suppliers is inference."
       },
       "sources": [
         {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202611280198.aspx"
+          "publisher": "中央社 CNA（Reuters）",
+          "url": "https://www.cna.com.tw/news/ait/202611290153.aspx"
         }
       ]
     },
     {
-      "id": "us-black-friday-online-sales",
+      "id": "us-drone-tariff-taiwan",
       "category": "economy",
       "published_date": "2026-11-29",
-      "published_at": "2026-11-29T01:04:00+08:00",
+      "published_at": "2026-11-29T09:40:00+08:00",
       "title": {
-        "zh-TW": "Adobe：美國黑色星期五網購年增11%至131億美元，實體店來客減2.2%",
-        "en": "Adobe: US Black Friday online sales rise 11% to $13.1bn; store visits fall 2.2%"
+        "zh-TW": "美國公布無人機關稅，台灣列15%級距；業者：要進核心供應鏈",
+        "en": "US drone tariffs put Taiwan in 15% tier; makers aim for core supply-chain roles"
       },
       "summary": {
-        "zh-TW": "中央社綜合外電報導，Adobe Analytics數據顯示美國黑色星期五線上消費年增11%至131億美元，高於其先前約129億美元的預估，電子產品與遊戲為表現最強類別之一；PassBy數據顯示實體店來客數年減2.2%。Adobe預估網路星期一線上消費年增6.2%至151億美元，並稱來自AI聊天機器人的流量購買轉換率高出68%，屬公司數據與預估。",
-        "en": "CNA, citing wires, said Adobe Analytics data showed US Black Friday online spending rose 11% to $13.1bn, above its earlier ~$12.9bn estimate, with electronics and gaming among the strongest categories. PassBy data showed store visits down 2.2%. Adobe forecasts Cyber Monday online spending up 6.2% to $15.1bn and says AI chatbot traffic converts 68% better — company data and projections."
+        "zh-TW": "中央社報導，美國依232條款調查結果公布無人機關稅，台灣、日本、南韓、歐盟與瑞士為15%，越南25%至100.17%，中國50%至125.17%。碳基科技執行長游沛文表示低關稅只是入場券；漢翔稱需美國客戶實際下單才會考慮赴美生產。工研院與美國AUVSI簽署Green UAS授權協議，成為美國以外首家認證評估機構，漢翔規劃送驗首項產品。",
+        "en": "CNA said the US set drone tariffs after a Section 232 probe: 15% for Taiwan, Japan, South Korea, the EU and Switzerland; 25%-100.17% for Vietnam; 50%-125.17% for China. Carbon-Base Technology's CEO called the low rate only an entry ticket; AIDC said it would weigh US output only with real US orders. ITRI signed a Green UAS deal with AUVSI, the first accredited evaluator outside the US."
       },
       "impact": {
-        "zh-TW": "線上消費優於預期顯示美國年終需求仍有韌性，電子與遊戲類別強勁對消費性電子供應鏈情緒偏正面；但實體客流下滑，且網路星期一數字仍為預估，整體假期銷售待後續數據確認。",
-        "en": "Better-than-expected online spending suggests resilient US holiday demand, and strength in electronics and gaming is mildly positive for consumer-electronics supply chains. But store traffic fell and Cyber Monday figures are still forecasts, so overall holiday sales await confirmation."
+        "zh-TW": "台灣相較中國、越南取得關稅優勢，但日韓歐稅率相同，能否轉為穩定訂單取決於技術自主、供應鏈安全與量產交付；業界樂觀看法屬預期而非已實現成果。",
+        "en": "Taiwan gains a tariff edge over China and Vietnam, but Japan, Korea and Europe pay the same rate. Turning that into steady orders depends on technology, supply-chain security and scale; industry optimism is an expectation, not a result."
       },
       "sources": [
         {
           "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/aopl/202611290012.aspx"
+          "url": "https://www.cna.com.tw/news/afe/202611290032.aspx"
         }
       ]
     },
     {
-      "id": "sp-france-outlook-negative",
+      "id": "opec-2027-quota-talks",
       "category": "economy",
-      "published_date": "2026-11-28",
-      "published_at": null,
+      "published_date": "2026-11-29",
+      "published_at": "2026-11-29T14:46:00+08:00",
       "title": {
-        "zh-TW": "標普將法國主權信評展望下調至負面，維持A+評等",
-        "en": "S&P cuts France's sovereign outlook to negative, affirms A+ rating"
+        "zh-TW": "OPEC+將開線上會議訂2027年配額，產能評估分歧，外電預期維持現行目標",
+        "en": "OPEC+ to meet online on 2027 quotas amid capacity disputes; reports expect targets held"
       },
       "summary": {
-        "zh-TW": "Investing.com轉載路透報導，標普全球於美國時間11月27日將法國信評展望由「穩定」調降為「負面」，同時確認A+/A-1評等。標普指出預算壓力升高、經濟成長疲弱，以及利息成本上升使赤字更難縮減。",
-        "en": "Investing.com, carrying a Reuters report, said S&P Global on Nov 27 (US time) revised France's outlook to negative from stable while affirming its A+/A-1 rating. S&P cited mounting budget pressure, weak growth and higher interest costs that make cutting the deficit harder."
+        "zh-TW": "中央社引述法新社報導，OPEC+將召開線上會議討論2027年產量配額與基準產能，產能評估由顧問公司完成。經濟日報引述路透指出，伊拉克反對將伊朗產能估為每日490萬桶，哈薩克認為自身產能遭低估。彭博引述未具名消息稱可能維持現行配額、1月不調整；Rystad估明年全球供給過剩約每日500萬桶。截至報導時尚無會議結果。",
+        "en": "CNA, citing AFP, said OPEC+ will meet online on 2027 quotas and baseline capacity, set by a consultancy assessment. Economic Daily, citing Reuters, said Iraq disputes a 4.9m bpd estimate for Iran and Kazakhstan says its capacity is undervalued. Bloomberg sources said current quotas may hold with no January change; Rystad sees a ~5m bpd surplus next year. No outcome was reported yet."
       },
       "impact": {
-        "zh-TW": "展望轉負意味未來仍有降評可能，歐洲主權債利差與歐元區財政風險值得留意；對持有海外債券的台灣金融機構評價影響屬推論，程度取決於部位與避險。",
-        "en": "A negative outlook leaves room for a future downgrade, keeping euro-area sovereign spreads and fiscal risk in focus. Any effect on Taiwanese financial firms holding overseas bonds is inference and depends on their positions and hedging."
+        "zh-TW": "若維持配額而供給過剩擴大，油價可能承壓，有利降低企業原料與運輸成本，但不利煉油與上游利差；會議結果尚未公布，以上均為情境推論，中東衝突仍是變數。",
+        "en": "If quotas hold while the surplus widens, oil prices could stay under pressure, easing input and freight costs but squeezing refiners and upstream margins. No outcome is out yet, so this is scenario inference; Middle East conflict remains a wildcard."
       },
       "sources": [
         {
-          "publisher": "Investing.com（Reuters）",
-          "url": "https://www.investing.com/news/economy-news/sp-revises-france-outlook-to-negative-on-mounting-budget-pressures-weak-growth-5053881"
+          "publisher": "中央社 CNA（AFP）",
+          "url": "https://www.cna.com.tw/news/afe/202611290098.aspx"
+        },
+        {
+          "publisher": "經濟日報／聯合新聞網 UDN",
+          "url": "https://udn.com/news/story/6811/9906753"
+        }
+      ]
+    },
+    {
+      "id": "fed-december-hike-priced",
+      "category": "economy",
+      "published_date": "2026-11-27",
+      "published_at": null,
+      "title": {
+        "zh-TW": "Fed進入緘默期，FedWatch顯示12月升息一碼機率逾99%",
+        "en": "Fed enters blackout as FedWatch shows over 99% odds of a December quarter-point hike"
+      },
+      "summary": {
+        "zh-TW": "Investing.com分析文章引述CME FedWatch，11月27日盤前市場預期12月9日升息一碼至4.00%–4.25%的機率達99.2%，Fed自11月28日進入會前緘默期。截至10月核心PCE年增3.3%，高於預期3.2%，為2023年11月以來最快。市場對1月再升息的機率約六成；作者認為12月4日非農就業報告將左右1月預期，屬個人看法。",
+        "en": "An Investing.com analysis citing CME FedWatch said markets on Nov 27 priced a 99.2% chance of a quarter-point hike on Dec 9 to 4.00%-4.25%, with the Fed's blackout starting Nov 28. Core PCE rose 3.3% y/y in October, above the 3.2% forecast and the fastest since Nov 2023. Odds of another hike by January were about 60%; the author says the Dec 4 jobs report will shape that — an opinion."
+      },
+      "impact": {
+        "zh-TW": "升息已大致反映於價格，市場焦點轉向1月指引與就業、通膨數據；利率走高可能壓抑高評價科技股並影響金融業債券評價與利差，升息與否仍待12月會議決定。",
+        "en": "With a hike largely priced in, focus shifts to January guidance and jobs and inflation data. Higher rates could weigh on richly valued tech and affect financials' bond valuations and spreads; the decision still rests with the December meeting."
+      },
+      "sources": [
+        {
+          "publisher": "Investing.com（Steven Tecson 分析）",
+          "url": "https://www.investing.com/analysis/feds-december-rate-hike-is-priced-in-but-january-remains-uncertain-200692473"
         }
       ]
     }
   ],
   "watchlist": [
     {
-      "symbol": "2330.TW",
+      "symbol": "2382.TW",
       "name": {
-        "zh-TW": "台積電",
-        "en": "TSMC"
+        "zh-TW": "廣達",
+        "en": "Quanta Computer"
       },
       "sector": {
-        "zh-TW": "半導體",
-        "en": "Semiconductors"
+        "zh-TW": "電腦及週邊／AI伺服器",
+        "en": "Computers / AI servers"
       },
       "reason": {
-        "zh-TW": "報導直接指出國安基金選前買進台積電逾300億元，外資同日亦以台積電為主要賣超標的；法人並預期其11月營收維持高檔，屬預估。",
-        "en": "Reports say the stabilization fund bought over NT$30bn of TSMC before the vote while foreigners sold it heavily; analysts expect November sales to stay near records, which is a forecast."
+        "zh-TW": "SpaceX與Google的GPU算力合約及SpaceX超級電腦投資計畫，反映AI運算基礎設施需求；廣達為AI伺服器主要代工廠。屬產業推論，報導未提及廣達。",
+        "en": "SpaceX's GPU compute deal with Google and its supercomputer plans reflect demand for AI infrastructure; Quanta is a major AI server maker. Industry inference — Quanta is not named in the report."
       },
       "risk": {
-        "zh-TW": "外資持續賣超與期貨空單創高，護盤資金退場後股價波動可能放大；AI投資報酬疑慮仍在。",
-        "en": "Persistent foreign selling and record futures shorts could amplify swings once support buying fades; doubts over AI returns persist."
+        "zh-TW": "追加租用僅為馬斯克說法，超級電腦屬未來計畫；AI投資報酬疑慮與零組件成本可能壓抑伺服器出貨與毛利。",
+        "en": "Extra rental is only Musk's claim and supercomputers are plans; doubts over AI returns and component costs could curb server shipments and margins."
       },
       "article_ids": [
-        "tw-stocks-preelection-week"
+        "spacex-google-compute"
+      ],
+      "relationship": "industry_inference"
+    },
+    {
+      "symbol": "2049.TW",
+      "name": {
+        "zh-TW": "上銀",
+        "en": "HIWIN Technologies"
+      },
+      "sector": {
+        "zh-TW": "電機機械／傳動元件",
+        "en": "Machinery / motion control"
+      },
+      "reason": {
+        "zh-TW": "三星傳將發表人形機器人，報導強調全身控制與手部靈巧度，涉及精密傳動與致動元件；上銀生產線性滑軌、滾珠螺桿等傳動元件。屬產業推論，報導未提及上銀。",
+        "en": "Samsung reportedly plans a humanoid robot debut focused on whole-body control and hand dexterity, which relies on precision motion parts; HIWIN makes linear guides and ball screws. Industry inference — not named."
+      },
+      "risk": {
+        "zh-TW": "三星發表時程仍屬傳聞，人形機器人量產時點不明；工具機與自動化景氣循環及中國競爭可能壓抑營運。",
+        "en": "Samsung's debut is still reported and humanoid mass production timing is unclear; machinery cycles and Chinese competition could weigh on results."
+      },
+      "article_ids": [
+        "samsung-humanoid-ces"
+      ],
+      "relationship": "industry_inference"
+    },
+    {
+      "symbol": "2634.TW",
+      "name": {
+        "zh-TW": "漢翔",
+        "en": "AIDC"
+      },
+      "sector": {
+        "zh-TW": "航太／無人機",
+        "en": "Aerospace / drones"
+      },
+      "reason": {
+        "zh-TW": "報導直接引述漢翔表示需美國客戶實際下單才考慮赴美生產，並規劃送驗首項無人機產品至工研院Green UAS評估；台灣列美國無人機關稅15%級距。",
+        "en": "The report directly quotes AIDC saying it would weigh US production only with real US orders, and that it plans to submit its first drone for ITRI's Green UAS evaluation; Taiwan is in the 15% US drone tariff tier."
+      },
+      "risk": {
+        "zh-TW": "關稅優勢未必轉為訂單，日韓歐稅率相同；赴美設廠有人力與成本風險，國防採購時程具政策不確定性。",
+        "en": "Tariff edge may not become orders as Japan, Korea and Europe pay the same; US plants carry labor and cost risks, and defense procurement timing is policy-driven."
+      },
+      "article_ids": [
+        "us-drone-tariff-taiwan"
       ],
       "relationship": "direct"
     },
     {
-      "symbol": "2317.TW",
+      "symbol": "6505.TW",
       "name": {
-        "zh-TW": "鴻海",
-        "en": "Hon Hai Precision"
+        "zh-TW": "台塑化",
+        "en": "Formosa Petrochemical"
       },
       "sector": {
-        "zh-TW": "電子代工",
-        "en": "EMS / contract manufacturing"
+        "zh-TW": "油電燃氣／煉油",
+        "en": "Oil & gas / refining"
       },
       "reason": {
-        "zh-TW": "OpenAI指控蘋果向供應商施壓，AI硬體競爭延伸至代工鏈；鴻海為蘋果主要組裝廠，美國網購電子類別亦強。屬產業推論，起訴文件未點名任何供應商。",
-        "en": "OpenAI alleges Apple pressed suppliers, extending AI hardware rivalry into the assembly chain; Hon Hai is a major Apple assembler, and US online electronics sales were strong. Industry inference — the filings name no suppliers."
+        "zh-TW": "OPEC+將決定2027年配額，外電預期維持現行目標，Rystad估明年供給過剩；油價走向牽動煉油原料成本與庫存評價。台塑化為台灣主要煉油廠，屬產業推論，報導未提及。",
+        "en": "OPEC+ is set to decide 2027 quotas, with reports expecting targets held and Rystad seeing a surplus; oil prices affect refiners' feedstock costs and inventory values. Formosa Petrochemical is a major Taiwan refiner. Industry inference."
       },
       "risk": {
-        "zh-TW": "大客戶間法律衝突可能使接單更複雜；消費性電子需求與組裝毛利仍受競爭及成本壓力。",
-        "en": "Legal conflict between big customers could complicate orders; consumer demand and assembly margins face competition and cost pressure."
+        "zh-TW": "會議結果未定，中東衝突可能使油價急漲急跌造成庫存損益；煉油利差與石化需求疲弱仍是壓力。",
+        "en": "The outcome is pending and Middle East conflict could swing oil prices and inventory gains or losses; weak refining spreads and petrochemical demand remain pressures."
       },
       "article_ids": [
-        "openai-countersues-apple",
-        "us-black-friday-online-sales"
+        "opec-2027-quota-talks"
       ],
       "relationship": "industry_inference"
     },
     {
-      "symbol": "1519.TW",
+      "symbol": "2882.TW",
       "name": {
-        "zh-TW": "華城",
-        "en": "Fortune Electric"
-      },
-      "sector": {
-        "zh-TW": "重電／電力設備",
-        "en": "Heavy electrical equipment"
-      },
-      "reason": {
-        "zh-TW": "廢除非核家園公投初步通過，經濟部強調強化供電與電網穩定，能源政策調整可能牽動電網與變壓器需求討論；華城為變壓器廠，屬產業推論，報導未提及。",
-        "en": "The nuclear referendum passed in a preliminary count and the ministry stresses grid stability, which may revive debate over grid and transformer demand; Fortune Electric makes transformers. Industry inference — not named in the report."
-      },
-      "risk": {
-        "zh-TW": "核電重啟時程與方式未定，政策落實可能延宕；重電股評價偏高，題材降溫時波動大。",
-        "en": "Nuclear restart timing and form are undecided and policy could stall; heavy-electrical stocks trade at rich valuations and swing when themes cool."
-      },
-      "article_ids": [
-        "tw-nuclear-referendum-passes"
-      ],
-      "relationship": "industry_inference"
-    },
-    {
-      "symbol": "2357.TW",
-      "name": {
-        "zh-TW": "華碩",
-        "en": "ASUS"
-      },
-      "sector": {
-        "zh-TW": "電腦及週邊／品牌",
-        "en": "PCs & peripherals / brand"
-      },
-      "reason": {
-        "zh-TW": "Adobe數據顯示美國黑色星期五電子產品與遊戲類別表現強勁，與消費性電腦及電競產品需求相關；華碩為電腦與電競品牌廠，屬產業推論，報導未提及。",
-        "en": "Adobe data show electronics and gaming were among the strongest US Black Friday categories, relevant to consumer PC and gaming demand; ASUS is a PC and gaming brand. Industry inference — not named in the report."
-      },
-      "risk": {
-        "zh-TW": "折扣促銷可能壓縮品牌毛利，記憶體等零組件成本上升亦可能抑制需求；假期銷售數據仍待確認。",
-        "en": "Heavy discounting may squeeze brand margins, and rising memory and component costs could curb demand; holiday sales data are not final."
-      },
-      "article_ids": [
-        "us-black-friday-online-sales"
-      ],
-      "relationship": "industry_inference"
-    },
-    {
-      "symbol": "2881.TW",
-      "name": {
-        "zh-TW": "富邦金",
-        "en": "Fubon Financial"
+        "zh-TW": "國泰金",
+        "en": "Cathay Financial"
       },
       "sector": {
         "zh-TW": "金融保險",
         "en": "Financials / insurance"
       },
       "reason": {
-        "zh-TW": "標普下調法國展望使歐洲主權債風險受關注，而壽險業持有大量海外債券；法人選後亦點名金融股。富邦金屬大型金控，屬產業推論，報導未提及。",
-        "en": "S&P's outlook cut on France puts European sovereign risk in focus, and Taiwanese life insurers hold large overseas bond books; analysts also named financials post-election. Fubon is a major financial group. Industry inference."
+        "zh-TW": "市場幾乎完全預期Fed 12月升息，核心PCE高於預期，美債殖利率變動影響壽險海外債券評價與再投資收益；國泰金為大型金控。屬產業推論，報導未提及。",
+        "en": "Markets almost fully price a December Fed hike after hotter core PCE, and US yield moves affect life insurers' overseas bond valuations and reinvestment yields; Cathay is a major financial group. Industry inference — not named."
       },
       "risk": {
-        "zh-TW": "海外債券評價、匯率避險成本與利率變動可能影響獲利；實際歐債曝險未於報導中揭露。",
-        "en": "Overseas bond valuations, FX hedging costs and rate moves could hit earnings; actual European sovereign exposure is not disclosed in the reports."
+        "zh-TW": "利率與匯率波動可能影響債券評價與避險成本；1月是否再升息仍不確定，實際曝險未於報導揭露。",
+        "en": "Rate and FX swings could hit bond valuations and hedging costs; a January hike is uncertain and actual exposure is not disclosed in the report."
       },
       "article_ids": [
-        "sp-france-outlook-negative",
-        "tw-stocks-preelection-week"
+        "fed-december-hike-priced"
       ],
       "relationship": "industry_inference"
     }
