@@ -368,12 +368,14 @@ def scoreboard_health():
 
 
 def captured_close(symbol, now):
-    """Today's session if an earlier close tick already archived its close, else None."""
-    from stockpredict.calendar import is_session
+    """Latest published session if an earlier tick already archived its close, else None.
 
-    day = now.astimezone(ZoneInfo("Asia/Taipei")).date()
-    if not is_session(day) or now < available_at(day):
-        return None
+    Scheduled GitHub runs can start hours late (the 21:30 tick ran after
+    midnight on 2026-12-01), so the session is not necessarily today's date.
+    """
+    from stockpredict.calendar import latest_published
+
+    day = latest_published(now)
     with connect() as connection:
         row = connection.execute(
             "SELECT 1 FROM sp_actual_closes WHERE symbol=%s AND session_date=%s",

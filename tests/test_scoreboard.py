@@ -352,6 +352,11 @@ def test_later_close_tick_outage_is_not_a_failure_once_close_is_archived(databas
     assert collection_failures(checks.values()) == ["2308.TW"]
     alerts = health_alerts([], {"checked_at": clock["now"], "details": list(checks.values())}, None)
     assert [a["symbol"] for a in alerts if a["code"] == "source_unavailable"] == ["2308.TW"]
+    # 12/01 incident: GitHub started the 21:30 tick after midnight, on the next calendar day.
+    clock["now"] = datetime.fromisoformat("2026-10-31T04:26:00+08:00")
+    late = {c["symbol"]: c for c in score.run_job(phase="close")}
+    assert all(late[s]["session_date"] == "2026-10-30" for s in archived)
+    assert collection_failures(late.values()) == ["2308.TW"]
     # Pre-open forecasts are untouched by the close phase.
     clock["now"] = datetime.fromisoformat("2026-10-30T08:30:00+08:00")
     assert all(c["status"] == "unavailable" for c in score.run_job(phase="preopen"))
