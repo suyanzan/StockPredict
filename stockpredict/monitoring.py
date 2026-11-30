@@ -137,6 +137,14 @@ def collection_failures(checks):
     ]
 
 
+def alerts_failed(alerts):
+    """Shared by the GitHub monitor and the Render cron monitor tick."""
+    return any(
+        a["severity"] == "critical" or a["code"] in ("no_checks", "actual_close_missing")
+        for a in alerts
+    )
+
+
 def poll(url):
     """Used by an independent Actions job, so a missing writer can still be detected."""
     import json
@@ -160,10 +168,7 @@ if __name__ == "__main__":
     try:
         alerts = poll(args.url)
         print(json.dumps(alerts, ensure_ascii=False))
-        failed = any(
-            a["severity"] == "critical" or a["code"] in ("no_checks", "actual_close_missing")
-            for a in alerts
-        )
+        failed = alerts_failed(alerts)
         if failed:
             print(
                 "::error::Scoreboard collection or closing-price deadline missed; inspect dashboard"
