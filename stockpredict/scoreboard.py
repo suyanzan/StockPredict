@@ -367,6 +367,21 @@ def scoreboard_health():
         return JSONResponse(status_code=503, content={"reason": "scoreboard_storage_unavailable"})
 
 
+def captured_close(symbol, now):
+    """Today's session if an earlier close tick already archived its close, else None."""
+    from stockpredict.calendar import is_session
+
+    day = now.astimezone(ZoneInfo("Asia/Taipei")).date()
+    if not is_session(day) or now < available_at(day):
+        return None
+    with connect() as connection:
+        row = connection.execute(
+            "SELECT 1 FROM sp_actual_closes WHERE symbol=%s AND session_date=%s",
+            (symbol, day),
+        ).fetchone()
+    return day if row else None
+
+
 def run_job(*, phase="all"):
     """Run periodically; source failures are recorded without substituting older sessions."""
     if phase not in {"all", "preopen", "close"}:
@@ -440,12 +455,35 @@ def run_job(*, phase="all"):
             checks.append(details)
         except Exception as exc:
             # Do not expose DSNs or provider payloads in diagnostics.
+            reason = getattr(exc, "code", "source_unavailable")
+            now = datetime.now(timezone.utc)
+            captured = None
+            if phase == "close":
+                # Later close ticks only re-confirm; a provider outage after the
+                # session's close is archived is not a collection failure.
+                try:
+                    captured = captured_close(symbol, now)
+                except Exception:
+                    captured = None
+            if captured:
+                checks.append(
+                    {
+                        "symbol": symbol,
+                        "checked_at": now.isoformat(),
+                        "session_date": str(captured),
+                        "expected_session_date": str(captured),
+                        "status": "current",
+                        "reason": None,
+                        "retry_error": reason,
+                    }
+                )
+                continue
             checks.append(
                 {
                     "symbol": symbol,
-                    "checked_at": datetime.now(timezone.utc).isoformat(),
+                    "checked_at": now.isoformat(),
                     "status": "unavailable",
-                    "reason": getattr(exc, "code", "source_unavailable"),
+                    "reason": reason,
                 }
             )
     for check in checks:
