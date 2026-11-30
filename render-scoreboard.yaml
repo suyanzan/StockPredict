@@ -6,9 +6,10 @@ services:
     plan: starter
     dockerfilePath: ./Dockerfile
     dockerContext: .
-    # UTC. Router skips :10/:50 afternoon intersections without network requests.
-    # Taipei: 08:10/08:30/08:50 preopen; 15:30/17:30/21:30 closes.
-    schedule: "10,30,50 0,7,9,13 * * 1-5"
+    # UTC. Router skips unused intersections without network requests.
+    # Taipei: 08:10/08:30/08:50 preopen; 15:30/17:30/21:30 closes;
+    # 09:50/17:50 health check (exits 1 on alerts; GitHub monitor stays as backup).
+    schedule: "10,30,50 0,1,7,9,13 * * 1-5"
     dockerCommand: python -m stockpredict.scheduled_collection
     autoDeploy: false
     envVars:

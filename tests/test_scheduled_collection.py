@@ -15,7 +15,40 @@ def test_preopen_ticks(minute):
 def test_afternoon_intersections(hour):
     for minute in (10, 30, 50):
         now = datetime.fromisoformat(f"2026-11-11T{hour:02}:{minute}:00+00:00")
-        assert scheduled_phase(now) == ("close" if minute == 30 else None)
+        expected = "close" if minute == 30 else None
+        if hour == 9 and minute == 50:
+            expected = "monitor"  # Taipei 17:50, after the 17:30 close retry
+        assert scheduled_phase(now) == expected
+
+
+def test_monitor_ticks_follow_preopen_grace_and_close_retry():
+    # UTC 01:xx is Taipei 09:xx; only 09:50 is after the 08:50 slot's 45-minute grace.
+    for minute, expected in ((10, None), (30, None), (50, "monitor")):
+        now = datetime.fromisoformat(f"2026-11-11T01:{minute}:00+00:00")
+        assert scheduled_phase(now) == expected
+    assert scheduled_phase(datetime.fromisoformat("2026-11-11T09:52:00+00:00")) == "monitor"
+    assert scheduled_phase(datetime.fromisoformat("2026-11-14T01:50:00+00:00")) is None
+
+
+@pytest.mark.parametrize(
+    ("report", "code"),
+    [
+        ({"status": "ready", "alerts": []}, 0),
+        ({"status": "ready", "alerts": [{"code": "x", "severity": "warning"}]}, 0),
+        ({"status": "ready", "alerts": [{"code": "no_checks", "severity": "warning"}]}, 1),
+        ({"status": "ready", "alerts": [{"code": "source_x", "severity": "critical"}]}, 1),
+        ("storage-unavailable-response", 1),
+    ],
+)
+def test_monitor_tick_reads_health_without_collecting(monkeypatch, report, code):
+    from stockpredict import scheduled_collection, scoreboard
+
+    monkeypatch.setattr(scheduled_collection, "scheduled_phase", lambda now: "monitor")
+    monkeypatch.setattr(scoreboard, "scoreboard_health", lambda: report)
+    monkeypatch.setattr(
+        scoreboard, "run_job", lambda **kw: pytest.fail("A monitor tick must not collect")
+    )
+    assert scheduled_collection.main() == code
 
 
 def test_weekend_holiday_and_late_tick_do_not_capture():

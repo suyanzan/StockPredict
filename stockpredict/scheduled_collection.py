@@ -15,7 +15,30 @@ def scheduled_phase(now):
         return "preopen"
     if local.hour in (15, 17, 21) and 30 <= local.minute < 50:
         return "close"
+    # 09:50 follows the 08:50 pre-open grace (09:35); 17:50 follows the 17:30
+    # close retry. The GitHub monitor stays as an off-Render backup.
+    if local.hour in (9, 17) and local.minute >= 50:
+        return "monitor"
     return None
+
+
+def run_monitor():
+    """Read health straight from the database; a sleeping web service cannot mask it."""
+    import json
+
+    from stockpredict.monitoring import alerts_failed
+    from stockpredict.scoreboard import scoreboard_health
+
+    report = scoreboard_health()
+    if not isinstance(report, dict) or report.get("status") != "ready":
+        print("Scoreboard monitoring is not available; check database configuration")
+        return 1
+    alerts = report["alerts"]
+    print(json.dumps(alerts, ensure_ascii=False, default=str))
+    if alerts_failed(alerts):
+        print("Scoreboard collection or closing-price deadline missed; inspect dashboard")
+        return 1
+    return 0
 
 
 def main():
@@ -28,6 +51,9 @@ def main():
     if phase is None:
         print("No collection scheduled for this tick; exiting without upstream requests.")
         return 0
+    if phase == "monitor":
+        print("Starting scheduled health check", flush=True)
+        return run_monitor()
     print(f"Starting scheduled {phase} collection", flush=True)
     checks = run_job(phase=phase)
     print(json.dumps(checks, ensure_ascii=False))
