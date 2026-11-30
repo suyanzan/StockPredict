@@ -311,6 +311,52 @@ def test_job_after_cutoff_collects_actuals_without_generating_forecasts(database
     assert not collection_failures(score.run_job())
 
 
+def test_later_close_tick_outage_is_not_a_failure_once_close_is_archived(database, monkeypatch):
+    """11/30 incident: 15:30 archived every close, 17:30/21:30 TWSE outages raised alerts."""
+    import stockpredict.twse as twse
+    from stockpredict.data import DataSourceError
+    from stockpredict.monitoring import collection_failures, health_alerts
+
+    clock = {"now": datetime.fromisoformat("2026-10-30T15:30:00+08:00")}
+
+    class Clock:
+        @staticmethod
+        def now(tz):
+            return clock["now"].astimezone(tz)
+
+    monkeypatch.setattr(score, "datetime", Clock)
+    with database() as conn:
+        for symbol in score.SYMBOLS:
+            assert score.save_prediction(conn, symbol, "taiwan", POINTS, PATH, NOW, {}) == "saved"
+    today = POINTS + [{"date": "2026-10-30", "close": 101.0}]
+    archived = [s for s in score.SYMBOLS if s != "2308.TW"]
+    monkeypatch.setattr(
+        twse,
+        "twse_data",
+        lambda symbol: (today if symbol in archived else POINTS, {"source": "twse"}),
+    )
+    score.run_job(phase="close")
+
+    def unavailable(symbol):
+        raise DataSourceError("Provider failed")
+
+    monkeypatch.setattr(twse, "twse_data", unavailable)
+    clock["now"] = datetime.fromisoformat("2026-10-30T17:30:00+08:00")
+    checks = {c["symbol"]: c for c in score.run_job(phase="close")}
+    for symbol in archived:
+        assert checks[symbol]["status"] == "current"
+        assert checks[symbol]["session_date"] == "2026-10-30"
+        assert checks[symbol]["retry_error"] == "data_unavailable"
+    # A close that was never archived is still a real failure.
+    assert checks["2308.TW"]["status"] == "unavailable"
+    assert collection_failures(checks.values()) == ["2308.TW"]
+    alerts = health_alerts([], {"checked_at": clock["now"], "details": list(checks.values())}, None)
+    assert [a["symbol"] for a in alerts if a["code"] == "source_unavailable"] == ["2308.TW"]
+    # Pre-open forecasts are untouched by the close phase.
+    clock["now"] = datetime.fromisoformat("2026-10-30T08:30:00+08:00")
+    assert all(c["status"] == "unavailable" for c in score.run_job(phase="preopen"))
+
+
 def test_full_trading_week_lifecycle_uses_real_models_and_immutable_postgres(database, monkeypatch):
     """Exercise the production job/API over five sessions; only clocks/feeds are simulated."""
     from copy import deepcopy
