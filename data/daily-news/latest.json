@@ -1,135 +1,159 @@
 {
   "version": 1,
   "status": "ready",
-  "brief_date": "2026-11-30",
-  "generated_at": "2026-11-30T07:50:37+08:00",
+  "brief_date": "2026-12-02",
+  "generated_at": "2026-12-02T07:50:44+08:00",
   "articles": [
     {
-      "id": "spacex-google-compute",
+      "id": "huang-congress-china-chips",
       "category": "ai",
-      "published_date": "2026-11-29",
-      "published_at": "2026-11-29T23:29:00+08:00",
+      "published_date": "2026-12-02",
+      "published_at": "2026-12-01T16:25:00+00:00",
       "title": {
-        "zh-TW": "馬斯克稱Google有意向SpaceX租用更多算力，雙方既有合約月付9.2億美元",
-        "en": "Musk says Google wants to rent more compute from SpaceX, on top of a $920m-a-month deal"
+        "zh-TW": "黃仁勳赴美眾議院閉門聽證，說明晶片輸中疑慮；週四將出席參院公開聽證",
+        "en": "Jensen Huang faces closed-door House session on China chip concerns; open Senate hearing set for Thursday"
       },
       "summary": {
-        "zh-TW": "中央社綜合外電報導，SpaceX執行長馬斯克在X發文稱Google有興趣向SpaceX租用更多算力，未提供細節，Google未於報導中證實。路透先前報導，雙方合約涵蓋約11萬顆輝達GPU，期間2026年10月至2029年6月，每月9.2億美元；SpaceX文件顯示與Anthropic及Google算力合約合計逾700億美元。SpaceX本月另稱將投資逾740億美元興建德州與亞利桑那超級電腦，屬公司計畫。",
-        "en": "CNA, citing wires, said Elon Musk posted on X that Google wants to rent more SpaceX compute, without details or Google confirmation. Reuters earlier reported their deal covers about 110,000 Nvidia GPUs from Oct 2026 to Jun 2029 at $920m a month; filings put SpaceX's Anthropic and Google contracts above $70bn. SpaceX also plans over $74bn for Texas and Arizona supercomputers."
+        "zh-TW": "Yahoo報導，輝達執行長黃仁勳美東時間12月1日出席眾院外交委員會與中國特別委員會閉門會議，議員關注輝達晶片是否違法流入中國。黃仁勳書面說法稱不認為曾向涉嫌中國情報人員者提供機密，並主張美國須贏得AI競賽、限制供應可能讓華為獨佔中國市場。走私指控尚未證實，董事會已啟動獨立調查。他預定12月3日出席參院銀行委員會公開聽證。輝達同週在華府舉行GTC DC，改由高層主持場次。",
+        "en": "Yahoo said Nvidia CEO Jensen Huang met a closed-door House Foreign Affairs and China committee session on Dec 1 (US) over whether Nvidia chips reached China illegally. His remarks said he does not believe he gave confidential data to an alleged Chinese asset and urged the US to win the AI race. Smuggling claims are unproven; the board runs a probe. An open Senate hearing is set for Dec 3."
       },
       "impact": {
-        "zh-TW": "雲端業者持續向外部租用GPU算力，顯示AI運算需求仍強；但追加租用僅為馬斯克說法，超級電腦屬未來計畫，對伺服器與晶片供應鏈的實際拉貨仍待訂單確認，屬推論。",
-        "en": "Cloud giants renting outside GPU capacity suggests AI compute demand is still strong. But extra rental is only Musk's claim and the supercomputers are plans, so any lift to server and chip suppliers awaits real orders — inference."
+        "zh-TW": "聽證結果與出口管制方向可能影響市場對AI晶片供應鏈的風險評價；目前僅為閉門說明、無結論，對台灣伺服器與晶片供應商的影響屬推論，需留意週四公開聽證內容。",
+        "en": "Hearing outcomes and export-control direction may sway risk sentiment toward the AI chip supply chain. The session was closed with no findings, so effects on Taiwan server and chip suppliers are inference; watch Thursday's open hearing."
       },
       "sources": [
         {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/aopl/202611290182.aspx"
-        }
-      ]
-    },
-    {
-      "id": "samsung-humanoid-ces",
-      "category": "ai",
-      "published_date": "2026-11-29",
-      "published_at": "2026-11-29T18:35:00+08:00",
-      "title": {
-        "zh-TW": "路透：三星向董事會展示人形機器人原型，傳擬於1月CES發表",
-        "en": "Reuters: Samsung shows humanoid robot prototype to board, reportedly eyes January CES debut"
-      },
-      "summary": {
-        "zh-TW": "中央社引述路透報導，知情人士稱三星26日在首爾機器人研究中心向董事會展示人形機器人原型，共同執行長盧泰文出席，展示重點為全身控制與手臂、手部抓取物品；三星據報計畫2027年1月於CES公開。三星7月成立機器人體驗部門，3月曾表示最遲2030年讓工廠由AI主導並導入人形機器人。消息來自知情人士，非三星正式宣布。",
-        "en": "CNA, citing Reuters sources, said Samsung showed a humanoid robot prototype to its board on Nov 26 at its Seoul robotics center, with co-CEO Roh Tae-moon present, focusing on whole-body control and grasping. Samsung reportedly plans a January 2027 CES unveiling. It set up a robotics unit in July and aims for AI-led factories by 2030. This is from sources, not a Samsung announcement."
-      },
-      "impact": {
-        "zh-TW": "大型電子廠加入人形機器人競賽，與宇樹、特斯拉等競爭，可能帶動精密傳動、感測與控制零組件的關注；發表時程仍屬傳聞，商用量產時點未知，對台廠受惠屬產業推論。",
-        "en": "A major electronics group joining the humanoid race against Unitree and Tesla may draw attention to precision motion, sensing and control parts. The debut timing is still reported, mass production timing unknown, and any benefit to Taiwanese suppliers is inference."
-      },
-      "sources": [
-        {
-          "publisher": "中央社 CNA（Reuters）",
-          "url": "https://www.cna.com.tw/news/ait/202611290153.aspx"
-        }
-      ]
-    },
-    {
-      "id": "us-drone-tariff-taiwan",
-      "category": "economy",
-      "published_date": "2026-11-29",
-      "published_at": "2026-11-29T09:40:00+08:00",
-      "title": {
-        "zh-TW": "美國公布無人機關稅，台灣列15%級距；業者：要進核心供應鏈",
-        "en": "US drone tariffs put Taiwan in 15% tier; makers aim for core supply-chain roles"
-      },
-      "summary": {
-        "zh-TW": "中央社報導，美國依232條款調查結果公布無人機關稅，台灣、日本、南韓、歐盟與瑞士為15%，越南25%至100.17%，中國50%至125.17%。碳基科技執行長游沛文表示低關稅只是入場券；漢翔稱需美國客戶實際下單才會考慮赴美生產。工研院與美國AUVSI簽署Green UAS授權協議，成為美國以外首家認證評估機構，漢翔規劃送驗首項產品。",
-        "en": "CNA said the US set drone tariffs after a Section 232 probe: 15% for Taiwan, Japan, South Korea, the EU and Switzerland; 25%-100.17% for Vietnam; 50%-125.17% for China. Carbon-Base Technology's CEO called the low rate only an entry ticket; AIDC said it would weigh US output only with real US orders. ITRI signed a Green UAS deal with AUVSI, the first accredited evaluator outside the US."
-      },
-      "impact": {
-        "zh-TW": "台灣相較中國、越南取得關稅優勢，但日韓歐稅率相同，能否轉為穩定訂單取決於技術自主、供應鏈安全與量產交付；業界樂觀看法屬預期而非已實現成果。",
-        "en": "Taiwan gains a tariff edge over China and Vietnam, but Japan, Korea and Europe pay the same rate. Turning that into steady orders depends on technology, supply-chain security and scale; industry optimism is an expectation, not a result."
-      },
-      "sources": [
-        {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202611290032.aspx"
-        }
-      ]
-    },
-    {
-      "id": "opec-2027-quota-talks",
-      "category": "economy",
-      "published_date": "2026-11-29",
-      "published_at": "2026-11-29T14:46:00+08:00",
-      "title": {
-        "zh-TW": "OPEC+將開線上會議訂2027年配額，產能評估分歧，外電預期維持現行目標",
-        "en": "OPEC+ to meet online on 2027 quotas amid capacity disputes; reports expect targets held"
-      },
-      "summary": {
-        "zh-TW": "中央社引述法新社報導，OPEC+將召開線上會議討論2027年產量配額與基準產能，產能評估由顧問公司完成。經濟日報引述路透指出，伊拉克反對將伊朗產能估為每日490萬桶，哈薩克認為自身產能遭低估。彭博引述未具名消息稱可能維持現行配額、1月不調整；Rystad估明年全球供給過剩約每日500萬桶。截至報導時尚無會議結果。",
-        "en": "CNA, citing AFP, said OPEC+ will meet online on 2027 quotas and baseline capacity, set by a consultancy assessment. Economic Daily, citing Reuters, said Iraq disputes a 4.9m bpd estimate for Iran and Kazakhstan says its capacity is undervalued. Bloomberg sources said current quotas may hold with no January change; Rystad sees a ~5m bpd surplus next year. No outcome was reported yet."
-      },
-      "impact": {
-        "zh-TW": "若維持配額而供給過剩擴大，油價可能承壓，有利降低企業原料與運輸成本，但不利煉油與上游利差；會議結果尚未公布，以上均為情境推論，中東衝突仍是變數。",
-        "en": "If quotas hold while the surplus widens, oil prices could stay under pressure, easing input and freight costs but squeezing refiners and upstream margins. No outcome is out yet, so this is scenario inference; Middle East conflict remains a wildcard."
-      },
-      "sources": [
-        {
-          "publisher": "中央社 CNA（AFP）",
-          "url": "https://www.cna.com.tw/news/afe/202611290098.aspx"
+          "publisher": "Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/live/nvidia-ceo-jensen-huang-says-he-did-not-give-sensitive-or-confidential-information-to-alleged-chinese-spy-as-he-faces-questions-from-congress--follow-live-updates-143451891.html"
         },
         {
-          "publisher": "經濟日報／聯合新聞網 UDN",
-          "url": "https://udn.com/news/story/6811/9906753"
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-hosts-gtc-dc-event-as-ceo-jensen-huang-testifies-across-town-192355142.html"
         }
       ]
     },
     {
-      "id": "fed-december-hike-priced",
-      "category": "economy",
-      "published_date": "2026-11-27",
-      "published_at": null,
+      "id": "openai-20b-round-struggles",
+      "category": "ai",
+      "published_date": "2026-12-02",
+      "published_at": "2026-12-01T10:09:00-08:00",
       "title": {
-        "zh-TW": "Fed進入緘默期，FedWatch顯示12月升息一碼機率逾99%",
-        "en": "Fed enters blackout as FedWatch shows over 99% odds of a December quarter-point hike"
+        "zh-TW": "金融時報：OpenAI 200億美元募資進度不順，估值目標已下修至1.25兆美元",
+        "en": "FT: OpenAI struggles to close a scaled-back $20bn round at a $1.25tn valuation"
       },
       "summary": {
-        "zh-TW": "Investing.com分析文章引述CME FedWatch，11月27日盤前市場預期12月9日升息一碼至4.00%–4.25%的機率達99.2%，Fed自11月28日進入會前緘默期。截至10月核心PCE年增3.3%，高於預期3.2%，為2023年11月以來最快。市場對1月再升息的機率約六成；作者認為12月4日非農就業報告將左右1月預期，屬個人看法。",
-        "en": "An Investing.com analysis citing CME FedWatch said markets on Nov 27 priced a 99.2% chance of a quarter-point hike on Dec 9 to 4.00%-4.25%, with the Fed's blackout starting Nov 28. Core PCE rose 3.3% y/y in October, above the 3.2% forecast and the fastest since Nov 2023. Odds of another hike by January were about 60%; the author says the Dec 4 jobs report will shape that — an opinion."
+        "zh-TW": "Yahoo Finance轉載紐約郵報引述金融時報匿名消息報導，OpenAI正以1.25兆美元估值募集200億美元，低於9月時300億美元、至少1.4兆美元的目標，並已延長投資人參與期限。報導稱投資人擔憂估值過高，Anthropic 11月19日上市分散資金關注；OpenAI上市計畫已延至2027年上半年。OpenAI向金融時報表示第三季年化營收成長逾70%，預估明年營收1,050億美元，此為公司預估。",
+        "en": "Yahoo Finance, carrying a NY Post story citing anonymous FT sources, said OpenAI is seeking $20bn at a $1.25tn valuation, down from a $30bn, $1.4tn-plus goal in September, and has extended its deadline. Investors reportedly fear overvaluation, and Anthropic's Nov 19 IPO is drawing money away. OpenAI's IPO has slipped to 1H27. OpenAI told the FT it expects $105bn revenue next year (forecast)."
       },
       "impact": {
-        "zh-TW": "升息已大致反映於價格，市場焦點轉向1月指引與就業、通膨數據；利率走高可能壓抑高評價科技股並影響金融業債券評價與利差，升息與否仍待12月會議決定。",
-        "en": "With a hike largely priced in, focus shifts to January guidance and jobs and inflation data. Higher rates could weigh on richly valued tech and affect financials' bond valuations and spreads; the decision still rests with the December meeting."
+        "zh-TW": "大型AI公司募資轉難，可能令市場重新檢視AI資本支出的資金來源與持續性；若影響算力採購節奏，伺服器供應鏈可能受波及，但目前僅為匿名消息與推論，尚無訂單變化證據。",
+        "en": "Tougher fundraising at a leading AI lab may make markets re-examine how AI capex is financed. If compute buying slows, server suppliers could feel it, but this rests on anonymous reports and inference with no evidence of order changes yet."
       },
       "sources": [
         {
-          "publisher": "Investing.com（Steven Tecson 分析）",
-          "url": "https://www.investing.com/analysis/feds-december-rate-hike-is-priced-in-but-january-remains-uncertain-200692473"
+          "publisher": "Yahoo Finance / New York Post",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-struggles-close-20b-funding-180924903.html"
+        }
+      ]
+    },
+    {
+      "id": "tsmc-arizona-phase5-groundbreak",
+      "category": "ai",
+      "published_date": "2026-12-01",
+      "published_at": "2026-12-01T16:15:00+08:00",
+      "title": {
+        "zh-TW": "川普預定12月4日出席台積電亞利桑那第五期動土，傳黃仁勳、馬斯克同台",
+        "en": "Trump set to attend TSMC Arizona Phase 5 groundbreaking on Dec 4; Huang and Musk reportedly may join"
+      },
+      "summary": {
+        "zh-TW": "科技新報報導，美國總統川普預定12月4日赴鳳凰城出席台積電亞利桑那第五期擴廠動土典禮，台積電董事長魏哲家等高層將出席；黃仁勳與馬斯克是否到場僅為傳聞。台積電今年7月宣布追加1,000億美元，美國投資承諾累計2,650億美元。白宮稱可創造約1萬個直接就業機會。動土為預定活動，產能尚未實現。",
+        "en": "TechNews reported President Trump is scheduled to visit Phoenix on Dec 4 for the groundbreaking of TSMC's Arizona Phase 5, with Chairman C.C. Wei and other executives attending; Huang and Musk attending is only rumored. TSMC added $100bn in July, bringing US commitments to $265bn. The White House cites about 10,000 direct jobs. This is a scheduled event; the capacity does not yet exist."
+      },
+      "impact": {
+        "zh-TW": "美國先進製程擴產持續，凸顯AI晶片在地化政策方向；長期資本支出與海外成本可能影響毛利，相關設備與材料需求屬產業推論，實際時程以公司公告為準。",
+        "en": "Continued US advanced-node expansion underlines the push to localize AI chips. Long-run capex and overseas costs could weigh on margins; equipment and materials demand is industry inference, and timing depends on company announcements."
+      },
+      "sources": [
+        {
+          "publisher": "科技新報 TechNews",
+          "url": "https://technews.tw/2026/12/01/trump-to-attend-tsmc-new-plant-groundbreaking-ceremony-in-arizona-on-the-4th/"
+        }
+      ]
+    },
+    {
+      "id": "taiwan-pmi-november-slows",
+      "category": "economy",
+      "published_date": "2026-12-01",
+      "published_at": "2026-12-01T20:58:00+08:00",
+      "title": {
+        "zh-TW": "台灣11月製造業PMI降至58.6，連14月擴張但創3月來新低",
+        "en": "Taiwan's November manufacturing PMI slips to 58.6, still expanding but at an eight-month low"
+      },
+      "summary": {
+        "zh-TW": "中央社英文網Focus Taiwan報導，中經院公布11月製造業PMI較10月下滑3.9點至58.6，為3月以來最低，仍連續14個月擴張；新增訂單降6.6點至56.6，未來六個月展望降7.7點至54.0，六大產業全數下滑。非製造業NMI微降至55.3，但未來六個月展望大跌9.2點至47.0，轉為緊縮。中經院歸因於AI疑慮相關股市波動、美國期中選舉後政策不確定與升息預期。",
+        "en": "Focus Taiwan said CIER's November manufacturing PMI fell 3.9 points to 58.6, the lowest since March but a 14th month of expansion. New orders fell 6.6 to 56.6, the outlook fell 7.7 to 54.0 and all six industries slipped. The services index eased to 55.3, its outlook plunging 9.2 to 47.0. CIER cited AI-linked market swings, US policy uncertainty and rate-hike expectations."
+      },
+      "impact": {
+        "zh-TW": "數據仍在擴張區間，但新增訂單與展望明顯放緩，顯示企業對AI需求與利率的信心轉趨保守；中經院院長認為AI需求疑慮被高估，後續須觀察12月數據確認趨勢。",
+        "en": "Readings still show expansion, but weaker orders and outlooks suggest firms are more cautious on AI demand and rates. CIER's president called AI demand fears overblown; December data will show whether this is a trend."
+      },
+      "sources": [
+        {
+          "publisher": "Focus Taiwan (CNA)",
+          "url": "https://focustaiwan.tw/business/202612010026"
+        }
+      ]
+    },
+    {
+      "id": "markets-december-rebound-fed",
+      "category": "economy",
+      "published_date": "2026-12-01",
+      "published_at": "2026-12-01T10:26:00+01:00",
+      "title": {
+        "zh-TW": "路透：全球股市12月開紅盤、美元自20個月高點回落，市場聚焦12月9日Fed會議",
+        "en": "Reuters: Global stocks start December higher as dollar eases from 20-month high; focus on Dec 9 Fed meeting"
+      },
+      "summary": {
+        "zh-TW": "MarketScreener轉載路透報導，12月1日歐股STOXX 600漲0.5%至兩週高點，南韓與台股約漲1%，費城半導體指數前一晚漲2.7%帶動亞洲科技股。美元指數自20個月高點回落至104.19。CME FedWatch顯示交易員認為Fed於12月9日升息幾成定局，美國2年期公債殖利率升至4.77%。週五將公布11月非農就業，分析師稱數據強勁可能推升升息預期、壓抑股市。那斯達克11月為2008年以來最弱的11月。",
+        "en": "MarketScreener, carrying Reuters, said on Dec 1 Europe's STOXX 600 rose 0.5% to a two-week high, Korea and Taiwan gained about 1%, and a 2.7% overnight chip-index jump lifted Asian tech. The dollar index eased to 104.19 from a 20-month high. CME FedWatch shows traders see a Dec 9 Fed hike as near certain; the 2-year Treasury yield rose to 4.77%. Friday's jobs data could lift hike bets."
+      },
+      "impact": {
+        "zh-TW": "升息預期與殖利率上行仍是股市主要壓力，週五非農數據可能左右Fed預期與新台幣匯率；對高本益比科技股與壽險業的影響屬推論，升息與否以Fed決議為準。",
+        "en": "Rate-hike expectations and higher yields remain the main pressure on equities; Friday's payrolls may sway Fed bets and the Taiwan dollar. Effects on high-multiple tech and life insurers are inference; the hike depends on the Fed's decision."
+      },
+      "sources": [
+        {
+          "publisher": "Reuters via MarketScreener",
+          "url": "https://www.marketscreener.com/news/stocks-start-december-higher-as-dollar-eases-fed-and-ai-in-focus-ce7851dfda8af621"
         }
       ]
     }
   ],
   "watchlist": [
+    {
+      "symbol": "2330.TW",
+      "name": {
+        "zh-TW": "台積電",
+        "en": "TSMC"
+      },
+      "sector": {
+        "zh-TW": "半導體",
+        "en": "Semiconductors"
+      },
+      "reason": {
+        "zh-TW": "報導直接提及台積電亞利桑那第五期將於12月4日動土，美國投資承諾累計2,650億美元；同時為輝達等AI晶片主要代工廠，聽證與出口管制動向亦相關。",
+        "en": "Directly named: TSMC's Arizona Phase 5 breaks ground Dec 4, with US commitments totaling $265bn; it is also the main foundry for Nvidia and other AI chips, so hearings and export rules matter."
+      },
+      "risk": {
+        "zh-TW": "海外擴廠成本可能壓抑毛利；美中出口管制與AI需求疑慮可能影響評價；動土為預定活動，產能時程仍待實現。",
+        "en": "Overseas expansion costs may weigh on margins; US-China export rules and AI demand doubts may hit valuation; the groundbreaking is scheduled and capacity timing is unrealized."
+      },
+      "article_ids": [
+        "tsmc-arizona-phase5-groundbreak",
+        "huang-congress-china-chips"
+      ],
+      "relationship": "direct"
+    },
     {
       "symbol": "2382.TW",
       "name": {
@@ -141,107 +165,87 @@
         "en": "Computers / AI servers"
       },
       "reason": {
-        "zh-TW": "SpaceX與Google的GPU算力合約及SpaceX超級電腦投資計畫，反映AI運算基礎設施需求；廣達為AI伺服器主要代工廠。屬產業推論，報導未提及廣達。",
-        "en": "SpaceX's GPU compute deal with Google and its supercomputer plans reflect demand for AI infrastructure; Quanta is a major AI server maker. Industry inference — Quanta is not named in the report."
+        "zh-TW": "為輝達平台AI伺服器主要代工廠之一；OpenAI募資不順與輝達聽證可能影響市場對AI算力投資的看法，屬產業推論，報導未直接提及廣達。",
+        "en": "A major ODM for Nvidia-based AI servers; OpenAI's funding struggles and Nvidia's hearings may shape views on AI compute spending. Industry inference; Quanta is not named in the reports."
       },
       "risk": {
-        "zh-TW": "追加租用僅為馬斯克說法，超級電腦屬未來計畫；AI投資報酬疑慮與零組件成本可能壓抑伺服器出貨與毛利。",
-        "en": "Extra rental is only Musk's claim and supercomputers are plans; doubts over AI returns and component costs could curb server shipments and margins."
+        "zh-TW": "AI客戶資本支出若放緩，伺服器出貨可能受影響；毛利率偏低、客戶集中與出口管制變化。",
+        "en": "Slower AI customer capex could hit server shipments; thin margins, customer concentration and export-control changes."
       },
       "article_ids": [
-        "spacex-google-compute"
+        "openai-20b-round-struggles",
+        "huang-congress-china-chips"
       ],
       "relationship": "industry_inference"
     },
     {
-      "symbol": "2049.TW",
+      "symbol": "2317.TW",
       "name": {
-        "zh-TW": "上銀",
-        "en": "HIWIN Technologies"
+        "zh-TW": "鴻海",
+        "en": "Hon Hai Precision (Foxconn)"
       },
       "sector": {
-        "zh-TW": "電機機械／傳動元件",
-        "en": "Machinery / motion control"
+        "zh-TW": "其他電子／AI伺服器組裝",
+        "en": "Electronics / AI server assembly"
       },
       "reason": {
-        "zh-TW": "三星傳將發表人形機器人，報導強調全身控制與手部靈巧度，涉及精密傳動與致動元件；上銀生產線性滑軌、滾珠螺桿等傳動元件。屬產業推論，報導未提及上銀。",
-        "en": "Samsung reportedly plans a humanoid robot debut focused on whole-body control and hand dexterity, which relies on precision motion parts; HIWIN makes linear guides and ball screws. Industry inference — not named."
+        "zh-TW": "為輝達AI伺服器機櫃主要組裝廠之一，AI資金面與輝達治理、出口管制消息可能影響市場對其AI業務的預期；屬產業推論，報導未直接提及。",
+        "en": "A key assembler of Nvidia AI server racks; AI funding and Nvidia governance and export-control news may sway expectations for its AI business. Industry inference; not named in the reports."
       },
       "risk": {
-        "zh-TW": "三星發表時程仍屬傳聞，人形機器人量產時點不明；工具機與自動化景氣循環及中國競爭可能壓抑營運。",
-        "en": "Samsung's debut is still reported and humanoid mass production timing is unclear; machinery cycles and Chinese competition could weigh on results."
+        "zh-TW": "AI訂單節奏不確定、消費電子比重高且毛利偏低；匯率與美國關稅政策變化。",
+        "en": "Uncertain AI order timing, heavy consumer-electronics exposure and thin margins; currency and US tariff policy changes."
       },
       "article_ids": [
-        "samsung-humanoid-ces"
+        "openai-20b-round-struggles",
+        "huang-congress-china-chips"
       ],
       "relationship": "industry_inference"
     },
     {
-      "symbol": "2634.TW",
+      "symbol": "2308.TW",
       "name": {
-        "zh-TW": "漢翔",
-        "en": "AIDC"
+        "zh-TW": "台達電",
+        "en": "Delta Electronics"
       },
       "sector": {
-        "zh-TW": "航太／無人機",
-        "en": "Aerospace / drones"
+        "zh-TW": "電子零組件／電源",
+        "en": "Electronic components / power"
       },
       "reason": {
-        "zh-TW": "報導直接引述漢翔表示需美國客戶實際下單才考慮赴美生產，並規劃送驗首項無人機產品至工研院Green UAS評估；台灣列美國無人機關稅15%級距。",
-        "en": "The report directly quotes AIDC saying it would weigh US production only with real US orders, and that it plans to submit its first drone for ITRI's Green UAS evaluation; Taiwan is in the 15% US drone tariff tier."
+        "zh-TW": "提供資料中心電源與散熱方案，屬電子與電力設備產業；11月PMI顯示電子與電力機械產業同步放緩，可作為觀察AI基礎建設需求的指標之一，屬產業推論。",
+        "en": "Supplies data-center power and cooling; November PMI showed electronics and electrical machinery both slowing, making it one gauge of AI infrastructure demand. Industry inference."
       },
       "risk": {
-        "zh-TW": "關稅優勢未必轉為訂單，日韓歐稅率相同；赴美設廠有人力與成本風險，國防採購時程具政策不確定性。",
-        "en": "Tariff edge may not become orders as Japan, Korea and Europe pay the same; US plants carry labor and cost risks, and defense procurement timing is policy-driven."
+        "zh-TW": "AI資料中心建置若延後可能影響需求；原物料成本與匯率波動；評價對AI情緒敏感。",
+        "en": "Delays in AI data-center builds could hurt demand; raw-material costs and FX swings; valuation is sensitive to AI sentiment."
       },
       "article_ids": [
-        "us-drone-tariff-taiwan"
-      ],
-      "relationship": "direct"
-    },
-    {
-      "symbol": "6505.TW",
-      "name": {
-        "zh-TW": "台塑化",
-        "en": "Formosa Petrochemical"
-      },
-      "sector": {
-        "zh-TW": "油電燃氣／煉油",
-        "en": "Oil & gas / refining"
-      },
-      "reason": {
-        "zh-TW": "OPEC+將決定2027年配額，外電預期維持現行目標，Rystad估明年供給過剩；油價走向牽動煉油原料成本與庫存評價。台塑化為台灣主要煉油廠，屬產業推論，報導未提及。",
-        "en": "OPEC+ is set to decide 2027 quotas, with reports expecting targets held and Rystad seeing a surplus; oil prices affect refiners' feedstock costs and inventory values. Formosa Petrochemical is a major Taiwan refiner. Industry inference."
-      },
-      "risk": {
-        "zh-TW": "會議結果未定，中東衝突可能使油價急漲急跌造成庫存損益；煉油利差與石化需求疲弱仍是壓力。",
-        "en": "The outcome is pending and Middle East conflict could swing oil prices and inventory gains or losses; weak refining spreads and petrochemical demand remain pressures."
-      },
-      "article_ids": [
-        "opec-2027-quota-talks"
+        "taiwan-pmi-november-slows",
+        "openai-20b-round-struggles"
       ],
       "relationship": "industry_inference"
     },
     {
-      "symbol": "2882.TW",
+      "symbol": "2881.TW",
       "name": {
-        "zh-TW": "國泰金",
-        "en": "Cathay Financial"
+        "zh-TW": "富邦金",
+        "en": "Fubon Financial"
       },
       "sector": {
         "zh-TW": "金融保險",
         "en": "Financials / insurance"
       },
       "reason": {
-        "zh-TW": "市場幾乎完全預期Fed 12月升息，核心PCE高於預期，美債殖利率變動影響壽險海外債券評價與再投資收益；國泰金為大型金控。屬產業推論，報導未提及。",
-        "en": "Markets almost fully price a December Fed hike after hotter core PCE, and US yield moves affect life insurers' overseas bond valuations and reinvestment yields; Cathay is a major financial group. Industry inference — not named."
+        "zh-TW": "旗下壽險持有大量美元債券，Fed升息預期、美債殖利率與新台幣匯率變動可能影響投資收益與避險成本；屬產業推論，報導未直接提及。",
+        "en": "Its life insurer holds large USD bond portfolios, so Fed hike bets, Treasury yields and TWD moves may affect investment income and hedging costs. Industry inference; not named in reports."
       },
       "risk": {
-        "zh-TW": "利率與匯率波動可能影響債券評價與避險成本；1月是否再升息仍不確定，實際曝險未於報導揭露。",
-        "en": "Rate and FX swings could hit bond valuations and hedging costs; a January hike is uncertain and actual exposure is not disclosed in the report."
+        "zh-TW": "殖利率上升可能造成債券評價損失；匯率劇烈波動增加避險成本；股市回檔影響投資收益。",
+        "en": "Rising yields may cause bond valuation losses; sharp FX swings raise hedging costs; equity pullbacks hurt investment income."
       },
       "article_ids": [
-        "fed-december-hike-priced"
+        "markets-december-rebound-fed"
       ],
       "relationship": "industry_inference"
     }
