@@ -604,8 +604,8 @@ def test_direct_adr_failure_keeps_taiwan_archive_and_never_uses_csv(database, mo
     slept = []
     monkeypatch.setattr(score, "_sleep", slept.append)
     checks = score.run_job()
-    # Each ADR symbol retries with backoff before giving up for this tick.
-    assert slept == [*score.ADR_RETRY_DELAYS] * 2
+    # NOW is one second before the 09:00 cutoff, so no backoff may delay capture.
+    assert slept == []
     assert all(c["taiwan"] == "saved" for c in checks)
     assert {c["symbol"] for c in checks if c.get("adr") == reason} == {"2303.TW", "2330.TW"}
     assert set(collection_failures(checks)) == {"2303.TW", "2330.TW"}
