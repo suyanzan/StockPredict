@@ -1,130 +1,126 @@
 {
   "version": 1,
   "status": "ready",
-  "brief_date": "2026-12-02",
-  "generated_at": "2026-12-02T07:50:44+08:00",
+  "brief_date": "2026-12-03",
+  "generated_at": "2026-12-03T07:56:03+08:00",
   "articles": [
     {
-      "id": "huang-congress-china-chips",
+      "id": "nvidia-us-manufacturing-taiwan-partners",
       "category": "ai",
       "published_date": "2026-12-02",
-      "published_at": "2026-12-01T16:25:00+00:00",
+      "published_at": "2026-12-02T11:44:00+08:00",
       "title": {
-        "zh-TW": "黃仁勳赴美眾議院閉門聽證，說明晶片輸中疑慮；週四將出席參院公開聽證",
-        "en": "Jensen Huang faces closed-door House session on China chip concerns; open Senate hearing set for Thursday"
+        "zh-TW": "輝達宣布擴大美國製造，點名台積電、鴻海、緯創等供應鏈夥伴",
+        "en": "Nvidia expands US manufacturing push, naming TSMC, Hon Hai and Wistron as partners"
       },
       "summary": {
-        "zh-TW": "Yahoo報導，輝達執行長黃仁勳美東時間12月1日出席眾院外交委員會與中國特別委員會閉門會議，議員關注輝達晶片是否違法流入中國。黃仁勳書面說法稱不認為曾向涉嫌中國情報人員者提供機密，並主張美國須贏得AI競賽、限制供應可能讓華為獨佔中國市場。走私指控尚未證實，董事會已啟動獨立調查。他預定12月3日出席參院銀行委員會公開聽證。輝達同週在華府舉行GTC DC，改由高層主持場次。",
-        "en": "Yahoo said Nvidia CEO Jensen Huang met a closed-door House Foreign Affairs and China committee session on Dec 1 (US) over whether Nvidia chips reached China illegally. His remarks said he does not believe he gave confidential data to an alleged Chinese asset and urged the US to win the AI race. Smuggling claims are unproven; the board runs a probe. An open Senate hearing is set for Dec 3."
+        "zh-TW": "中央社英文網報導，輝達宣布與供應鏈夥伴擴大美國運算系統與零組件生產，點名台積電、鴻海、緯創及Amkor、康寧等。輝達稱計畫「可能」創造逾30萬個製造業職缺，屬公司預估。已實現部分：緯創德州廠已創造逾500個職缺；台積電亞利桑那前三座廠預期創造6,000個直接職缺；鴻海將生產基於輝達DSX POD設計的貨櫃式資料中心，預計2027年初開始交貨。輝達另推出資料中心電力、散熱與佈線訓練課程。",
+        "en": "Focus Taiwan said Nvidia will expand US production of computing systems and parts with partners incl. TSMC, Hon Hai, Wistron, Amkor and Corning. Nvidia says this could create over 300,000 manufacturing jobs, a company estimate. Wistron's Texas plant already employs over 500; TSMC Arizona's first three fabs are expected to add 6,000 jobs; Hon Hai plans DSX POD container deliveries from early 2027."
       },
       "impact": {
-        "zh-TW": "聽證結果與出口管制方向可能影響市場對AI晶片供應鏈的風險評價；目前僅為閉門說明、無結論，對台灣伺服器與晶片供應商的影響屬推論，需留意週四公開聽證內容。",
-        "en": "Hearing outcomes and export-control direction may sway risk sentiment toward the AI chip supply chain. The session was closed with no findings, so effects on Taiwan server and chip suppliers are inference; watch Thursday's open hearing."
-      },
-      "sources": [
-        {
-          "publisher": "Yahoo News",
-          "url": "https://www.yahoo.com/news/politics/live/nvidia-ceo-jensen-huang-says-he-did-not-give-sensitive-or-confidential-information-to-alleged-chinese-spy-as-he-faces-questions-from-congress--follow-live-updates-143451891.html"
-        },
-        {
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-hosts-gtc-dc-event-as-ceo-jensen-huang-testifies-across-town-192355142.html"
-        }
-      ]
-    },
-    {
-      "id": "openai-20b-round-struggles",
-      "category": "ai",
-      "published_date": "2026-12-02",
-      "published_at": "2026-12-01T10:09:00-08:00",
-      "title": {
-        "zh-TW": "金融時報：OpenAI 200億美元募資進度不順，估值目標已下修至1.25兆美元",
-        "en": "FT: OpenAI struggles to close a scaled-back $20bn round at a $1.25tn valuation"
-      },
-      "summary": {
-        "zh-TW": "Yahoo Finance轉載紐約郵報引述金融時報匿名消息報導，OpenAI正以1.25兆美元估值募集200億美元，低於9月時300億美元、至少1.4兆美元的目標，並已延長投資人參與期限。報導稱投資人擔憂估值過高，Anthropic 11月19日上市分散資金關注；OpenAI上市計畫已延至2027年上半年。OpenAI向金融時報表示第三季年化營收成長逾70%，預估明年營收1,050億美元，此為公司預估。",
-        "en": "Yahoo Finance, carrying a NY Post story citing anonymous FT sources, said OpenAI is seeking $20bn at a $1.25tn valuation, down from a $30bn, $1.4tn-plus goal in September, and has extended its deadline. Investors reportedly fear overvaluation, and Anthropic's Nov 19 IPO is drawing money away. OpenAI's IPO has slipped to 1H27. OpenAI told the FT it expects $105bn revenue next year (forecast)."
-      },
-      "impact": {
-        "zh-TW": "大型AI公司募資轉難，可能令市場重新檢視AI資本支出的資金來源與持續性；若影響算力採購節奏，伺服器供應鏈可能受波及，但目前僅為匿名消息與推論，尚無訂單變化證據。",
-        "en": "Tougher fundraising at a leading AI lab may make markets re-examine how AI capex is financed. If compute buying slows, server suppliers could feel it, but this rests on anonymous reports and inference with no evidence of order changes yet."
-      },
-      "sources": [
-        {
-          "publisher": "Yahoo Finance / New York Post",
-          "url": "https://finance.yahoo.com/technology/ai/articles/openai-struggles-close-20b-funding-180924903.html"
-        }
-      ]
-    },
-    {
-      "id": "tsmc-arizona-phase5-groundbreak",
-      "category": "ai",
-      "published_date": "2026-12-01",
-      "published_at": "2026-12-01T16:15:00+08:00",
-      "title": {
-        "zh-TW": "川普預定12月4日出席台積電亞利桑那第五期動土，傳黃仁勳、馬斯克同台",
-        "en": "Trump set to attend TSMC Arizona Phase 5 groundbreaking on Dec 4; Huang and Musk reportedly may join"
-      },
-      "summary": {
-        "zh-TW": "科技新報報導，美國總統川普預定12月4日赴鳳凰城出席台積電亞利桑那第五期擴廠動土典禮，台積電董事長魏哲家等高層將出席；黃仁勳與馬斯克是否到場僅為傳聞。台積電今年7月宣布追加1,000億美元，美國投資承諾累計2,650億美元。白宮稱可創造約1萬個直接就業機會。動土為預定活動，產能尚未實現。",
-        "en": "TechNews reported President Trump is scheduled to visit Phoenix on Dec 4 for the groundbreaking of TSMC's Arizona Phase 5, with Chairman C.C. Wei and other executives attending; Huang and Musk attending is only rumored. TSMC added $100bn in July, bringing US commitments to $265bn. The White House cites about 10,000 direct jobs. This is a scheduled event; the capacity does not yet exist."
-      },
-      "impact": {
-        "zh-TW": "美國先進製程擴產持續，凸顯AI晶片在地化政策方向；長期資本支出與海外成本可能影響毛利，相關設備與材料需求屬產業推論，實際時程以公司公告為準。",
-        "en": "Continued US advanced-node expansion underlines the push to localize AI chips. Long-run capex and overseas costs could weigh on margins; equipment and materials demand is industry inference, and timing depends on company announcements."
-      },
-      "sources": [
-        {
-          "publisher": "科技新報 TechNews",
-          "url": "https://technews.tw/2026/12/01/trump-to-attend-tsmc-new-plant-groundbreaking-ceremony-in-arizona-on-the-4th/"
-        }
-      ]
-    },
-    {
-      "id": "taiwan-pmi-november-slows",
-      "category": "economy",
-      "published_date": "2026-12-01",
-      "published_at": "2026-12-01T20:58:00+08:00",
-      "title": {
-        "zh-TW": "台灣11月製造業PMI降至58.6，連14月擴張但創3月來新低",
-        "en": "Taiwan's November manufacturing PMI slips to 58.6, still expanding but at an eight-month low"
-      },
-      "summary": {
-        "zh-TW": "中央社英文網Focus Taiwan報導，中經院公布11月製造業PMI較10月下滑3.9點至58.6，為3月以來最低，仍連續14個月擴張；新增訂單降6.6點至56.6，未來六個月展望降7.7點至54.0，六大產業全數下滑。非製造業NMI微降至55.3，但未來六個月展望大跌9.2點至47.0，轉為緊縮。中經院歸因於AI疑慮相關股市波動、美國期中選舉後政策不確定與升息預期。",
-        "en": "Focus Taiwan said CIER's November manufacturing PMI fell 3.9 points to 58.6, the lowest since March but a 14th month of expansion. New orders fell 6.6 to 56.6, the outlook fell 7.7 to 54.0 and all six industries slipped. The services index eased to 55.3, its outlook plunging 9.2 to 47.0. CIER cited AI-linked market swings, US policy uncertainty and rate-hike expectations."
-      },
-      "impact": {
-        "zh-TW": "數據仍在擴張區間，但新增訂單與展望明顯放緩，顯示企業對AI需求與利率的信心轉趨保守；中經院院長認為AI需求疑慮被高估，後續須觀察12月數據確認趨勢。",
-        "en": "Readings still show expansion, but weaker orders and outlooks suggest firms are more cautious on AI demand and rates. CIER's president called AI demand fears overblown; December data will show whether this is a trend."
+        "zh-TW": "台廠在美國AI伺服器與晶片供應鏈的角色獲輝達公開點名，但多數為計畫與預估，交貨與產能尚未實現；美國生產成本較高，對毛利的影響需待公司財報驗證。",
+        "en": "Nvidia publicly named Taiwanese firms in its US AI supply chain, but most items are plans and estimates with deliveries and capacity still pending; higher US production costs may affect margins, pending company results."
       },
       "sources": [
         {
           "publisher": "Focus Taiwan (CNA)",
-          "url": "https://focustaiwan.tw/business/202612010026"
+          "url": "https://focustaiwan.tw/business/202612020005"
         }
       ]
     },
     {
-      "id": "markets-december-rebound-fed",
-      "category": "economy",
+      "id": "nvidia-kyber-galaxy-space-rack",
+      "category": "ai",
       "published_date": "2026-12-01",
-      "published_at": "2026-12-01T10:26:00+01:00",
+      "published_at": "2026-12-01T04:56:00-08:00",
       "title": {
-        "zh-TW": "路透：全球股市12月開紅盤、美元自20個月高點回落，市場聚焦12月9日Fed會議",
-        "en": "Reuters: Global stocks start December higher as dollar eases from 20-month high; focus on Dec 9 Fed meeting"
+        "zh-TW": "輝達發表與SpaceX合作設計的太空AI機櫃Kyber Galaxy，預計2027年起發射",
+        "en": "Nvidia unveils Kyber Galaxy orbital AI rack designed with SpaceX, launches planned from 2027"
       },
       "summary": {
-        "zh-TW": "MarketScreener轉載路透報導，12月1日歐股STOXX 600漲0.5%至兩週高點，南韓與台股約漲1%，費城半導體指數前一晚漲2.7%帶動亞洲科技股。美元指數自20個月高點回落至104.19。CME FedWatch顯示交易員認為Fed於12月9日升息幾成定局，美國2年期公債殖利率升至4.77%。週五將公布11月非農就業，分析師稱數據強勁可能推升升息預期、壓抑股市。那斯達克11月為2008年以來最弱的11月。",
-        "en": "MarketScreener, carrying Reuters, said on Dec 1 Europe's STOXX 600 rose 0.5% to a two-week high, Korea and Taiwan gained about 1%, and a 2.7% overnight chip-index jump lifted Asian tech. The dollar index eased to 104.19 from a 20-month high. CME FedWatch shows traders see a Dec 9 Fed hike as near certain; the 2-year Treasury yield rose to 4.77%. Friday's jobs data could lift hike bets."
+        "zh-TW": "Yahoo財經報導，輝達在華府GTC DC活動發表Kyber Galaxy，為與SpaceX合作設計、供軌道資料中心使用的AI機櫃，是地面Vera Rubin NVL72機櫃的縮小版。輝達副總裁Ian Buck表示，體積約為標準NVL72的三分之一，電力與效能相同。輝達稱將於2027年開始發射，目前尚未發射。報導指出支持者看好太陽能供電，懷疑者則擔憂散熱與維護難度。輝達股價當日收漲約2.7%。",
+        "en": "Yahoo Finance said Nvidia unveiled Kyber Galaxy at GTC DC, an AI rack for orbital data centers designed with SpaceX and a scaled-down Vera Rubin NVL72. VP Ian Buck said it is about a third of the size with the same power and capability. Launches are planned from 2027; nothing has launched. Skeptics cite cooling and maintenance hurdles. Nvidia shares closed up about 2.7% that day."
       },
       "impact": {
-        "zh-TW": "升息預期與殖利率上行仍是股市主要壓力，週五非農數據可能左右Fed預期與新台幣匯率；對高本益比科技股與壽險業的影響屬推論，升息與否以Fed決議為準。",
-        "en": "Rate-hike expectations and higher yields remain the main pressure on equities; Friday's payrolls may sway Fed bets and the Taiwan dollar. Effects on high-multiple tech and life insurers are inference; the hike depends on the Fed's decision."
+        "zh-TW": "太空資料中心為新應用方向，但仍處概念與計畫階段，2027年前難以形成實際出貨；對台灣伺服器、散熱與電源供應鏈的意義屬長期產業推論。",
+        "en": "Orbital data centers are a new use case but remain at the plan stage, with no real shipments likely before 2027; implications for Taiwan server, cooling and power suppliers are long-term industry inference."
       },
       "sources": [
         {
-          "publisher": "Reuters via MarketScreener",
-          "url": "https://www.marketscreener.com/news/stocks-start-december-higher-as-dollar-eases-fed-and-ai-in-focus-ce7851dfda8af621"
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-designed-with-spacex-125723910.html"
+        }
+      ]
+    },
+    {
+      "id": "us-adp-november-fed-hike",
+      "category": "economy",
+      "published_date": "2026-12-02",
+      "published_at": null,
+      "title": {
+        "zh-TW": "美國11月ADP民間就業增7.6萬人略低於預期，市場仍預期Fed下週升息",
+        "en": "US ADP private payrolls rise 76,000 in November, slightly below forecast; Fed still seen hiking next week"
+      },
+      "summary": {
+        "zh-TW": "Investing.com報導，ADP公布美國11月民間就業增加7.6萬人，略低於經濟學家預期的8萬人，10月由8.6萬人下修至6.7萬人。營建、教育與醫療今年每月都在增聘，專業服務與礦業則年初至今為負。官方非農就業週五公布，市場預估增9.2萬人、失業率持平於4.1%，此為預估。報導指出，市場普遍預期Fed在12月9日開始的會議後升息一碼，焦點在偏高通膨。",
+        "en": "Investing.com said ADP reported 76,000 US private jobs added in November, just under the 80,000 forecast, with October cut to 67,000 from 86,000. Construction, education and health care have added jobs every month this year. Friday's official payrolls are forecast at 92,000 with unemployment at 4.1% (forecasts). The Fed is widely expected to hike by a quarter point after its Dec 9 meeting."
+      },
+      "impact": {
+        "zh-TW": "就業溫和放緩但未轉弱，升息預期未改；週五非農若優於預期可能強化升息與高利率預期，對高評價科技股、新台幣匯率與壽險業的影響屬推論，以實際數據與Fed決議為準。",
+        "en": "Hiring is cooling but not weakening, leaving hike bets intact. A strong Friday payrolls print could reinforce higher-rate expectations; effects on high-valuation tech, the Taiwan dollar and life insurers are inference pending data and the Fed decision."
+      },
+      "sources": [
+        {
+          "publisher": "Investing.com",
+          "url": "https://www.investing.com/news/economic-indicators/us-private-payrolls-rise-to-76000-in-november--adp-5061672"
+        }
+      ]
+    },
+    {
+      "id": "taiex-falls-288-dec2",
+      "category": "economy",
+      "published_date": "2026-12-02",
+      "published_at": "2026-12-02T13:50:00+08:00",
+      "title": {
+        "zh-TW": "台股開高走低收跌288點至41,252點，結束連四紅",
+        "en": "TAIEX reverses early gains to close down 288 points at 41,252"
+      },
+      "summary": {
+        "zh-TW": "中央社報導，加權指數12月2日以42,262點開高後走低，盤中最高42,655點、最低40,884點，終場跌288.03點（0.69%）收41,252.01點，成交金額約9,919億元。上漲217家、下跌826家，跌多漲少。類股中塑化跌3.43%、食品跌1.51%、金融跌0.7%。報導僅列出數據，未說明下跌原因。",
+        "en": "CNA said the TAIEX opened higher at 42,262 on Dec 2, swung between 42,655 and 40,884, and closed down 288.03 points (0.69%) at 41,252.01 on turnover of about NT$991.9bn. Decliners outnumbered gainers 826 to 217. Plastics fell 3.43%, food 1.51% and financials 0.7%. The report gave figures only and did not cite a cause."
+      },
+      "impact": {
+        "zh-TW": "盤中高低差逾1,700點、成交量大，顯示高檔震盪加劇；在Fed升息預期與AI股輪動下，短期波動可能延續，屬市場推論。",
+        "en": "An intraday range of over 1,700 points on heavy turnover signals rising volatility near highs; with Fed hike bets and AI-stock rotation, short-term swings may persist. Market inference."
+      },
+      "sources": [
+        {
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/afe/202612020152.aspx"
+        }
+      ]
+    },
+    {
+      "id": "warren-buffett-dies-96",
+      "category": "economy",
+      "published_date": "2026-12-02",
+      "published_at": null,
+      "title": {
+        "zh-TW": "「股神」巴菲特辭世，享壽96歲；波克夏由接班人阿貝爾領導",
+        "en": "Warren Buffett dies at 96; Berkshire Hathaway led by successor Greg Abel"
+      },
+      "summary": {
+        "zh-TW": "Yahoo財經報導，波克夏海瑟威發布聲明，前執行長、名譽董事長巴菲特於美東時間12月1日辭世，享壽96歲。巴菲特已於2025年底卸任執行長，由親自挑選的接班人阿貝爾領導公司；阿貝爾稱他是史上最偉大的投資人。巴菲特承諾在2034年前透過基金會捐出逾99%財富。庫克、蓋茲等企業與政界領袖發表悼念。報導未說明死因。",
+        "en": "Yahoo Finance said Berkshire Hathaway announced that Warren Buffett, its former CEO and chairman emeritus, died on Dec 1 (US) at 96. He stepped down as CEO at the end of 2025, handing the company to his chosen successor Greg Abel, who called him the greatest investor of all time. Buffett pledged over 99% of his fortune to foundations by 2034. No cause of death was given."
+      },
+      "impact": {
+        "zh-TW": "經營權已於2025年底交接，對波克夏日常營運的直接影響有限；市場可能關注其持股家族信託安排與長期投資風格是否改變，屬推論。",
+        "en": "Leadership passed to Abel at end-2025, so direct operating impact on Berkshire may be limited; markets may watch the family trust arrangements for his shares and any shift in long-term investment style. Inference."
+      },
+      "sources": [
+        {
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html"
         }
       ]
     }
@@ -141,16 +137,62 @@
         "en": "Semiconductors"
       },
       "reason": {
-        "zh-TW": "報導直接提及台積電亞利桑那第五期將於12月4日動土，美國投資承諾累計2,650億美元；同時為輝達等AI晶片主要代工廠，聽證與出口管制動向亦相關。",
-        "en": "Directly named: TSMC's Arizona Phase 5 breaks ground Dec 4, with US commitments totaling $265bn; it is also the main foundry for Nvidia and other AI chips, so hearings and export rules matter."
+        "zh-TW": "輝達擴大美國製造的公告直接點名台積電，亞利桑那前三座廠預期創造6,000個直接職缺；同時為輝達Vera Rubin等AI晶片主要代工廠。",
+        "en": "Directly named in Nvidia's US manufacturing announcement, with TSMC Arizona's first three fabs expected to create 6,000 direct jobs; it is also the main foundry for Nvidia AI chips such as Vera Rubin."
       },
       "risk": {
-        "zh-TW": "海外擴廠成本可能壓抑毛利；美中出口管制與AI需求疑慮可能影響評價；動土為預定活動，產能時程仍待實現。",
-        "en": "Overseas expansion costs may weigh on margins; US-China export rules and AI demand doubts may hit valuation; the groundbreaking is scheduled and capacity timing is unrealized."
+        "zh-TW": "美國擴廠成本可能壓抑毛利；Fed升息與殖利率上行可能壓抑高評價科技股；出口管制與輝達國會聽證結果仍不確定。",
+        "en": "US expansion costs may weigh on margins; Fed hikes and higher yields may pressure richly valued tech; export controls and Nvidia hearing outcomes remain uncertain."
       },
       "article_ids": [
-        "tsmc-arizona-phase5-groundbreak",
-        "huang-congress-china-chips"
+        "nvidia-us-manufacturing-taiwan-partners",
+        "nvidia-kyber-galaxy-space-rack"
+      ],
+      "relationship": "direct"
+    },
+    {
+      "symbol": "2317.TW",
+      "name": {
+        "zh-TW": "鴻海",
+        "en": "Hon Hai Precision (Foxconn)"
+      },
+      "sector": {
+        "zh-TW": "其他電子／AI伺服器組裝",
+        "en": "Electronics / AI server assembly"
+      },
+      "reason": {
+        "zh-TW": "報導直接提及鴻海將生產基於輝達DSX POD設計的貨櫃式資料中心，預計2027年初開始交貨；此為計畫，尚未出貨。",
+        "en": "Directly named: Hon Hai plans to build container data centers on Nvidia's DSX POD design, with deliveries expected from early 2027. This is a plan; nothing has shipped."
+      },
+      "risk": {
+        "zh-TW": "新產品交貨時程可能延後；美國生產成本與關稅政策變化；消費電子比重高且毛利偏低。",
+        "en": "New product delivery timing may slip; US production costs and tariff policy changes; heavy consumer-electronics exposure and thin margins."
+      },
+      "article_ids": [
+        "nvidia-us-manufacturing-taiwan-partners"
+      ],
+      "relationship": "direct"
+    },
+    {
+      "symbol": "3231.TW",
+      "name": {
+        "zh-TW": "緯創",
+        "en": "Wistron"
+      },
+      "sector": {
+        "zh-TW": "電腦及週邊／AI伺服器",
+        "en": "Computers / AI servers"
+      },
+      "reason": {
+        "zh-TW": "輝達公告直接點名緯創，其德州廠已創造逾500個職缺，為輝達美國在地生產夥伴之一。",
+        "en": "Directly named by Nvidia; Wistron's Texas plant has already created over 500 jobs, making it one of Nvidia's US production partners."
+      },
+      "risk": {
+        "zh-TW": "美國廠初期營運成本與良率挑戰；AI客戶資本支出波動；客戶集中度高。",
+        "en": "Early-stage US plant costs and yield challenges; swings in AI customer capex; high customer concentration."
+      },
+      "article_ids": [
+        "nvidia-us-manufacturing-taiwan-partners"
       ],
       "relationship": "direct"
     },
@@ -165,64 +207,15 @@
         "en": "Computers / AI servers"
       },
       "reason": {
-        "zh-TW": "為輝達平台AI伺服器主要代工廠之一；OpenAI募資不順與輝達聽證可能影響市場對AI算力投資的看法，屬產業推論，報導未直接提及廣達。",
-        "en": "A major ODM for Nvidia-based AI servers; OpenAI's funding struggles and Nvidia's hearings may shape views on AI compute spending. Industry inference; Quanta is not named in the reports."
+        "zh-TW": "為輝達NVL72等AI伺服器機櫃主要代工廠之一；Kyber Galaxy為NVL72縮小版，可觀察太空資料中心是否延伸機櫃需求，屬產業推論，報導未提及廣達。",
+        "en": "A major ODM for Nvidia NVL72-class AI racks; Kyber Galaxy is a scaled-down NVL72, so it is worth watching whether orbital data centers extend rack demand. Industry inference; Quanta is not named."
       },
       "risk": {
-        "zh-TW": "AI客戶資本支出若放緩，伺服器出貨可能受影響；毛利率偏低、客戶集中與出口管制變化。",
-        "en": "Slower AI customer capex could hit server shipments; thin margins, customer concentration and export-control changes."
+        "zh-TW": "太空資料中心仍屬計畫且由輝達與SpaceX主導，未必帶來訂單；AI資本支出放緩與毛利偏低。",
+        "en": "Orbital data centers are still a plan led by Nvidia and SpaceX and may bring no orders; slower AI capex and thin margins."
       },
       "article_ids": [
-        "openai-20b-round-struggles",
-        "huang-congress-china-chips"
-      ],
-      "relationship": "industry_inference"
-    },
-    {
-      "symbol": "2317.TW",
-      "name": {
-        "zh-TW": "鴻海",
-        "en": "Hon Hai Precision (Foxconn)"
-      },
-      "sector": {
-        "zh-TW": "其他電子／AI伺服器組裝",
-        "en": "Electronics / AI server assembly"
-      },
-      "reason": {
-        "zh-TW": "為輝達AI伺服器機櫃主要組裝廠之一，AI資金面與輝達治理、出口管制消息可能影響市場對其AI業務的預期；屬產業推論，報導未直接提及。",
-        "en": "A key assembler of Nvidia AI server racks; AI funding and Nvidia governance and export-control news may sway expectations for its AI business. Industry inference; not named in the reports."
-      },
-      "risk": {
-        "zh-TW": "AI訂單節奏不確定、消費電子比重高且毛利偏低；匯率與美國關稅政策變化。",
-        "en": "Uncertain AI order timing, heavy consumer-electronics exposure and thin margins; currency and US tariff policy changes."
-      },
-      "article_ids": [
-        "openai-20b-round-struggles",
-        "huang-congress-china-chips"
-      ],
-      "relationship": "industry_inference"
-    },
-    {
-      "symbol": "2308.TW",
-      "name": {
-        "zh-TW": "台達電",
-        "en": "Delta Electronics"
-      },
-      "sector": {
-        "zh-TW": "電子零組件／電源",
-        "en": "Electronic components / power"
-      },
-      "reason": {
-        "zh-TW": "提供資料中心電源與散熱方案，屬電子與電力設備產業；11月PMI顯示電子與電力機械產業同步放緩，可作為觀察AI基礎建設需求的指標之一，屬產業推論。",
-        "en": "Supplies data-center power and cooling; November PMI showed electronics and electrical machinery both slowing, making it one gauge of AI infrastructure demand. Industry inference."
-      },
-      "risk": {
-        "zh-TW": "AI資料中心建置若延後可能影響需求；原物料成本與匯率波動；評價對AI情緒敏感。",
-        "en": "Delays in AI data-center builds could hurt demand; raw-material costs and FX swings; valuation is sensitive to AI sentiment."
-      },
-      "article_ids": [
-        "taiwan-pmi-november-slows",
-        "openai-20b-round-struggles"
+        "nvidia-kyber-galaxy-space-rack"
       ],
       "relationship": "industry_inference"
     },
@@ -237,15 +230,16 @@
         "en": "Financials / insurance"
       },
       "reason": {
-        "zh-TW": "旗下壽險持有大量美元債券，Fed升息預期、美債殖利率與新台幣匯率變動可能影響投資收益與避險成本；屬產業推論，報導未直接提及。",
-        "en": "Its life insurer holds large USD bond portfolios, so Fed hike bets, Treasury yields and TWD moves may affect investment income and hedging costs. Industry inference; not named in reports."
+        "zh-TW": "旗下壽險持有大量美元債券，Fed升息預期與美債殖利率變動可能影響投資收益與避險成本；12月2日台股金融類股跌0.7%。屬產業推論，報導未直接提及。",
+        "en": "Its life insurer holds large USD bond portfolios, so Fed hike bets and Treasury yields may affect investment income and hedging costs; Taiwan financials fell 0.7% on Dec 2. Industry inference; not named."
       },
       "risk": {
-        "zh-TW": "殖利率上升可能造成債券評價損失；匯率劇烈波動增加避險成本；股市回檔影響投資收益。",
-        "en": "Rising yields may cause bond valuation losses; sharp FX swings raise hedging costs; equity pullbacks hurt investment income."
+        "zh-TW": "殖利率上升可能造成債券評價損失；新台幣匯率波動增加避險成本；股市震盪影響投資收益。",
+        "en": "Rising yields may cause bond valuation losses; TWD swings raise hedging costs; equity volatility hurts investment income."
       },
       "article_ids": [
-        "markets-december-rebound-fed"
+        "us-adp-november-fed-hike",
+        "taiex-falls-288-dec2"
       ],
       "relationship": "industry_inference"
     }
