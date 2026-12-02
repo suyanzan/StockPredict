@@ -89,3 +89,22 @@ def test_collection_failure_propagates_to_exit_status(monkeypatch, failed):
 
     monkeypatch.setattr(scoreboard, "run_job", run_job)
     assert scheduled_collection.main() == int(failed)
+
+
+@pytest.mark.parametrize(
+    ("check", "code"),
+    [
+        ({"status": "current", "taiwan": "saved", "adr": "us_rate_limited"}, 0),
+        ({"status": "current", "taiwan": "already_saved", "adr": "us_connection_failed"}, 0),
+        ({"status": "current", "taiwan": "source_unavailable", "adr": "us_rate_limited"}, 1),
+        ({"status": "current", "taiwan": "saved", "adr": "invalid_factor_data"}, 1),
+        ({"status": "unavailable", "reason": "us_rate_limited"}, 1),
+        ({"status": "current", "taiwan": "saved", "preopen_missing": True}, 1),
+    ],
+)
+def test_transient_adr_only_failure_does_not_fail_the_tick(monkeypatch, check, code):
+    from stockpredict import scheduled_collection, scoreboard
+
+    monkeypatch.setattr(scheduled_collection, "scheduled_phase", lambda now: "preopen")
+    monkeypatch.setattr(scoreboard, "run_job", lambda *, phase: [{"symbol": "2303.TW", **check}])
+    assert scheduled_collection.main() == code

@@ -1,4 +1,4 @@
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 
 import psycopg
 import pytest
@@ -601,7 +601,11 @@ def test_direct_adr_failure_keeps_taiwan_archive_and_never_uses_csv(database, mo
     monkeypatch.setattr(main, "twse_data", feed)
     monkeypatch.setattr(main, "overnight_factors", unavailable)
     monkeypatch.setattr(main, "auto_csv_factors", lambda *a: pytest.fail("No CSV fallback"))
+    slept = []
+    monkeypatch.setattr(score, "_sleep", slept.append)
     checks = score.run_job()
+    # NOW is one second before the 09:00 cutoff, so no backoff may delay capture.
+    assert slept == []
     assert all(c["taiwan"] == "saved" for c in checks)
     assert {c["symbol"] for c in checks if c.get("adr") == reason} == {"2303.TW", "2330.TW"}
     assert set(collection_failures(checks)) == {"2303.TW", "2330.TW"}
@@ -634,3 +638,34 @@ def test_direct_adr_failure_keeps_taiwan_archive_and_never_uses_csv(database, mo
     assert not collection_failures(recovered_checks)
     with database() as conn:
         assert conn.execute("SELECT count(*) AS n FROM sp_predictions").fetchone()["n"] == 5
+
+
+def test_adr_retry_recovers_within_one_tick(monkeypatch):
+    calls, slept = [], []
+    results = [
+        {"market_context": {"status": "unavailable", "reason": "us_rate_limited"}},
+        {"market_context": {"status": "ready", "scenario_forecast": PATH}},
+    ]
+
+    def analyze():
+        calls.append(1)
+        return results[len(calls) - 1]
+
+    monkeypatch.setattr(score, "_sleep", slept.append)
+    far = datetime.now(timezone.utc) + timedelta(hours=1)
+    assert score._adr_with_retry(analyze, "2303.TW", far)["market_context"]["status"] == "ready"
+    assert len(calls) == 2 and slept == [score.ADR_RETRY_DELAYS[0]]
+
+
+def test_adr_retry_never_sleeps_past_capture_cutoff(monkeypatch):
+    monkeypatch.setattr(score, "_sleep", lambda s: pytest.fail("Must not sleep past cutoff"))
+    limited = {"market_context": {"status": "unavailable", "reason": "us_rate_limited"}}
+    soon = datetime.now(timezone.utc) + timedelta(seconds=30)
+    assert score._adr_with_retry(lambda: limited, "2303.TW", soon) is limited
+
+
+def test_non_transient_adr_reason_is_not_retried(monkeypatch):
+    monkeypatch.setattr(score, "_sleep", lambda s: pytest.fail("No retry"))
+    waiting = {"market_context": {"status": "unavailable", "reason": "missing_us_sessions"}}
+    far = datetime.now(timezone.utc) + timedelta(hours=1)
+    assert score._adr_with_retry(lambda: waiting, "2303.TW", far) is waiting

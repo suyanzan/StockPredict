@@ -2,7 +2,8 @@
 
 import json
 import os
-from datetime import date, datetime, timezone
+import time
+from datetime import date, datetime, timedelta, timezone
 from math import isfinite
 from zoneinfo import ZoneInfo
 
@@ -20,6 +21,8 @@ router = APIRouter()
 SYMBOLS = ("2303.TW", "2330.TW", "2308.TW")
 SCENARIOS = ("taiwan", "adr")
 MODEL = "ar5_adr_directional_v1"
+ADR_RETRY_DELAYS = (30, 60)
+_sleep = time.sleep
 
 
 def scenarios_for(symbol):
@@ -384,6 +387,39 @@ def captured_close(symbol, now):
     return day if row else None
 
 
+def _adr_with_retry(analyze, symbol, cutoff):
+    """Retry transient US-provider errors in-process, never past the capture cutoff."""
+    from stockpredict.market_data import clear_cache
+    from stockpredict.monitoring import ADR_TRANSIENT
+
+    for delay in (*ADR_RETRY_DELAYS, None):
+        result = analyze()
+        context = result.get("market_context", {}) if isinstance(result, dict) else {}
+        reason = context.get("reason")
+        if (
+            reason not in ADR_TRANSIENT
+            or delay is None
+            or datetime.now(timezone.utc) + timedelta(seconds=delay + 60) >= cutoff
+        ):
+            return result
+        print(
+            json.dumps(
+                {
+                    "status": "retrying",
+                    "symbol": symbol,
+                    "scenario": "adr",
+                    "reason": reason,
+                    "next_attempt_seconds": delay,
+                }
+            ),
+            flush=True,
+        )
+        _sleep(delay)
+        # The in-process cooldown cache would otherwise short-circuit the retry.
+        clear_cache()
+    raise AssertionError("unreachable")
+
+
 def run_job(*, phase="all"):
     """Run periodically; source failures are recorded without substituting older sessions."""
     if phase not in {"all", "preopen", "close"}:
@@ -419,15 +455,27 @@ def run_job(*, phase="all"):
                     if scenario in saved_scenarios:
                         details[scenario] = "already_saved"
                         continue
-                    result = _market_analysis(
-                        symbol,
-                        "twse",
-                        5,
-                        "zh-TW",
-                        "none" if scenario == "taiwan" else "us_overnight",
-                        # Fetch completed US sessions in this scheduled process.
-                        # The web UI's optional CSV source is independent of capture.
-                        factor_download_source="yahoo",
+
+                    def analyze(scenario=scenario):
+                        return _market_analysis(
+                            symbol,
+                            "twse",
+                            5,
+                            "zh-TW",
+                            "none" if scenario == "taiwan" else "us_overnight",
+                            # Fetch completed US sessions in this scheduled process.
+                            # The web UI's optional CSV source is independent of capture.
+                            factor_download_source="yahoo",
+                        )
+
+                    result = (
+                        analyze()
+                        if scenario == "taiwan"
+                        else _adr_with_retry(
+                            analyze,
+                            symbol,
+                            opens_at(next_session(date.fromisoformat(points[-1]["date"]))),
+                        )
                     )
                     if not isinstance(result, dict):
                         details[scenario] = "source_unavailable"
