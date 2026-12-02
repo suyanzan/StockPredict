@@ -44,7 +44,7 @@ def run_monitor():
 def main():
     import json
 
-    from stockpredict.monitoring import collection_failures
+    from stockpredict.monitoring import adr_transient_only, collection_failures
     from stockpredict.scoreboard import run_job
 
     phase = scheduled_phase(datetime.now(timezone.utc))
@@ -57,7 +57,18 @@ def main():
     print(f"Starting scheduled {phase} collection", flush=True)
     checks = run_job(phase=phase)
     print(json.dumps(checks, ensure_ascii=False))
-    return 1 if collection_failures(checks) else 0
+    failed = set(collection_failures(checks))
+    # Taiwan is archived and only the ADR provider was briefly limited: the next
+    # tick retries, and the 09:50 health check still alerts if it never recovers.
+    deferred = {c["symbol"] for c in checks if c["symbol"] in failed and adr_transient_only(c)}
+    if deferred:
+        print(
+            "WARNING: ADR source temporarily unavailable for "
+            + ", ".join(sorted(deferred))
+            + "; Taiwan forecasts saved, ADR will be retried next tick",
+            flush=True,
+        )
+    return 1 if failed - deferred else 0
 
 
 if __name__ == "__main__":

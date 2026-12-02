@@ -127,6 +127,21 @@ def scenario_failure(check):
     return bool(scenario_failures(check))
 
 
+# Provider hiccups the scheduled job retries and the next tick re-attempts.
+ADR_TRANSIENT = frozenset({"us_rate_limited", "us_connection_failed", "us_unavailable"})
+
+
+def adr_transient_only(check):
+    """Taiwan archived; only the ADR scenario hit a transient US-provider error."""
+    errors = scenario_failures(check)
+    return (
+        check.get("status") not in ("unavailable", "missing")
+        and not check.get("preopen_missing", False)
+        and set(errors) == {"adr"}
+        and errors["adr"] in ADR_TRANSIENT
+    )
+
+
 def collection_failures(checks):
     return [
         c["symbol"]
