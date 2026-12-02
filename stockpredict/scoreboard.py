@@ -455,6 +455,7 @@ def run_job(*, phase="all"):
                     if scenario in saved_scenarios:
                         details[scenario] = "already_saved"
                         continue
+
                     def analyze(scenario=scenario):
                         return _market_analysis(
                             symbol,

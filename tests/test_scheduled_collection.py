@@ -106,7 +106,5 @@ def test_transient_adr_only_failure_does_not_fail_the_tick(monkeypatch, check, c
     from stockpredict import scheduled_collection, scoreboard
 
     monkeypatch.setattr(scheduled_collection, "scheduled_phase", lambda now: "preopen")
-    monkeypatch.setattr(
-        scoreboard, "run_job", lambda *, phase: [{"symbol": "2303.TW", **check}]
-    )
+    monkeypatch.setattr(scoreboard, "run_job", lambda *, phase: [{"symbol": "2303.TW", **check}])
     assert scheduled_collection.main() == code
