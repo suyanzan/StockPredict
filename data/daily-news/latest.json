@@ -1,134 +1,138 @@
 {
   "version": 1,
   "status": "ready",
-  "brief_date": "2026-12-04",
-  "generated_at": "2026-12-04T07:45:30+08:00",
+  "brief_date": "2026-12-05",
+  "generated_at": "2026-12-05T07:45:09+08:00",
   "articles": [
     {
-      "id": "nvidia-huang-senate-chip-diversion",
-      "category": "ai",
+      "id": "us-chip-stocks-bitcoin-slide-dec4",
+      "category": "economy",
+      "published_date": "2026-12-05",
+      "published_at": "2026-12-05T06:20:00+08:00",
+      "title": {
+        "zh-TW": "美股科技股領跌，費半重挫6.4%，比特幣再跌近10%",
+        "en": "US tech leads Wall Street lower as chip index sinks 6.4% and bitcoin drops nearly 10% again"
+      },
+      "summary": {
+        "zh-TW": "中央社綜合外電報導，美股12月4日收低：道瓊跌396.08點（0.77%）收50,760.79點，標普500跌1.47%收7,297.07點，那斯達克跌2.37%收24,186.78點，費城半導體指數重挫6.40%收9,362.48點，前一日該指數曾大漲3.9%。報導稱科技股歷經數週震盪後不確定性升高。比特幣繼前一交易日跌12%後再跌9.83%至約48,384美元，主因市場擔憂AI威脅加密技術。",
+        "en": "CNA, citing foreign media, said US stocks fell on Dec 4: the Dow lost 0.77% to 50,760.79, the S&P 500 1.47% to 7,297.07 and the Nasdaq 2.37% to 24,186.78. The Philadelphia chip index sank 6.40% to 9,362.48, a day after rising 3.9%. It cited rising uncertainty after weeks of choppy tech trading. Bitcoin fell another 9.83% to about $48,384 on fears AI threatens encryption."
+      },
+      "impact": {
+        "zh-TW": "半導體股單日大幅回檔，台股電子權值股下週開盤可能承壓，屬推論；加密資產連續重挫顯示風險偏好轉弱，Fed下週升息預期下波動可能延續，屬市場推論。",
+        "en": "The sharp one-day chip selloff may weigh on Taiwan's tech heavyweights when trading resumes; inference. Back-to-back crypto losses signal weaker risk appetite, and volatility may persist ahead of next week's expected Fed hike; market inference."
+      },
+      "sources": [
+        {
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/afe/202612050011.aspx"
+        },
+        {
+          "publisher": "聯合新聞網（中央社）",
+          "url": "https://udn.com/news/story/6811/9921483"
+        }
+      ]
+    },
+    {
+      "id": "taiex-falls-1079-dec4",
+      "category": "economy",
       "published_date": "2026-12-04",
-      "published_at": "2026-12-03T12:53:00-08:00",
+      "published_at": "2026-12-04T16:19:00+08:00",
       "title": {
-        "zh-TW": "黃仁勳赴美參院銀行委員會作證，晶片轉運中國問題遭兩黨議員質詢",
-        "en": "Jensen Huang faces bipartisan Senate grilling over Nvidia chips diverted to China"
+        "zh-TW": "台股開高走低重挫1,079點收40,963點，外資賣超412億元",
+        "en": "TAIEX reverses to sink 1,079 points to 40,963 as foreigners sell NT$41.2bn"
       },
       "summary": {
-        "zh-TW": "中央社報導，黃仁勳在眾院閉門約談中承認部分輝達晶片曾被轉運至中國；Yahoo財經報導，他於美東12月3日出席參議院銀行委員會公開聽證，稱未察覺合作夥伴Megaspeed有疑慮，將配合執法調查但尚無結論。多名參議員質疑其說法，有議員稱聯邦文件顯示晶片遭轉用，並有人提議傳喚輝達董事會。輝達本週已宣布擴大出口管制合規計畫、新設法遵長。報導未提及聽證後有正式立法或委員會行動。",
-        "en": "CNA said Huang admitted in a closed-door House session that some Nvidia chips were transshipped to China. Yahoo Finance said at a public Senate Banking hearing on Dec 3 (US) he said no red flags were raised about partner Megaspeed and Nvidia will aid law enforcement. Senators of both parties doubted him; one sought a board subpoena. Nvidia earlier expanded export compliance. No formal action yet."
+        "zh-TW": "中央社報導，加權指數12月4日盤中高點42,466點後翻黑，終場跌1,079.63點（2.57%）收40,963.46點，震盪達1,528點，成交8,507.7億元；週線仍漲1,655點連2紅。外資賣超412.18億元。台積電跌2.38%收2,260元，聯發科跌3.63%，金融股跌1.73%，國泰金、富邦金跌近4%；電信股逆勢小漲，資訊服務類股因AI資安需求上漲。分析師指黃仁勳國會作證再引發AI晶片出口管制疑慮及獲利了結。",
+        "en": "CNA said the TAIEX hit 42,466 on Dec 4 then reversed to close down 1,079.63 points (2.57%) at 40,963.46, still up 1,655 points for the week. Foreigners sold a net NT$41.22bn. TSMC fell 2.38% to NT$2,260 and MediaTek 3.63%; financials lost 1.73% with Cathay and Fubon down nearly 4%. Telecoms edged up. Analysts cited renewed export-control worries after Huang's testimony and profit-taking."
       },
       "impact": {
-        "zh-TW": "出口管制與合規風險升溫，國會2027年擬再舉行公開聽證，屬預定活動；若後續擴大管制或調查，可能影響AI晶片與伺服器供應鏈出貨節奏，屬推論。輝達股價當日小跌約0.8%。",
-        "en": "Export-control and compliance risk is rising, with a public House hearing planned for 2027. Any wider controls or probes could affect AI chip and server supply-chain shipments; this is inference. Nvidia shares slipped about 0.8% that day."
-      },
-      "sources": [
-        {
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html"
-        },
-        {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612030020.aspx"
-        }
-      ]
-    },
-    {
-      "id": "nsa-quantum-encryption-bitcoin-drop",
-      "category": "ai",
-      "published_date": "2026-12-03",
-      "published_at": "2026-12-03T07:15:00-08:00",
-      "title": {
-        "zh-TW": "美國NSA籲加速導入抗量子加密，科技巨頭聯合表態，比特幣跌至兩年低點",
-        "en": "NSA urges faster quantum-proof encryption, Big Tech backs it, and bitcoin hits a two-year low"
-      },
-      "summary": {
-        "zh-TW": "Yahoo財經報導，美國國家安全局12月2日要求敏感系統「立即加速」改用抗量子加密，稱AI公司私下揭露影響部分加密的「近期發現」，但未具名。Amazon、Anthropic、Apple、Google、微軟、OpenAI等八家公司聯合表態支持。比特幣跌逾10%、一度跌破5.1萬美元，為2024年8月以來低點；Strategy股價早盤跌約15%，資安股則漲逾10%。Anthropic先前稱其發現目前不具實際安全影響。",
-        "en": "Yahoo Finance said the NSA on Dec 2 told sensitive-system operators to immediately accelerate moves to quantum-proof encryption, citing undisclosed AI-company discoveries. Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and others backed it. Bitcoin fell over 10%, briefly below $51,000, its lowest since Aug 2024; Strategy sank about 15% while cybersecurity stocks rose over 10%."
-      },
-      "impact": {
-        "zh-TW": "AI加速發現加密弱點成為新風險議題，可能推升資安與加密升級支出，但目前尚無足以破解比特幣的量子電腦；加密資產波動可能外溢至風險資產情緒，屬推論。",
-        "en": "AI-driven discovery of encryption weaknesses is a new risk theme that may lift security and crypto-upgrade spending, though no quantum computer can yet break bitcoin. Crypto volatility may spill into broader risk sentiment; inference."
-      },
-      "sources": [
-        {
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html"
-        }
-      ]
-    },
-    {
-      "id": "us-ism-services-november",
-      "category": "economy",
-      "published_date": "2026-12-03",
-      "published_at": null,
-      "title": {
-        "zh-TW": "美國11月ISM服務業指數升至55.8優於預期，新訂單創近五年高",
-        "en": "US ISM services index rises to 55.8 in November, beating forecasts as orders hit near five-year high"
-      },
-      "summary": {
-        "zh-TW": "Investing.com刊登路透報導，美國11月ISM服務業指數由54.5升至55.8，高於經濟學家預期的54.5。新訂單指數由55.9升至61.9，為2021年12月以來最高；物價指數由73.0降至68.5但仍偏高；就業指數由51.4降至48.9，落入萎縮區。報導指出，市場預期Fed下週升息一碼至4.00%–4.25%，部分經濟學家預期1月再升息，此為預估。",
-        "en": "Investing.com, citing Reuters, said the US ISM services index rose to 55.8 in November from 54.5, above the 54.5 forecast. New orders hit 61.9, the highest since Dec 2021; prices paid eased to 68.5 from 73.0 but stay high; employment fell to 48.9, in contraction. The Fed is expected to hike 25bp next week to 4.00%-4.25%, and some economists see another hike in January (forecasts)."
-      },
-      "impact": {
-        "zh-TW": "服務業需求強、物價仍高，支持Fed升息預期；就業分項轉弱則顯示勞動市場降溫。高利率環境可能壓抑高評價科技股評價，並影響新台幣匯率與壽險避險成本，屬推論。",
-        "en": "Strong services demand and sticky prices support Fed hike expectations, while the weak jobs gauge shows labor cooling. Higher rates may pressure richly valued tech and affect the Taiwan dollar and insurer hedging costs; inference."
-      },
-      "sources": [
-        {
-          "publisher": "Investing.com (Reuters)",
-          "url": "https://www.investing.com/news/economy-news/us-services-sector-activity-rises-in-november-as-orders-jump-to-near-fiveyear-high-5064910"
-        }
-      ]
-    },
-    {
-      "id": "taiex-rises-791-dec3",
-      "category": "economy",
-      "published_date": "2026-12-03",
-      "published_at": "2026-12-03T13:42:00+08:00",
-      "title": {
-        "zh-TW": "台股反彈791點收42,043點，台達電、台光電漲停，塑膠類股大漲6.3%",
-        "en": "TAIEX rebounds 791 points to 42,043 as Delta and EMC hit limit-up and plastics jump 6.3%"
-      },
-      "summary": {
-        "zh-TW": "中央社報導，加權指數12月3日開低走高，終場漲791.08點收42,043.09點，成交金額約7,592億元，較前日萎縮。台積電收2,315元、漲5元；電子類股漲逾2%，台達電、台光電漲停；塑膠類股漲6.3%，南亞漲逾8%；玻璃、機電類股漲逾3%。千元股增至36檔。報導未說明個股上漲原因。前一晚美費城半導體指數跌2.59%。",
-        "en": "CNA said the TAIEX opened lower on Dec 3 but closed up 791.08 points at 42,043.09 on lighter turnover of about NT$759.2bn. TSMC rose NT$5 to NT$2,315; electronics gained over 2% with Delta and EMC at limit-up; plastics jumped 6.3% led by Nan Ya, up over 8%. The report gave no reasons for the moves. The Philadelphia chip index had fallen 2.59% overnight."
-      },
-      "impact": {
-        "zh-TW": "台股在前日大跌後快速收復42,000點，但量能萎縮、領漲族群分散，顯示資金在電子與傳產間輪動；輝達聽證與Fed決議前波動可能延續，屬市場推論。",
-        "en": "The index quickly reclaimed 42,000 after the prior drop, but on lower volume with broad rotation between tech and old-economy stocks. Volatility may persist ahead of Nvidia hearing fallout and the Fed decision; market inference."
-      },
-      "sources": [
-        {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612030137.aspx"
-        },
-        {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612030142.aspx"
-        }
-      ]
-    },
-    {
-      "id": "longtan-science-park-expansion",
-      "category": "economy",
-      "published_date": "2026-12-03",
-      "published_at": "2026-12-03T18:38:00+08:00",
-      "title": {
-        "zh-TW": "行政院核定龍潭科學園區擴建104公頃，面積近倍增",
-        "en": "Cabinet approves 104-hectare expansion of Longtan Science Park, nearly doubling its size"
-      },
-      "summary": {
-        "zh-TW": "中央社英文網報導，竹科管理局表示行政院12月2日核定桃園龍潭園區擴建計畫，新增104.65公頃，現有面積106.94公頃。因竹科與龍潭園區已滿租且半導體業者有擴廠需求。管理局預估完工後年產值5,500億元、新增約4,500個就業，屬預估；目標2028年完成用地取得。報導指出台積電過去曾因地方反對撤回龍潭先進製程設廠計畫，目前未有公司確認進駐。",
-        "en": "Focus Taiwan said the Hsinchu Science Park Bureau reported Cabinet approval on Dec 2 to expand Taoyuan's Longtan park by 104.65 ha from 106.94 ha, as Hsinchu and Longtan are fully leased and chipmakers want room. The bureau estimates NT$550bn in annual output and about 4,500 jobs, with land acquisition targeted by 2028. TSMC earlier dropped a Longtan fab plan; no company has committed."
-      },
-      "impact": {
-        "zh-TW": "園區擴建有助緩解半導體用地瓶頸，但土地取得、環評與水電規劃仍需數年，產值為預估；台積電是否重新評估進駐僅屬市場揣測，尚未確認。",
-        "en": "The expansion may ease land shortages for chipmakers, but land acquisition, environmental reviews and utilities will take years and output is an estimate. Whether TSMC reconsiders Longtan is speculation, unconfirmed."
+        "zh-TW": "分析師指出投資人在Fed下週會議前轉趨謹慎；隔夜費半大跌6.4%，下週一電子股可能續受壓，電信等防禦股相對抗跌，屬推論。",
+        "en": "Analysts said investors are cautious before next week's Fed meeting. With the US chip index down 6.4% overnight, tech may stay under pressure on Monday while defensive telecoms hold up better; inference."
       },
       "sources": [
         {
           "publisher": "Focus Taiwan (CNA)",
-          "url": "https://focustaiwan.tw/business/202612030024"
+          "url": "https://focustaiwan.tw/business/202612040013"
+        },
+        {
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/afe/202612040151.aspx"
+        }
+      ]
+    },
+    {
+      "id": "asia-ai-infra-loans-delayed",
+      "category": "ai",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T23:19:00+08:00",
+      "title": {
+        "zh-TW": "路透：美國晶片出口新規上路後，亞洲AI基礎設施聯貸遭延宕",
+        "en": "Reuters: Asian AI infrastructure loans stall after new US chip export rules"
+      },
+      "summary": {
+        "zh-TW": "中央社引述路透報導，美國11月19日生效的出口新規要求先進晶片輸往印尼、馬來西亞、新加坡、泰國與巴西須取得許可，向中國總部企業遠端提供大量算力也須許可。銀行因此加強審查，印尼雲端業者Zankore最多31億美元的聯貸已暫停，美國PaleBlueDot的韓國據點也遭銀行詢問。消息來自匿名人士，許可是否核發及時程未明。",
+        "en": "CNA, citing Reuters, said new US rules effective Nov 19 require licenses for advanced chips shipped to Indonesia, Malaysia, Singapore, Thailand and Brazil, and for large remote compute to China-based firms. Banks have tightened checks: a loan of up to $3.1bn for Indonesian cloud firm Zankore is paused and lenders queried PaleBlueDot's Korea site. Sources were anonymous; license timing is unclear."
+      },
+      "impact": {
+        "zh-TW": "若許可長期延宕，東南亞AI資料中心建置與伺服器拉貨節奏可能放緩，並加深AI信貸疑慮，屬推論；報導未提及台灣公司。",
+        "en": "If licenses are delayed for long, Southeast Asian AI data center builds and server orders could slow and AI credit worries may deepen; inference. No Taiwanese company was named."
+      },
+      "sources": [
+        {
+          "publisher": "中央社 CNA（路透）",
+          "url": "https://www.cna.com.tw/news/aopl/202612040322.aspx"
+        }
+      ]
+    },
+    {
+      "id": "taiwan-fx-reserves-record-outflow",
+      "category": "economy",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T18:20:00+08:00",
+      "title": {
+        "zh-TW": "外資11月淨匯出創單月新高，台灣外匯存底連三降至5,896億美元",
+        "en": "Record November foreign outflows push Taiwan FX reserves down a third month to $589.6bn"
+      },
+      "summary": {
+        "zh-TW": "中央社報導，央行公布11月底外匯存底5,896.38億美元，月減67.99億美元，連3個月下降、為2025年5月以來低點；外資11月因台股賣壓匯出創紀錄。央行稱外資賣超並非因台美利差，而是全球科技股修正與資產再平衡，並加大干預穩匯。新台幣12月4日收32.981元、貶3.5分；央行外匯局長預估美國升息、通膨受控後強勢美元將見頂，屬官方看法。",
+        "en": "CNA said central bank FX reserves fell $6.80bn to $589.64bn at end-November, a third monthly drop and the lowest since May 2025, after record foreign outflows amid a stock selloff. The bank blamed a global tech correction and rebalancing, not rate gaps,. The NT dollar closed at 32.981 on Dec 4; a central bank official said the strong dollar should peak once the Fed hikes and inflation eases."
+      },
+      "impact": {
+        "zh-TW": "資金外流與新台幣在33元附近震盪，可能影響外資對台股權值股的部位與壽險業避險成本；央行對美元見頂的看法屬預估，尚待驗證，屬推論。",
+        "en": "Outflows and a NT dollar hovering near 33 may affect foreign positioning in Taiwan's large caps and insurers' hedging costs. The central bank's view that the dollar will peak is a forecast, not a fact; inference."
+      },
+      "sources": [
+        {
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/afe/202612040244.aspx"
+        },
+        {
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/afe/202612040251.aspx"
+        }
+      ]
+    },
+    {
+      "id": "taiwan-sovereign-ai-corpus-growth",
+      "category": "ai",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T17:32:00+08:00",
+      "title": {
+        "zh-TW": "數位部：台灣主權AI訓練語料庫一年內成長逾十倍至65億詞元",
+        "en": "Taiwan's sovereign AI training corpus grows over tenfold to 6.5 billion tokens, ministry says"
+      },
+      "summary": {
+        "zh-TW": "中央社英文網報導，數位發展部表示，主權AI訓練語料庫在不到一年內由6億詞元增至65億詞元，逾200個政府機關提供超過8,000個資料集。鴻海、Google、國科會、工研院、華碩及大學已獲授權使用；業者Accelerate Private Machine Intelligence已用以訓練繁中模型，計劃用於司法、資安與金融。數位部將持續與國際AI公司合作。",
+        "en": "Focus Taiwan said the Ministry of Digital Affairs reported its sovereign AI corpus grew from 600 million to 6.5 billion tokens in under a year, with over 200 agencies contributing more than 8,000 datasets. Foxconn, Google, the NSTC, ITRI, Asustek and universities have access, and one firm has trained traditional Chinese models for judicial, cybersecurity and finance uses."
+      },
+      "impact": {
+        "zh-TW": "在地語料擴充有助繁中模型與政府、金融等垂直應用發展，但對企業營收的貢獻尚未量化；屬中長期產業推論。",
+        "en": "A larger local corpus may support traditional Chinese models and vertical uses in government and finance, but any revenue contribution is unquantified; longer-term industry inference."
+      },
+      "sources": [
+        {
+          "publisher": "Focus Taiwan (CNA)",
+          "url": "https://focustaiwan.tw/sci-tech/202612040017"
         }
       ]
     }
@@ -145,88 +149,67 @@
         "en": "Semiconductors"
       },
       "reason": {
-        "zh-TW": "12月3日收2,315元、漲5元；龍潭園區擴建報導直接提及台積電曾撤回當地設廠計畫，市場揣測是否重新評估，但未經公司確認；同時為輝達AI晶片主要代工廠。",
-        "en": "Closed up NT$5 at NT$2,315 on Dec 3. The Longtan report directly notes TSMC once dropped a fab plan there, with speculation it may reconsider, unconfirmed by the company. It is also Nvidia's main AI chip foundry."
+        "zh-TW": "12月4日跌2.38%收2,260元，報導直接提及；隔夜費半重挫6.4%，且出口管制疑慮升溫，可觀察權值股承接力道。",
+        "en": "Fell 2.38% to NT$2,260 on Dec 4 per the report; with the US chip index down 6.4% overnight and export-control worries rising, watch support for the heavyweight."
       },
       "risk": {
-        "zh-TW": "輝達晶片轉運調查若擴大出口管制，可能影響AI晶片需求；Fed升息壓抑高評價科技股；新廠用地與設廠時程不確定。",
-        "en": "Wider export controls from the Nvidia diversion probe could hit AI chip demand; Fed hikes may weigh on richly valued tech; new-site land and fab timing are uncertain."
+        "zh-TW": "美國晶片出口管制擴大、外資持續賣超、Fed升息壓抑科技股評價。",
+        "en": "Wider US chip export controls, continued foreign selling and Fed hikes weighing on tech valuations."
       },
       "article_ids": [
-        "taiex-rises-791-dec3",
-        "longtan-science-park-expansion",
-        "nvidia-huang-senate-chip-diversion"
+        "taiex-falls-1079-dec4",
+        "us-chip-stocks-bitcoin-slide-dec4"
       ],
       "relationship": "direct"
     },
     {
-      "symbol": "2308.TW",
+      "symbol": "2454.TW",
       "name": {
-        "zh-TW": "台達電",
-        "en": "Delta Electronics"
+        "zh-TW": "聯發科",
+        "en": "MediaTek"
       },
       "sector": {
-        "zh-TW": "電子零組件／電源管理",
-        "en": "Electronic components / power management"
+        "zh-TW": "半導體／IC設計",
+        "en": "Semiconductors / IC design"
       },
       "reason": {
-        "zh-TW": "中央社報導台達電12月3日強攻漲停，為電子類股主要推升力量之一；報導未說明上漲原因，可觀察後續是否有基本面消息支撐。",
-        "en": "CNA said Delta hit limit-up on Dec 3 and was a key driver of the electronics rally. The report gave no reason, so watch whether fundamental news follows."
+        "zh-TW": "報導指12月4日跌3.63%收3,850元，跌幅大於大盤；可觀察費半重挫後IC設計股的波動。",
+        "en": "Fell 3.63% to NT$3,850 on Dec 4, more than the index, per the report; watch IC design volatility after the US chip index slump."
       },
       "risk": {
-        "zh-TW": "漲停原因未明，短線急漲後可能波動加大；AI資料中心資本支出變化與出口管制調查可能影響電源需求。",
-        "en": "The cause of the limit-up move is unclear, so volatility may rise after a sharp gain; shifts in AI data center capex and export-control probes could affect power demand."
+        "zh-TW": "全球半導體股修正延續、AI晶片相關出口限制、高價股波動放大。",
+        "en": "An extended global chip correction, AI chip export curbs and amplified swings in high-priced shares."
       },
       "article_ids": [
-        "taiex-rises-791-dec3"
+        "taiex-falls-1079-dec4",
+        "us-chip-stocks-bitcoin-slide-dec4"
       ],
       "relationship": "direct"
     },
     {
-      "symbol": "1303.TW",
+      "symbol": "2317.TW",
       "name": {
-        "zh-TW": "南亞",
-        "en": "Nan Ya Plastics"
+        "zh-TW": "鴻海",
+        "en": "Hon Hai (Foxconn)"
       },
       "sector": {
-        "zh-TW": "塑膠",
-        "en": "Plastics"
+        "zh-TW": "電子代工／AI伺服器",
+        "en": "Electronics manufacturing / AI servers"
       },
       "reason": {
-        "zh-TW": "中央社報導南亞12月3日大漲逾8%，帶動塑膠類股指數上揚6.3%，為當日漲幅最大類股；前一日塑化類股曾跌3.43%，報導未說明反彈原因。",
-        "en": "CNA said Nan Ya jumped over 8% on Dec 3, leading the plastics index up 6.3%, the day's best sector, after plastics fell sharply the previous day. The report gave no reason for the rebound."
+        "zh-TW": "報導直接提及鴻海獲授權使用主權AI語料庫，且12月4日股價跌2.19%收223元；另東南亞AI基建聯貸延宕可能影響伺服器需求節奏，此部分為產業推論。",
+        "en": "Named as having access to the sovereign AI corpus and fell 2.19% to NT$223 on Dec 4. Separately, stalled Southeast Asian AI loans could affect server demand timing; that part is industry inference."
       },
       "risk": {
-        "zh-TW": "上漲原因未明且前後兩日波動劇烈；塑化景氣與油價變化；中國產能供給壓力。",
-        "en": "The rally lacks a stated cause and swings have been sharp; petrochemical cycle and oil price changes; supply pressure from Chinese capacity."
+        "zh-TW": "出口許可延宕拖慢海外資料中心建置、AI資本支出放緩、組裝毛利偏低。",
+        "en": "License delays slowing overseas data center builds, slower AI capex and thin assembly margins."
       },
       "article_ids": [
-        "taiex-rises-791-dec3"
+        "taiwan-sovereign-ai-corpus-growth",
+        "taiex-falls-1079-dec4",
+        "asia-ai-infra-loans-delayed"
       ],
       "relationship": "direct"
-    },
-    {
-      "symbol": "2382.TW",
-      "name": {
-        "zh-TW": "廣達",
-        "en": "Quanta Computer"
-      },
-      "sector": {
-        "zh-TW": "電腦及週邊／AI伺服器",
-        "en": "Computers / AI servers"
-      },
-      "reason": {
-        "zh-TW": "為輝達AI伺服器主要代工廠之一，輝達晶片轉運調查與合規強化可能影響伺服器出貨流向與客戶審查；屬產業推論，報導未提及廣達。",
-        "en": "A major ODM for Nvidia AI servers, so the chip-diversion probe and tighter compliance may affect server shipment routing and customer vetting. Industry inference; Quanta is not named."
-      },
-      "risk": {
-        "zh-TW": "出口管制擴大或客戶審查趨嚴可能延後出貨；AI資本支出放緩；伺服器組裝毛利偏低。",
-        "en": "Broader export controls or stricter customer vetting could delay shipments; slower AI capex; thin server assembly margins."
-      },
-      "article_ids": [
-        "nvidia-huang-senate-chip-diversion"
-      ],
-      "relationship": "industry_inference"
     },
     {
       "symbol": "2882.TW",
@@ -239,17 +222,41 @@
         "en": "Financials / insurance"
       },
       "reason": {
-        "zh-TW": "旗下壽險持有大量海外債券，ISM服務業數據強化Fed升息預期，美債殖利率與新台幣匯率變化可能影響投資收益與避險成本；屬產業推論，報導未提及。",
-        "en": "Its life insurer holds large overseas bond portfolios; strong ISM data reinforce Fed hike bets, and moves in Treasury yields and the Taiwan dollar may affect investment income and hedging costs. Industry inference; not named."
+        "zh-TW": "報導指12月4日跌3.88%收96.6元；旗下壽險持有大量海外資產，外資匯出與新台幣匯率變化可能影響避險成本，此部分為產業推論。",
+        "en": "Fell 3.88% to NT$96.6 on Dec 4 per the report. Its life insurer holds large overseas assets, so outflows and NT dollar moves may affect hedging costs; that part is industry inference."
       },
       "risk": {
-        "zh-TW": "殖利率上升可能造成債券評價損失；匯率波動推升避險成本；股市與加密資產震盪影響風險情緒。",
-        "en": "Rising yields may cause bond valuation losses; currency swings raise hedging costs; equity and crypto volatility may hurt risk sentiment."
+        "zh-TW": "匯率波動、美債殖利率上升造成評價損失、台股下跌影響投資收益。",
+        "en": "Currency swings, valuation losses from higher Treasury yields and weaker equity investment returns."
       },
       "article_ids": [
-        "us-ism-services-november"
+        "taiex-falls-1079-dec4",
+        "taiwan-fx-reserves-record-outflow"
       ],
-      "relationship": "industry_inference"
+      "relationship": "direct"
+    },
+    {
+      "symbol": "2412.TW",
+      "name": {
+        "zh-TW": "中華電",
+        "en": "Chunghwa Telecom"
+      },
+      "sector": {
+        "zh-TW": "通信網路",
+        "en": "Telecommunications"
+      },
+      "reason": {
+        "zh-TW": "報導指12月4日大盤重挫時中華電逆勢漲0.94%收161元，電信股被視為避險標的；可觀察市場震盪時的防禦性。",
+        "en": "Rose 0.94% to NT$161 on Dec 4 as the market slumped, with telecoms seen as a safe haven per the report; watch its defensive role amid volatility."
+      },
+      "risk": {
+        "zh-TW": "資金回流成長股時可能相對落後；升息環境下高股息股評價受壓；電信市場競爭。",
+        "en": "May lag if money rotates back to growth; higher rates can pressure yield stocks; telecom competition."
+      },
+      "article_ids": [
+        "taiex-falls-1079-dec4"
+      ],
+      "relationship": "direct"
     }
   ]
 }
