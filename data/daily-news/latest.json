@@ -1,138 +1,130 @@
 {
   "version": 1,
   "status": "ready",
-  "brief_date": "2026-12-05",
-  "generated_at": "2026-12-05T07:45:09+08:00",
+  "brief_date": "2026-12-06",
+  "generated_at": "2026-12-06T07:55:18+08:00",
   "articles": [
     {
-      "id": "us-chip-stocks-bitcoin-slide-dec4",
-      "category": "economy",
+      "id": "nvidia-10q-delay-taiwan-review",
+      "category": "ai",
       "published_date": "2026-12-05",
-      "published_at": "2026-12-05T06:20:00+08:00",
+      "published_at": "2026-12-05T08:43:00+08:00",
       "title": {
-        "zh-TW": "美股科技股領跌，費半重挫6.4%，比特幣再跌近10%",
-        "en": "US tech leads Wall Street lower as chip index sinks 6.4% and bitcoin drops nearly 10% again"
+        "zh-TW": "輝達延後提交季報並承認內控重大缺失，重查台灣受管制產品出貨",
+        "en": "Nvidia delays 10-Q, admits material control weakness and reviews controlled shipments in Taiwan"
       },
       "summary": {
-        "zh-TW": "中央社綜合外電報導，美股12月4日收低：道瓊跌396.08點（0.77%）收50,760.79點，標普500跌1.47%收7,297.07點，那斯達克跌2.37%收24,186.78點，費城半導體指數重挫6.40%收9,362.48點，前一日該指數曾大漲3.9%。報導稱科技股歷經數週震盪後不確定性升高。比特幣繼前一交易日跌12%後再跌9.83%至約48,384美元，主因市場擔憂AI威脅加密技術。",
-        "en": "CNA, citing foreign media, said US stocks fell on Dec 4: the Dow lost 0.77% to 50,760.79, the S&P 500 1.47% to 7,297.07 and the Nasdaq 2.37% to 24,186.78. The Philadelphia chip index sank 6.40% to 9,362.48, a day after rising 3.9%. It cited rising uncertainty after weeks of choppy tech trading. Bitcoin fell another 9.83% to about $48,384 on fears AI threatens encryption."
+        "zh-TW": "中央社報導，輝達通知美國證管會將延後提交截至10月25日的季報，因董事會對執行長黃仁勳等人的獨立調查仍在進行；公司認定內部控制有重大缺失，但稱先前財報數字無需更正。輝達並重新檢視部分在台灣出貨的受管制產品是否符合美國法規。經濟日報指出，來自台灣總部客戶的營收約303億美元、占該季26.2%。消息公布後股價收跌近8%。",
+        "en": "CNA said Nvidia told the SEC it will delay its quarterly report while a board probe of CEO Jensen Huang continues. It found a material control weakness but said prior figures need no restatement, and is reviewing whether some controlled shipments in Taiwan met US rules. Economic Daily News said Taiwan-based customers made up about $30.3bn, or 26.2%, of quarterly revenue. Shares fell nearly 8%."
       },
       "impact": {
-        "zh-TW": "半導體股單日大幅回檔，台股電子權值股下週開盤可能承壓，屬推論；加密資產連續重挫顯示風險偏好轉弱，Fed下週升息預期下波動可能延續，屬市場推論。",
-        "en": "The sharp one-day chip selloff may weigh on Taiwan's tech heavyweights when trading resumes; inference. Back-to-back crypto losses signal weaker risk appetite, and volatility may persist ahead of next week's expected Fed hike; market inference."
+        "zh-TW": "審查結果與時程未明，台灣AI伺服器供應鏈短線可能受情緒干擾；報導未點名特定台廠，實際影響待輝達說明，屬推論。",
+        "en": "With the review's outcome and timing unclear, sentiment toward Taiwan's AI server supply chain may be volatile near term. No Taiwanese firm was named, and real effects await Nvidia's explanation; inference."
       },
       "sources": [
         {
           "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612050011.aspx"
+          "url": "https://www.cna.com.tw/news/aopl/202612050021.aspx"
         },
         {
-          "publisher": "聯合新聞網（中央社）",
-          "url": "https://udn.com/news/story/6811/9921483"
+          "publisher": "經濟日報（聯合新聞網）",
+          "url": "https://money.udn.com/money/story/5612/9922634"
         }
       ]
     },
     {
-      "id": "taiex-falls-1079-dec4",
+      "id": "tsmc-arizona-phase5-trump-visit",
+      "category": "ai",
+      "published_date": "2026-12-05",
+      "published_at": "2026-12-05T10:15:00+08:00",
+      "title": {
+        "zh-TW": "川普首訪台積電亞利桑那廠出席第五期動土，AMD、博通當場要更多晶圓",
+        "en": "Trump visits TSMC Arizona for phase-five groundbreaking as AMD and Broadcom ask for more wafers"
+      },
+      "summary": {
+        "zh-TW": "中央社報導，美國總統川普12月4日首度造訪台積電鳳凰城廠，出席第五期擴建動土，稱其為美國史上最大工業投資。川普喊出3,650億甚至4,000億美元，台積電則表示對美投資仍為2,650億美元。蘋果庫克稱蘋果為該廠最大客戶，AMD蘇姿丰與博通陳福陽公開表示需要更多晶圓，高通稱將在美生產更多3奈米與2奈米產品；黃仁勳未出席。",
+        "en": "CNA said Trump made his first visit to TSMC's Phoenix site on Dec 4 for its phase-five groundbreaking, calling it the largest industrial investment in US history. He cited $365bn or even $400bn; TSMC said its US commitment remains $265bn. Apple called itself the largest customer, AMD and Broadcom CEOs asked for more wafers, and Qualcomm plans more 3nm/2nm output there. Jensen Huang did not attend."
+      },
+      "impact": {
+        "zh-TW": "多家客戶公開要求產能，顯示先進製程需求仍強；但川普的投資金額說法與台積電官方數字不同，後續是否追加屬未確認，海外擴產也可能壓抑毛利，屬推論。",
+        "en": "Public capacity requests from several customers suggest strong advanced-node demand. Trump's figures differ from TSMC's official total, so any added investment is unconfirmed, and overseas expansion may weigh on margins; inference."
+      },
+      "sources": [
+        {
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/aopl/202612050037.aspx"
+        }
+      ]
+    },
+    {
+      "id": "us-november-payrolls-fall",
       "category": "economy",
       "published_date": "2026-12-04",
-      "published_at": "2026-12-04T16:19:00+08:00",
+      "published_at": "2026-12-04T21:56:00+08:00",
       "title": {
-        "zh-TW": "台股開高走低重挫1,079點收40,963點，外資賣超412億元",
-        "en": "TAIEX reverses to sink 1,079 points to 40,963 as foreigners sell NT$41.2bn"
+        "zh-TW": "美國11月非農就業意外減少6千人，失業率降至4%",
+        "en": "US payrolls unexpectedly fall by 6,000 in November as unemployment dips to 4%"
       },
       "summary": {
-        "zh-TW": "中央社報導，加權指數12月4日盤中高點42,466點後翻黑，終場跌1,079.63點（2.57%）收40,963.46點，震盪達1,528點，成交8,507.7億元；週線仍漲1,655點連2紅。外資賣超412.18億元。台積電跌2.38%收2,260元，聯發科跌3.63%，金融股跌1.73%，國泰金、富邦金跌近4%；電信股逆勢小漲，資訊服務類股因AI資安需求上漲。分析師指黃仁勳國會作證再引發AI晶片出口管制疑慮及獲利了結。",
-        "en": "CNA said the TAIEX hit 42,466 on Dec 4 then reversed to close down 1,079.63 points (2.57%) at 40,963.46, still up 1,655 points for the week. Foreigners sold a net NT$41.22bn. TSMC fell 2.38% to NT$2,260 and MediaTek 3.63%; financials lost 1.73% with Cathay and Fubon down nearly 4%. Telecoms edged up. Analysts cited renewed export-control worries after Huang's testimony and profit-taking."
+        "zh-TW": "中央社引述法新社與CNBC報導，美國勞工統計局公布11月非農就業人數經季調後減少6,000人，遠低於道瓊與華爾街日報調查預估的增加8.6萬人；失業率小降至4%。10月新增就業下修至14.4萬人，前兩個月合計下修7.8萬人，顯示勞動市場可能比先前估計疲弱。",
+        "en": "CNA, citing AFP and CNBC, said BLS data showed US nonfarm payrolls fell a seasonally adjusted 6,000 in November, versus a forecast gain of 86,000 in a Dow Jones/WSJ survey. Unemployment edged down to 4%. October's gain was revised to 144,000 and the prior two months were cut by a combined 78,000, suggesting a weaker labor market than thought."
       },
       "impact": {
-        "zh-TW": "分析師指出投資人在Fed下週會議前轉趨謹慎；隔夜費半大跌6.4%，下週一電子股可能續受壓，電信等防禦股相對抗跌，屬推論。",
-        "en": "Analysts said investors are cautious before next week's Fed meeting. With the US chip index down 6.4% overnight, tech may stay under pressure on Monday while defensive telecoms hold up better; inference."
+        "zh-TW": "就業轉弱與失業率下降訊號分歧，可能使市場對Fed下週決策與後續升息節奏的預期更搖擺，增加股匯市波動，屬推論。",
+        "en": "Weaker hiring alongside a lower jobless rate sends mixed signals and may make expectations for next week's Fed decision and later hikes more volatile, adding to stock and currency swings; inference."
       },
       "sources": [
-        {
-          "publisher": "Focus Taiwan (CNA)",
-          "url": "https://focustaiwan.tw/business/202612040013"
-        },
         {
           "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612040151.aspx"
+          "url": "https://www.cna.com.tw/news/aopl/202612040305.aspx"
         }
       ]
     },
     {
-      "id": "asia-ai-infra-loans-delayed",
+      "id": "hon-hai-11m-revenue-record",
       "category": "ai",
-      "published_date": "2026-12-04",
-      "published_at": "2026-12-04T23:19:00+08:00",
+      "published_date": "2026-12-05",
+      "published_at": "2026-12-05T16:33:00+08:00",
       "title": {
-        "zh-TW": "路透：美國晶片出口新規上路後，亞洲AI基礎設施聯貸遭延宕",
-        "en": "Reuters: Asian AI infrastructure loans stall after new US chip export rules"
+        "zh-TW": "鴻海前11月營收10.24兆元創同期新高，11月年增49%",
+        "en": "Hon Hai's Jan-Nov revenue hits record NT$10.24 trillion; November up 49% on year"
       },
       "summary": {
-        "zh-TW": "中央社引述路透報導，美國11月19日生效的出口新規要求先進晶片輸往印尼、馬來西亞、新加坡、泰國與巴西須取得許可，向中國總部企業遠端提供大量算力也須許可。銀行因此加強審查，印尼雲端業者Zankore最多31億美元的聯貸已暫停，美國PaleBlueDot的韓國據點也遭銀行詢問。消息來自匿名人士，許可是否核發及時程未明。",
-        "en": "CNA, citing Reuters, said new US rules effective Nov 19 require licenses for advanced chips shipped to Indonesia, Malaysia, Singapore, Thailand and Brazil, and for large remote compute to China-based firms. Banks have tightened checks: a loan of up to $3.1bn for Indonesian cloud firm Zankore is paused and lenders queried PaleBlueDot's Korea site. Sources were anonymous; license timing is unclear."
+        "zh-TW": "中央社報導，鴻海11月營收1兆2,608億元，月減3.40%、年增49.33%，為歷年同期新高；前11月累計10兆2,357億元，年增41.44%。四大產品線均年增，雲端網路產品受AI需求帶動成長強勁。公司預估第4季AI業務持續成長，加上傳統旺季，營運較第3季及去年同期強勁成長，並稱大致符合市場預期。",
+        "en": "CNA said Hon Hai's November revenue was NT$1.2608 trillion, down 3.40% on month but up 49.33% on year, a record for the month. Jan-Nov revenue reached NT$10.2357 trillion, up 41.44%. All four product lines grew year on year, with cloud networking lifted by AI demand. The company expects Q4 to grow strongly from Q3 and a year earlier, broadly in line with market expectations."
       },
       "impact": {
-        "zh-TW": "若許可長期延宕，東南亞AI資料中心建置與伺服器拉貨節奏可能放緩，並加深AI信貸疑慮，屬推論；報導未提及台灣公司。",
-        "en": "If licenses are delayed for long, Southeast Asian AI data center builds and server orders could slow and AI credit worries may deepen; inference. No Taiwanese company was named."
+        "zh-TW": "營收數據顯示AI相關出貨動能延續；第4季展望屬公司預估，仍需留意輝達出貨審查與AI資本支出變化，屬推論。",
+        "en": "The figures show AI-related shipments remain strong. The Q4 outlook is a company forecast, and Nvidia's shipment review and shifts in AI capex remain risks; inference."
       },
       "sources": [
         {
-          "publisher": "中央社 CNA（路透）",
-          "url": "https://www.cna.com.tw/news/aopl/202612040322.aspx"
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/afe/202612050152.aspx"
         }
       ]
     },
     {
-      "id": "taiwan-fx-reserves-record-outflow",
+      "id": "tsmc-sony-japan-jv-approved",
       "category": "economy",
       "published_date": "2026-12-04",
-      "published_at": "2026-12-04T18:20:00+08:00",
+      "published_at": "2026-12-04T16:58:00+08:00",
       "title": {
-        "zh-TW": "外資11月淨匯出創單月新高，台灣外匯存底連三降至5,896億美元",
-        "en": "Record November foreign outflows push Taiwan FX reserves down a third month to $589.6bn"
+        "zh-TW": "投審會核准台積電赴日投資約18.8億美元，與Sony合資影像感測器公司",
+        "en": "Taiwan approves TSMC's ~$1.88bn Japan investment in image-sensor venture with Sony"
       },
       "summary": {
-        "zh-TW": "中央社報導，央行公布11月底外匯存底5,896.38億美元，月減67.99億美元，連3個月下降、為2025年5月以來低點；外資11月因台股賣壓匯出創紀錄。央行稱外資賣超並非因台美利差，而是全球科技股修正與資產再平衡，並加大干預穩匯。新台幣12月4日收32.981元、貶3.5分；央行外匯局長預估美國升息、通膨受控後強勢美元將見頂，屬官方看法。",
-        "en": "CNA said central bank FX reserves fell $6.80bn to $589.64bn at end-November, a third monthly drop and the lowest since May 2025, after record foreign outflows amid a stock selloff. The bank blamed a global tech correction and rebalancing, not rate gaps,. The NT dollar closed at 32.981 on Dec 4; a central bank official said the strong dollar should peak once the Fed hikes and inflation eases."
+        "zh-TW": "中央社報導，經濟部投資審議會核准台積電以約2,820億日圓（約18.8億美元）投資日本新公司ADVANCED VISION SEMICONDUCTOR MANUFACTURING，從事影像感測器研發與製造。Sony為唯一控股股東，新公司將併入Sony集團子公司營運，依8月公布規劃設於熊本縣合志市，計劃2029年量產智慧型手機影像感測器。",
+        "en": "CNA said Taiwan's investment review board approved TSMC investing about ¥282bn (about $1.88bn) in a new Japanese firm, Advanced Vision Semiconductor Manufacturing, for image-sensor R&D and production. Sony will be the sole controlling shareholder and run it as a group subsidiary in Koshi, Kumamoto, per an August plan. Smartphone image-sensor mass production is planned for 2029."
       },
       "impact": {
-        "zh-TW": "資金外流與新台幣在33元附近震盪，可能影響外資對台股權值股的部位與壽險業避險成本；央行對美元見頂的看法屬預估，尚待驗證，屬推論。",
-        "en": "Outflows and a NT dollar hovering near 33 may affect foreign positioning in Taiwan's large caps and insurers' hedging costs. The central bank's view that the dollar will peak is a forecast, not a fact; inference."
+        "zh-TW": "此為預定2029年量產的長期布局，短期對營收貢獻有限；可觀察台積電在成熟／特殊製程與日本供應鏈的合作深化，屬推論。",
+        "en": "This is a long-term plan with mass production slated for 2029, so near-term revenue impact is limited. It may deepen TSMC's specialty-process ties with Japan's supply chain; inference."
       },
       "sources": [
         {
           "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612040244.aspx"
-        },
-        {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612040251.aspx"
-        }
-      ]
-    },
-    {
-      "id": "taiwan-sovereign-ai-corpus-growth",
-      "category": "ai",
-      "published_date": "2026-12-04",
-      "published_at": "2026-12-04T17:32:00+08:00",
-      "title": {
-        "zh-TW": "數位部：台灣主權AI訓練語料庫一年內成長逾十倍至65億詞元",
-        "en": "Taiwan's sovereign AI training corpus grows over tenfold to 6.5 billion tokens, ministry says"
-      },
-      "summary": {
-        "zh-TW": "中央社英文網報導，數位發展部表示，主權AI訓練語料庫在不到一年內由6億詞元增至65億詞元，逾200個政府機關提供超過8,000個資料集。鴻海、Google、國科會、工研院、華碩及大學已獲授權使用；業者Accelerate Private Machine Intelligence已用以訓練繁中模型，計劃用於司法、資安與金融。數位部將持續與國際AI公司合作。",
-        "en": "Focus Taiwan said the Ministry of Digital Affairs reported its sovereign AI corpus grew from 600 million to 6.5 billion tokens in under a year, with over 200 agencies contributing more than 8,000 datasets. Foxconn, Google, the NSTC, ITRI, Asustek and universities have access, and one firm has trained traditional Chinese models for judicial, cybersecurity and finance uses."
-      },
-      "impact": {
-        "zh-TW": "在地語料擴充有助繁中模型與政府、金融等垂直應用發展，但對企業營收的貢獻尚未量化；屬中長期產業推論。",
-        "en": "A larger local corpus may support traditional Chinese models and vertical uses in government and finance, but any revenue contribution is unquantified; longer-term industry inference."
-      },
-      "sources": [
-        {
-          "publisher": "Focus Taiwan (CNA)",
-          "url": "https://focustaiwan.tw/sci-tech/202612040017"
+          "url": "https://www.cna.com.tw/news/afe/202612040198.aspx"
         }
       ]
     }
@@ -149,40 +141,16 @@
         "en": "Semiconductors"
       },
       "reason": {
-        "zh-TW": "12月4日跌2.38%收2,260元，報導直接提及；隔夜費半重挫6.4%，且出口管制疑慮升溫，可觀察權值股承接力道。",
-        "en": "Fell 2.38% to NT$2,260 on Dec 4 per the report; with the US chip index down 6.4% overnight and export-control worries rising, watch support for the heavyweight."
+        "zh-TW": "報導直接提及：亞利桑那廠第五期動土，AMD、博通公開要求更多晶圓；另獲准投資日本與Sony合資的影像感測器公司。可觀察美國擴產進度與投資金額說法差異。",
+        "en": "Directly named: its Arizona phase-five groundbreaking drew public wafer requests from AMD and Broadcom, and it won approval to invest in an image-sensor venture with Sony. Watch US expansion progress and differing investment figures."
       },
       "risk": {
-        "zh-TW": "美國晶片出口管制擴大、外資持續賣超、Fed升息壓抑科技股評價。",
-        "en": "Wider US chip export controls, continued foreign selling and Fed hikes weighing on tech valuations."
+        "zh-TW": "海外廠成本拉低毛利、美國政策與關稅變化、AI晶片出口管制擴大、全球半導體股修正。",
+        "en": "Overseas fab costs diluting margins, US policy and tariff shifts, wider AI chip export controls and a global chip-stock correction."
       },
       "article_ids": [
-        "taiex-falls-1079-dec4",
-        "us-chip-stocks-bitcoin-slide-dec4"
-      ],
-      "relationship": "direct"
-    },
-    {
-      "symbol": "2454.TW",
-      "name": {
-        "zh-TW": "聯發科",
-        "en": "MediaTek"
-      },
-      "sector": {
-        "zh-TW": "半導體／IC設計",
-        "en": "Semiconductors / IC design"
-      },
-      "reason": {
-        "zh-TW": "報導指12月4日跌3.63%收3,850元，跌幅大於大盤；可觀察費半重挫後IC設計股的波動。",
-        "en": "Fell 3.63% to NT$3,850 on Dec 4, more than the index, per the report; watch IC design volatility after the US chip index slump."
-      },
-      "risk": {
-        "zh-TW": "全球半導體股修正延續、AI晶片相關出口限制、高價股波動放大。",
-        "en": "An extended global chip correction, AI chip export curbs and amplified swings in high-priced shares."
-      },
-      "article_ids": [
-        "taiex-falls-1079-dec4",
-        "us-chip-stocks-bitcoin-slide-dec4"
+        "tsmc-arizona-phase5-trump-visit",
+        "tsmc-sony-japan-jv-approved"
       ],
       "relationship": "direct"
     },
@@ -197,66 +165,88 @@
         "en": "Electronics manufacturing / AI servers"
       },
       "reason": {
-        "zh-TW": "報導直接提及鴻海獲授權使用主權AI語料庫，且12月4日股價跌2.19%收223元；另東南亞AI基建聯貸延宕可能影響伺服器需求節奏，此部分為產業推論。",
-        "en": "Named as having access to the sovereign AI corpus and fell 2.19% to NT$223 on Dec 4. Separately, stalled Southeast Asian AI loans could affect server demand timing; that part is industry inference."
+        "zh-TW": "報導直接提及：前11月營收逾10兆元創同期新高，雲端網路產品受AI需求帶動，並預估第4季強勁成長。輝達出貨審查對其影響未經報導證實，此部分為推論。",
+        "en": "Directly named: Jan-Nov revenue topped NT$10 trillion, a record, with cloud networking driven by AI demand and strong Q4 growth expected. Any effect of Nvidia's shipment review on it is unreported; that part is inference."
       },
       "risk": {
-        "zh-TW": "出口許可延宕拖慢海外資料中心建置、AI資本支出放緩、組裝毛利偏低。",
-        "en": "License delays slowing overseas data center builds, slower AI capex and thin assembly margins."
+        "zh-TW": "輝達出貨審查與出口管制不確定性、AI資本支出放緩、組裝業務毛利偏低、匯率波動。",
+        "en": "Uncertainty from Nvidia's shipment review and export controls, slower AI capex, thin assembly margins and currency swings."
       },
       "article_ids": [
-        "taiwan-sovereign-ai-corpus-growth",
-        "taiex-falls-1079-dec4",
-        "asia-ai-infra-loans-delayed"
+        "hon-hai-11m-revenue-record",
+        "nvidia-10q-delay-taiwan-review"
       ],
       "relationship": "direct"
     },
     {
-      "symbol": "2882.TW",
+      "symbol": "2382.TW",
       "name": {
-        "zh-TW": "國泰金",
-        "en": "Cathay Financial"
+        "zh-TW": "廣達",
+        "en": "Quanta Computer"
       },
       "sector": {
-        "zh-TW": "金融保險",
-        "en": "Financials / insurance"
+        "zh-TW": "電腦及週邊／AI伺服器",
+        "en": "Computers / AI servers"
       },
       "reason": {
-        "zh-TW": "報導指12月4日跌3.88%收96.6元；旗下壽險持有大量海外資產，外資匯出與新台幣匯率變化可能影響避險成本，此部分為產業推論。",
-        "en": "Fell 3.88% to NT$96.6 on Dec 4 per the report. Its life insurer holds large overseas assets, so outflows and NT dollar moves may affect hedging costs; that part is industry inference."
+        "zh-TW": "廣達為AI伺服器代工廠；報導指輝達重查台灣受管制產品出貨、台灣客戶營收約303億美元，但未點名任何台廠，關聯屬產業推論，可觀察審查說明是否影響拉貨節奏。",
+        "en": "Quanta is an AI server maker. Nvidia is reviewing controlled shipments in Taiwan tied to about $30.3bn of revenue, but no Taiwanese firm was named, so the link is industry inference; watch whether the review affects order timing."
       },
       "risk": {
-        "zh-TW": "匯率波動、美債殖利率上升造成評價損失、台股下跌影響投資收益。",
-        "en": "Currency swings, valuation losses from higher Treasury yields and weaker equity investment returns."
+        "zh-TW": "審查結果導致出貨延遲或調整、出口管制收緊、AI伺服器需求放緩、市場情緒波動。",
+        "en": "Shipment delays or changes after the review, tighter export controls, slower AI server demand and volatile sentiment."
       },
       "article_ids": [
-        "taiex-falls-1079-dec4",
-        "taiwan-fx-reserves-record-outflow"
+        "nvidia-10q-delay-taiwan-review"
       ],
-      "relationship": "direct"
+      "relationship": "industry_inference"
     },
     {
-      "symbol": "2412.TW",
+      "symbol": "3231.TW",
       "name": {
-        "zh-TW": "中華電",
-        "en": "Chunghwa Telecom"
+        "zh-TW": "緯創",
+        "en": "Wistron"
       },
       "sector": {
-        "zh-TW": "通信網路",
-        "en": "Telecommunications"
+        "zh-TW": "電腦及週邊／AI伺服器",
+        "en": "Computers / AI servers"
       },
       "reason": {
-        "zh-TW": "報導指12月4日大盤重挫時中華電逆勢漲0.94%收161元，電信股被視為避險標的；可觀察市場震盪時的防禦性。",
-        "en": "Rose 0.94% to NT$161 on Dec 4 as the market slumped, with telecoms seen as a safe haven per the report; watch its defensive role amid volatility."
+        "zh-TW": "緯創為AI伺服器供應鏈廠商；輝達重查台灣出貨及內控風波可能影響市場對AI伺服器供應鏈的情緒，報導未點名該公司，屬產業推論。",
+        "en": "Wistron is in the AI server supply chain. Nvidia's Taiwan shipment review and control issues may sway sentiment toward the chain; the company was not named in reports, so this is industry inference."
       },
       "risk": {
-        "zh-TW": "資金回流成長股時可能相對落後；升息環境下高股息股評價受壓；電信市場競爭。",
-        "en": "May lag if money rotates back to growth; higher rates can pressure yield stocks; telecom competition."
+        "zh-TW": "輝達審查結果不確定、出口管制、客戶集中度高、美國就業轉弱引發的總經不確定性。",
+        "en": "Uncertain Nvidia review outcome, export controls, customer concentration and macro uncertainty after weak US jobs data."
       },
       "article_ids": [
-        "taiex-falls-1079-dec4"
+        "nvidia-10q-delay-taiwan-review",
+        "us-november-payrolls-fall"
       ],
-      "relationship": "direct"
+      "relationship": "industry_inference"
+    },
+    {
+      "symbol": "3711.TW",
+      "name": {
+        "zh-TW": "日月光投控",
+        "en": "ASE Technology"
+      },
+      "sector": {
+        "zh-TW": "半導體封測",
+        "en": "Semiconductor packaging & testing"
+      },
+      "reason": {
+        "zh-TW": "多家晶片客戶公開要求台積電增加先進製程產能，若晶圓需求延續，後段封測需求可能同步受惠；報導未提及日月光，屬產業推論，非已取得訂單。",
+        "en": "Several chip customers publicly asked TSMC for more advanced capacity; if wafer demand persists, back-end packaging and testing could benefit. ASE was not mentioned, so this is industry inference, not a confirmed order."
+      },
+      "risk": {
+        "zh-TW": "AI需求不如預期、晶圓廠自建先進封裝分食需求、美國政策變化、景氣循環。",
+        "en": "Weaker-than-expected AI demand, foundries' in-house advanced packaging, US policy changes and the industry cycle."
+      },
+      "article_ids": [
+        "tsmc-arizona-phase5-trump-visit"
+      ],
+      "relationship": "industry_inference"
     }
   ]
 }
