@@ -1,135 +1,189 @@
 {
   "version": 1,
   "status": "ready",
-  "brief_date": "2026-12-06",
-  "generated_at": "2026-12-06T07:55:18+08:00",
+  "brief_date": "2026-12-07",
+  "generated_at": "2026-12-07T07:50:05+08:00",
   "articles": [
     {
-      "id": "nvidia-10q-delay-taiwan-review",
+      "id": "nvidia-review-compal-asus-deny-halt",
       "category": "ai",
-      "published_date": "2026-12-05",
-      "published_at": "2026-12-05T08:43:00+08:00",
+      "published_date": "2026-12-06",
+      "published_at": "2026-12-06T13:02:00+08:00",
       "title": {
-        "zh-TW": "輝達延後提交季報並承認內控重大缺失，重查台灣受管制產品出貨",
-        "en": "Nvidia delays 10-Q, admits material control weakness and reviews controlled shipments in Taiwan"
+        "zh-TW": "輝達加強台灣AI伺服器出口審查，仁寶、華碩否認暫停出貨",
+        "en": "Nvidia tightens review of AI servers from Taiwan; Compal and Asus deny halting shipments"
       },
       "summary": {
-        "zh-TW": "中央社報導，輝達通知美國證管會將延後提交截至10月25日的季報，因董事會對執行長黃仁勳等人的獨立調查仍在進行；公司認定內部控制有重大缺失，但稱先前財報數字無需更正。輝達並重新檢視部分在台灣出貨的受管制產品是否符合美國法規。經濟日報指出，來自台灣總部客戶的營收約303億美元、占該季26.2%。消息公布後股價收跌近8%。",
-        "en": "CNA said Nvidia told the SEC it will delay its quarterly report while a board probe of CEO Jensen Huang continues. It found a material control weakness but said prior figures need no restatement, and is reviewing whether some controlled shipments in Taiwan met US rules. Economic Daily News said Taiwan-based customers made up about $30.3bn, or 26.2%, of quarterly revenue. Shares fell nearly 8%."
+        "zh-TW": "中央社報導，外媒稱仁寶、華碩應輝達要求暫停出貨搭載先進晶片的伺服器；仁寶12月6日表示內部確認不實，輝達未要求暫停，華碩稱伺服器業務運作正常。經濟日報引述法人指出，伺服器組裝及散熱、機殼、電源等零組件較直接受影響，ASIC供應鏈相對無礙；已核准未出貨訂單可能需經輝達貿易合規審查，通常逾8週。",
+        "en": "CNA said foreign media claimed Compal and Asus paused shipments of servers with advanced Nvidia chips at Nvidia's request. On Dec 6 Compal said an internal check found it untrue; Asus said its server business runs normally. Analysts cited by Economic Daily News see server assembly and parts like thermal and power more exposed, ASIC chains less; some orders may need an 8+ week compliance review."
       },
       "impact": {
-        "zh-TW": "審查結果與時程未明，台灣AI伺服器供應鏈短線可能受情緒干擾；報導未點名特定台廠，實際影響待輝達說明，屬推論。",
-        "en": "With the review's outcome and timing unclear, sentiment toward Taiwan's AI server supply chain may be volatile near term. No Taiwanese firm was named, and real effects await Nvidia's explanation; inference."
+        "zh-TW": "暫停出貨傳聞已遭當事公司否認，但審查範圍與時程未明，伺服器組裝與零組件族群短線消息面波動可能加大；法人對影響分層的看法屬估計，非已確認結果。",
+        "en": "The companies denied the halt reports, but the review's scope and timing are unclear, so news-driven swings in server assembly and component stocks may grow. Analysts' tiered impact views are estimates, not confirmed outcomes."
       },
       "sources": [
         {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/aopl/202612050021.aspx"
+          "publisher": "中央社（聯合新聞網）",
+          "url": "https://udn.com/news/story/7240/9923151"
         },
         {
           "publisher": "經濟日報（聯合新聞網）",
-          "url": "https://money.udn.com/money/story/5612/9922634"
+          "url": "https://money.udn.com/money/story/123398/9923430"
         }
       ]
     },
     {
-      "id": "tsmc-arizona-phase5-trump-visit",
+      "id": "nvidia-suppliers-concentration-risk",
       "category": "ai",
-      "published_date": "2026-12-05",
-      "published_at": "2026-12-05T10:15:00+08:00",
+      "published_date": "2026-12-06",
+      "published_at": "2026-12-06T14:51:00+08:00",
       "title": {
-        "zh-TW": "川普首訪台積電亞利桑那廠出席第五期動土，AMD、博通當場要更多晶圓",
-        "en": "Trump visits TSMC Arizona for phase-five groundbreaking as AMD and Broadcom ask for more wafers"
+        "zh-TW": "金融時報：輝達占台積電、SK海力士近五分之一營收，供應商尋求降低依賴",
+        "en": "FT: Nvidia makes up nearly a fifth of TSMC and SK Hynix revenue as suppliers seek less reliance"
       },
       "summary": {
-        "zh-TW": "中央社報導，美國總統川普12月4日首度造訪台積電鳳凰城廠，出席第五期擴建動土，稱其為美國史上最大工業投資。川普喊出3,650億甚至4,000億美元，台積電則表示對美投資仍為2,650億美元。蘋果庫克稱蘋果為該廠最大客戶，AMD蘇姿丰與博通陳福陽公開表示需要更多晶圓，高通稱將在美生產更多3奈米與2奈米產品；黃仁勳未出席。",
-        "en": "CNA said Trump made his first visit to TSMC's Phoenix site on Dec 4 for its phase-five groundbreaking, calling it the largest industrial investment in US history. He cited $365bn or even $400bn; TSMC said its US commitment remains $265bn. Apple called itself the largest customer, AMD and Broadcom CEOs asked for more wafers, and Qualcomm plans more 3nm/2nm output there. Jensen Huang did not attend."
+        "zh-TW": "中央社引述英國金融時報報導，輝達是SK海力士與台積電的最大客戶，約占兩家公司近五分之一營收。依申報資料與市場估計，輝達占SK海力士第3季營收約15%，低於前一季的27%。里昂證券分析師稱輝達在HBM市場份額可能高達70%。報導指輝達調查與治理疑慮升溫，使供應商面臨客戶集中風險。",
+        "en": "CNA, citing the Financial Times, said Nvidia is the largest customer of SK Hynix and TSMC, at nearly a fifth of each firm's revenue. Filings and estimates put Nvidia at about 15% of SK Hynix's Q3 revenue, down from 27% a quarter earlier. A CLSA analyst said Nvidia's HBM market share could reach 70%. It said Nvidia's probes and governance issues expose suppliers to concentration risk."
       },
       "impact": {
-        "zh-TW": "多家客戶公開要求產能，顯示先進製程需求仍強；但川普的投資金額說法與台積電官方數字不同，後續是否追加屬未確認，海外擴產也可能壓抑毛利，屬推論。",
-        "en": "Public capacity requests from several customers suggest strong advanced-node demand. Trump's figures differ from TSMC's official total, so any added investment is unconfirmed, and overseas expansion may weigh on margins; inference."
+        "zh-TW": "營收集中度數字部分來自市場估計；若輝達調查延長，市場可能更關注供應商客戶分散與議價能力，屬推論。",
+        "en": "Some concentration figures are market estimates. If Nvidia's probes drag on, investors may focus more on suppliers' customer diversification and pricing power; inference."
       },
       "sources": [
         {
           "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/aopl/202612050037.aspx"
+          "url": "https://www.cna.com.tw/news/aopl/202612060102.aspx"
         }
       ]
     },
     {
-      "id": "us-november-payrolls-fall",
-      "category": "economy",
-      "published_date": "2026-12-04",
-      "published_at": "2026-12-04T21:56:00+08:00",
-      "title": {
-        "zh-TW": "美國11月非農就業意外減少6千人，失業率降至4%",
-        "en": "US payrolls unexpectedly fall by 6,000 in November as unemployment dips to 4%"
-      },
-      "summary": {
-        "zh-TW": "中央社引述法新社與CNBC報導，美國勞工統計局公布11月非農就業人數經季調後減少6,000人，遠低於道瓊與華爾街日報調查預估的增加8.6萬人；失業率小降至4%。10月新增就業下修至14.4萬人，前兩個月合計下修7.8萬人，顯示勞動市場可能比先前估計疲弱。",
-        "en": "CNA, citing AFP and CNBC, said BLS data showed US nonfarm payrolls fell a seasonally adjusted 6,000 in November, versus a forecast gain of 86,000 in a Dow Jones/WSJ survey. Unemployment edged down to 4%. October's gain was revised to 144,000 and the prior two months were cut by a combined 78,000, suggesting a weaker labor market than thought."
-      },
-      "impact": {
-        "zh-TW": "就業轉弱與失業率下降訊號分歧，可能使市場對Fed下週決策與後續升息節奏的預期更搖擺，增加股匯市波動，屬推論。",
-        "en": "Weaker hiring alongside a lower jobless rate sends mixed signals and may make expectations for next week's Fed decision and later hikes more volatile, adding to stock and currency swings; inference."
-      },
-      "sources": [
-        {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/aopl/202612040305.aspx"
-        }
-      ]
-    },
-    {
-      "id": "hon-hai-11m-revenue-record",
+      "id": "cnn-zhipu-nvidia-chips-report",
       "category": "ai",
-      "published_date": "2026-12-05",
-      "published_at": "2026-12-05T16:33:00+08:00",
+      "published_date": "2026-12-06",
+      "published_at": "2026-12-06T22:19:00+08:00",
       "title": {
-        "zh-TW": "鴻海前11月營收10.24兆元創同期新高，11月年增49%",
-        "en": "Hon Hai's Jan-Nov revenue hits record NT$10.24 trillion; November up 49% on year"
+        "zh-TW": "CNN：列美國實體清單的智譜疑仍靠輝達晶片訓練AI模型",
+        "en": "CNN: Entity-listed Zhipu appears to rely on Nvidia chips to train AI models"
       },
       "summary": {
-        "zh-TW": "中央社報導，鴻海11月營收1兆2,608億元，月減3.40%、年增49.33%，為歷年同期新高；前11月累計10兆2,357億元，年增41.44%。四大產品線均年增，雲端網路產品受AI需求帶動成長強勁。公司預估第4季AI業務持續成長，加上傳統旺季，營運較第3季及去年同期強勁成長，並稱大致符合市場預期。",
-        "en": "CNA said Hon Hai's November revenue was NT$1.2608 trillion, down 3.40% on month but up 49.33% on year, a record for the month. Jan-Nov revenue reached NT$10.2357 trillion, up 41.44%. All four product lines grew year on year, with cloud networking lifted by AI demand. The company expects Q4 to grow strongly from Q3 and a year earlier, broadly in line with market expectations."
+        "zh-TW": "中央社引述CNN報導，情報公司Tesari研究顯示，列入美國商務部實體清單的中國AI公司智譜，疑透過關係密切的雲端業者首都在線取得輝達晶片訓練模型；CNN稱自行查核企業紀錄後證實。智譜2025年招股書稱自2023年8月起未購買受管制輝達晶片。輝達未回應置評，眾院中國特別委員會主席穆勒納爾呼籲儘速通過出口管制立法。",
+        "en": "CNA, citing CNN, said research by intelligence firm Tesari indicates entity-listed Chinese AI firm Zhipu appears to train models on Nvidia chips via linked cloud firm Capital Online, which CNN said its own review confirmed. Zhipu's 2025 prospectus said it bought no controlled Nvidia chips after Aug 2023. Nvidia did not comment; House China panel chair Moolenaar urged export-control laws."
       },
       "impact": {
-        "zh-TW": "營收數據顯示AI相關出貨動能延續；第4季展望屬公司預估，仍需留意輝達出貨審查與AI資本支出變化，屬推論。",
-        "en": "The figures show AI-related shipments remain strong. The Q4 outlook is a company forecast, and Nvidia's shipment review and shifts in AI capex remain risks; inference."
+        "zh-TW": "此為媒體與第三方研究的指控，尚未經官方認定；若美國據此加嚴出口管制，AI晶片與伺服器出貨合規要求可能進一步提高，屬推論。",
+        "en": "These are allegations from media and third-party research, not official findings. If Washington tightens controls in response, compliance demands on AI chip and server shipments could rise further; inference."
       },
       "sources": [
         {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612050152.aspx"
+          "publisher": "中央社（聯合新聞網）",
+          "url": "https://udn.com/news/story/125066/9923758"
         }
       ]
     },
     {
-      "id": "tsmc-sony-japan-jv-approved",
+      "id": "us-stocks-23x5-trading-starts",
       "category": "economy",
-      "published_date": "2026-12-04",
-      "published_at": "2026-12-04T16:58:00+08:00",
+      "published_date": "2026-12-07",
+      "published_at": "2026-12-07T06:08:00+08:00",
       "title": {
-        "zh-TW": "投審會核准台積電赴日投資約18.8億美元，與Sony合資影像感測器公司",
-        "en": "Taiwan approves TSMC's ~$1.88bn Japan investment in image-sensor venture with Sony"
+        "zh-TW": "美股23/5延長交易上路，台灣時間12月7日上午10點起跑",
+        "en": "US stocks begin 23/5 trading, starting 10 a.m. Taiwan time on Dec 7"
       },
       "summary": {
-        "zh-TW": "中央社報導，經濟部投資審議會核准台積電以約2,820億日圓（約18.8億美元）投資日本新公司ADVANCED VISION SEMICONDUCTOR MANUFACTURING，從事影像感測器研發與製造。Sony為唯一控股股東，新公司將併入Sony集團子公司營運，依8月公布規劃設於熊本縣合志市，計劃2029年量產智慧型手機影像感測器。",
-        "en": "CNA said Taiwan's investment review board approved TSMC investing about ¥282bn (about $1.88bn) in a new Japanese firm, Advanced Vision Semiconductor Manufacturing, for image-sensor R&D and production. Sony will be the sole controlling shareholder and run it as a group subsidiary in Koshi, Kumamoto, per an August plan. Smartphone image-sensor mass production is planned for 2029."
+        "zh-TW": "中央社報導，那斯達克與紐約證交所旗下NYSE Arca改採每日23小時、每週5天的交易模式，自美東時間12月6日晚間9點（台灣時間7日上午10點）開始。新增夜盤為美東晚間9點至凌晨4點，冬令時間每晚有1小時系統維護；指數開收盤價仍以上午9點半與下午4點計。摩根士丹利10月曾提示流動性降低、波動與買賣價差擴大等風險。",
+        "en": "CNA said Nasdaq and NYSE Arca moved to 23-hour, five-day trading from 9 p.m. ET on Dec 6 (10 a.m. Dec 7 in Taiwan). A new overnight session runs 9 p.m.-4 a.m. ET, with a one-hour nightly maintenance pause in winter; official opens and closes stay at 9:30 a.m. and 4 p.m. In October, Morgan Stanley flagged risks such as thinner liquidity, higher volatility and wider spreads."
       },
       "impact": {
-        "zh-TW": "此為預定2029年量產的長期布局，短期對營收貢獻有限；可觀察台積電在成熟／特殊製程與日本供應鏈的合作深化，屬推論。",
-        "en": "This is a long-term plan with mass production slated for 2029, so near-term revenue impact is limited. It may deepen TSMC's specialty-process ties with Japan's supply chain; inference."
+        "zh-TW": "美股交易時段與台股幾乎重疊，台灣投資人可即時交易美股，美國盤中消息對台股的傳導可能更快；初期夜盤流動性與實際資金流向仍待觀察，屬推論。",
+        "en": "US trading now nearly overlaps Taiwan hours, letting local investors trade US stocks in real time and possibly speeding the transmission of US news to Taiwan shares. Overnight liquidity and actual fund flows remain to be seen; inference."
       },
       "sources": [
         {
           "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612040198.aspx"
+          "url": "https://www.cna.com.tw/news/afe/202612070008.aspx"
+        },
+        {
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/ahel/202612075001.aspx"
+        }
+      ]
+    },
+    {
+      "id": "fed-hike-expected-trump-urges-cuts",
+      "category": "economy",
+      "published_date": "2026-12-07",
+      "published_at": "2026-12-07T05:50:00+08:00",
+      "title": {
+        "zh-TW": "市場預期Fed本週升息，川普發文要求大幅降息",
+        "en": "Markets expect a Fed hike this week as Trump demands big rate cuts"
+      },
+      "summary": {
+        "zh-TW": "中央社報導，市場普遍預期聯準會本週會議將升息，為今年第二次，以壓抑高於2%目標的通膨；決策預計於台灣時間12月10日凌晨約1點公布。川普在社群媒體要求大幅降息，稱房市因聯準會而「死了」。另一則中央社報導指，台股上週收40,963點、週漲4.21%，但週五跌2.57%，法人估本週恐回測4萬點。",
+        "en": "CNA said markets widely expect the Fed to raise rates at this week's meeting, its second hike this year, to curb above-target inflation; the decision is due around 1 a.m. Dec 10 Taiwan time. Trump posted demands for large cuts, saying housing was \"dead\" because of the Fed. CNA also said TAIEX ended last week at 40,963, up 4.21% despite a 2.57% Friday drop; analysts see a possible retest of 40,000."
+      },
+      "impact": {
+        "zh-TW": "升息屬市場預期、尚未決定；若如期升息，資金面偏緊可能加劇科技股波動，川普施壓也增添政策不確定性，屬推論。",
+        "en": "A hike is expected but not decided. If it happens, tighter liquidity may add to tech-stock volatility, and Trump's pressure adds policy uncertainty; inference."
+      },
+      "sources": [
+        {
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/aopl/202612073001.aspx"
+        },
+        {
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/afe/202612060045.aspx"
         }
       ]
     }
   ],
   "watchlist": [
+    {
+      "symbol": "2324.TW",
+      "name": {
+        "zh-TW": "仁寶",
+        "en": "Compal Electronics"
+      },
+      "sector": {
+        "zh-TW": "電腦及週邊／伺服器",
+        "en": "Computers / Servers"
+      },
+      "reason": {
+        "zh-TW": "報導直接提及：外媒稱其應輝達要求暫停伺服器出貨，仁寶表示經內部確認不實。可觀察輝達出口審查後續說明與出貨是否正常。",
+        "en": "Directly named: foreign media said it paused server shipments at Nvidia's request; Compal said an internal check found this untrue. Watch Nvidia's review updates and whether shipments stay normal."
+      },
+      "risk": {
+        "zh-TW": "輝達審查範圍擴大、出口管制收緊、市場傳聞造成股價波動、伺服器業務毛利偏低。",
+        "en": "A wider Nvidia review, tighter export controls, rumor-driven price swings and thin server margins."
+      },
+      "article_ids": [
+        "nvidia-review-compal-asus-deny-halt"
+      ],
+      "relationship": "direct"
+    },
+    {
+      "symbol": "2357.TW",
+      "name": {
+        "zh-TW": "華碩",
+        "en": "Asus"
+      },
+      "sector": {
+        "zh-TW": "電腦及週邊",
+        "en": "Computers & peripherals"
+      },
+      "reason": {
+        "zh-TW": "報導直接提及：外媒同樣稱其暫停輝達伺服器出貨，華碩表示伺服器業務運作正常。可觀察審查是否影響其AI伺服器出貨節奏。",
+        "en": "Directly named: foreign media made the same shipment-halt claim, and Asus said its server business runs normally. Watch whether the review affects its AI server shipment pace."
+      },
+      "risk": {
+        "zh-TW": "輝達審查與出口管制不確定性、AI伺服器占比有限而消費電子需求疲弱、匯率波動。",
+        "en": "Uncertainty from Nvidia's review and export controls, a limited AI server share amid weak consumer demand, and currency swings."
+      },
+      "article_ids": [
+        "nvidia-review-compal-asus-deny-halt"
+      ],
+      "relationship": "direct"
+    },
     {
       "symbol": "2330.TW",
       "name": {
@@ -141,40 +195,16 @@
         "en": "Semiconductors"
       },
       "reason": {
-        "zh-TW": "報導直接提及：亞利桑那廠第五期動土，AMD、博通公開要求更多晶圓；另獲准投資日本與Sony合資的影像感測器公司。可觀察美國擴產進度與投資金額說法差異。",
-        "en": "Directly named: its Arizona phase-five groundbreaking drew public wafer requests from AMD and Broadcom, and it won approval to invest in an image-sensor venture with Sony. Watch US expansion progress and differing investment figures."
+        "zh-TW": "報導直接提及：金融時報指輝達為台積電最大客戶、占近五分之一營收，輝達調查與治理疑慮使客戶集中風險受關注。",
+        "en": "Directly named: the FT said Nvidia is TSMC's largest customer at nearly a fifth of revenue, and Nvidia's probes and governance concerns put customer concentration risk in focus."
       },
       "risk": {
-        "zh-TW": "海外廠成本拉低毛利、美國政策與關稅變化、AI晶片出口管制擴大、全球半導體股修正。",
-        "en": "Overseas fab costs diluting margins, US policy and tariff shifts, wider AI chip export controls and a global chip-stock correction."
+        "zh-TW": "單一大客戶需求變化、AI晶片出口管制擴大、Fed升息造成科技股修正、海外擴產壓抑毛利。",
+        "en": "Shifts in a single large customer's demand, wider AI chip export controls, a tech selloff on Fed hikes and margin pressure from overseas fabs."
       },
       "article_ids": [
-        "tsmc-arizona-phase5-trump-visit",
-        "tsmc-sony-japan-jv-approved"
-      ],
-      "relationship": "direct"
-    },
-    {
-      "symbol": "2317.TW",
-      "name": {
-        "zh-TW": "鴻海",
-        "en": "Hon Hai (Foxconn)"
-      },
-      "sector": {
-        "zh-TW": "電子代工／AI伺服器",
-        "en": "Electronics manufacturing / AI servers"
-      },
-      "reason": {
-        "zh-TW": "報導直接提及：前11月營收逾10兆元創同期新高，雲端網路產品受AI需求帶動，並預估第4季強勁成長。輝達出貨審查對其影響未經報導證實，此部分為推論。",
-        "en": "Directly named: Jan-Nov revenue topped NT$10 trillion, a record, with cloud networking driven by AI demand and strong Q4 growth expected. Any effect of Nvidia's shipment review on it is unreported; that part is inference."
-      },
-      "risk": {
-        "zh-TW": "輝達出貨審查與出口管制不確定性、AI資本支出放緩、組裝業務毛利偏低、匯率波動。",
-        "en": "Uncertainty from Nvidia's shipment review and export controls, slower AI capex, thin assembly margins and currency swings."
-      },
-      "article_ids": [
-        "hon-hai-11m-revenue-record",
-        "nvidia-10q-delay-taiwan-review"
+        "nvidia-suppliers-concentration-risk",
+        "fed-hike-expected-trump-urges-cuts"
       ],
       "relationship": "direct"
     },
@@ -189,62 +219,39 @@
         "en": "Computers / AI servers"
       },
       "reason": {
-        "zh-TW": "廣達為AI伺服器代工廠；報導指輝達重查台灣受管制產品出貨、台灣客戶營收約303億美元，但未點名任何台廠，關聯屬產業推論，可觀察審查說明是否影響拉貨節奏。",
-        "en": "Quanta is an AI server maker. Nvidia is reviewing controlled shipments in Taiwan tied to about $30.3bn of revenue, but no Taiwanese firm was named, so the link is industry inference; watch whether the review affects order timing."
+        "zh-TW": "廣達為AI伺服器組裝廠；法人估輝達重查出貨對伺服器組裝較直接，但報導未點名廣達，關聯屬產業推論，可觀察審查時程。",
+        "en": "Quanta assembles AI servers. Analysts see Nvidia's shipment review hitting server assembly more directly, but Quanta was not named, so the link is industry inference; watch the review timeline."
       },
       "risk": {
-        "zh-TW": "審查結果導致出貨延遲或調整、出口管制收緊、AI伺服器需求放緩、市場情緒波動。",
-        "en": "Shipment delays or changes after the review, tighter export controls, slower AI server demand and volatile sentiment."
+        "zh-TW": "合規審查拉長交期、出口管制收緊、AI資本支出放緩、Fed升息引發科技股評價修正。",
+        "en": "Compliance reviews lengthening lead times, tighter export controls, slower AI capex and tech valuation cuts on Fed hikes."
       },
       "article_ids": [
-        "nvidia-10q-delay-taiwan-review"
+        "nvidia-review-compal-asus-deny-halt",
+        "cnn-zhipu-nvidia-chips-report"
       ],
       "relationship": "industry_inference"
     },
     {
-      "symbol": "3231.TW",
+      "symbol": "3017.TW",
       "name": {
-        "zh-TW": "緯創",
-        "en": "Wistron"
+        "zh-TW": "奇鋐",
+        "en": "Asia Vital Components"
       },
       "sector": {
-        "zh-TW": "電腦及週邊／AI伺服器",
-        "en": "Computers / AI servers"
+        "zh-TW": "電腦及週邊／散熱模組",
+        "en": "Computers / Thermal modules"
       },
       "reason": {
-        "zh-TW": "緯創為AI伺服器供應鏈廠商；輝達重查台灣出貨及內控風波可能影響市場對AI伺服器供應鏈的情緒，報導未點名該公司，屬產業推論。",
-        "en": "Wistron is in the AI server supply chain. Nvidia's Taiwan shipment review and control issues may sway sentiment toward the chain; the company was not named in reports, so this is industry inference."
+        "zh-TW": "奇鋐為散熱模組廠；法人點名散熱模組為伺服器零組件中須觀察停滯時間的項目之一，但未提及該公司，屬產業推論，非已確認影響。",
+        "en": "AVC makes thermal modules, which analysts listed among server parts whose stoppage time is being watched. The company was not named, so this is industry inference, not a confirmed effect."
       },
       "risk": {
-        "zh-TW": "輝達審查結果不確定、出口管制、客戶集中度高、美國就業轉弱引發的總經不確定性。",
-        "en": "Uncertain Nvidia review outcome, export controls, customer concentration and macro uncertainty after weak US jobs data."
+        "zh-TW": "伺服器出貨延遲傳導至零組件拉貨、出口管制、客戶集中、競爭與價格壓力。",
+        "en": "Server shipment delays reaching component orders, export controls, customer concentration and pricing competition."
       },
       "article_ids": [
-        "nvidia-10q-delay-taiwan-review",
-        "us-november-payrolls-fall"
-      ],
-      "relationship": "industry_inference"
-    },
-    {
-      "symbol": "3711.TW",
-      "name": {
-        "zh-TW": "日月光投控",
-        "en": "ASE Technology"
-      },
-      "sector": {
-        "zh-TW": "半導體封測",
-        "en": "Semiconductor packaging & testing"
-      },
-      "reason": {
-        "zh-TW": "多家晶片客戶公開要求台積電增加先進製程產能，若晶圓需求延續，後段封測需求可能同步受惠；報導未提及日月光，屬產業推論，非已取得訂單。",
-        "en": "Several chip customers publicly asked TSMC for more advanced capacity; if wafer demand persists, back-end packaging and testing could benefit. ASE was not mentioned, so this is industry inference, not a confirmed order."
-      },
-      "risk": {
-        "zh-TW": "AI需求不如預期、晶圓廠自建先進封裝分食需求、美國政策變化、景氣循環。",
-        "en": "Weaker-than-expected AI demand, foundries' in-house advanced packaging, US policy changes and the industry cycle."
-      },
-      "article_ids": [
-        "tsmc-arizona-phase5-trump-visit"
+        "nvidia-review-compal-asus-deny-halt"
       ],
       "relationship": "industry_inference"
     }
