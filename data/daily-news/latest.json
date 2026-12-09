@@ -1,208 +1,191 @@
 {
   "version": 1,
   "status": "ready",
-  "brief_date": "2026-12-09",
-  "generated_at": "2026-12-09T07:55:00+08:00",
+  "brief_date": "2026-12-10",
+  "generated_at": "2026-12-10T07:44:56+08:00",
   "articles": [
     {
-      "id": "us-stocks-rebound-ahead-of-fed",
+      "id": "fed-hikes-25bp-us-stocks-mixed",
+      "category": "economy",
+      "published_date": "2026-12-10",
+      "published_at": "2026-12-10T05:33:00+08:00",
+      "title": {
+        "zh-TW": "聯準會升息一碼至4.00%–4.25%，美股收盤互有漲跌、費半大漲3.3%",
+        "en": "Fed hikes a quarter point to 4.00%-4.25%; US stocks mixed as SOX jumps 3.3%"
+      },
+      "summary": {
+        "zh-TW": "中央社與經濟日報報導，聯準會12月9日一致決議升息一碼至4.00%–4.25%，為今年第二次升息；點陣圖中位數顯示2027年約再升息兩次，長期中性利率估值由3.2%上調至3.4%。主席華許稱通膨偏高但未惡化，美股收斂跌幅：道瓊跌0.01%、標普500漲0.01%、那斯達克漲0.16%，費半漲3.29%。美債殖利率回落，10年期約4.936%。",
+        "en": "CNA and Economic Daily News said the Fed unanimously raised rates by 25bp to 4.00%-4.25% on Dec 9, its second hike this year. The median projection implies about two more hikes in 2027, and the long-run neutral rate estimate rose to 3.4% from 3.2%. After Chair Warsh said inflation is high but not worsening, the Dow ended down 0.01%, the S&P 500 up 0.01%, the Nasdaq up 0.16% and the SOX up 3.29%."
+      },
+      "impact": {
+        "zh-TW": "升息已落地，但2027年可能續升的指引偏鷹，利率敏感資產或持續承壓；半導體類股反彈可能帶動台股電子權值股情緒。週四美國CPI將影響後續利率預期，以上屬推論。",
+        "en": "The hike is done, but hawkish guidance for 2027 may keep pressure on rate-sensitive assets, while the chip rebound may lift sentiment toward Taiwan's electronics heavyweights. Thursday's US CPI could reshape rate expectations; inference."
+      },
+      "sources": [
+        {"publisher": "中央社", "url": "https://www.cna.com.tw/news/afe/202612100014.aspx"},
+        {"publisher": "經濟日報（聯合新聞網）", "url": "https://udn.com/news/story/6811/9931047"}
+      ]
+    },
+    {
+      "id": "broadcom-q4-ai-revenue-outlook",
+      "category": "ai",
+      "published_date": "2026-12-10",
+      "published_at": null,
+      "title": {
+        "zh-TW": "博通上季AI晶片營收年增245%，上調2027財年AI營收展望至1,250億美元",
+        "en": "Broadcom AI chip sales jump 245%; FY2027 AI revenue outlook raised to $125B"
+      },
+      "summary": {
+        "zh-TW": "Investing.com財報電話會議紀錄顯示，博通2026財年第四季營收354億美元、年增97%，調整後每股盈餘3.91美元高於預期；AI半導體營收223億美元、年增245%。公司預估下一季營收約387億美元、AI營收260億美元，並將2027財年AI營收展望由1,150億上調至1,250億美元。執行長陳福陽稱XPU需求加速，盤後股價漲約4%。",
+        "en": "An Investing.com call transcript showed Broadcom's fiscal Q4 revenue at $35.4B, up 97%, with adjusted EPS of $3.91 above estimates; AI semiconductor revenue was $22.3B, up 245%. It guided next-quarter revenue near $38.7B with $26B from AI, and lifted its FY2027 AI revenue outlook to $125B from $115B. CEO Hock Tan said XPU demand is accelerating; shares rose about 4% after hours."
+      },
+      "impact": {
+        "zh-TW": "客製化AI晶片（ASIC）需求強勁，可能延續市場對先進製程、封裝與相關伺服器供應鏈的關注；財測屬公司預估，尚未實現，實際出貨仍受產能與客戶資本支出影響，屬推論。",
+        "en": "Strong custom AI chip (ASIC) demand may keep attention on advanced foundry, packaging and server supply chains. The outlook is a company forecast, not realized results, and depends on capacity and customer capex; inference."
+      },
+      "sources": [
+        {"publisher": "Investing.com", "url": "https://in.investing.com/news/stock-market-news/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5749875"}
+      ]
+    },
+    {
+      "id": "micron-buyback-limit-expires",
+      "category": "ai",
+      "published_date": "2026-12-10",
+      "published_at": "2026-12-09T10:47:00-08:00",
+      "title": {
+        "zh-TW": "美光晶片法案回購限制到期，股價大漲約11%",
+        "en": "Micron jumps about 11% as CHIPS Act buyback limit expires"
+      },
+      "summary": {
+        "zh-TW": "Yahoo Finance轉載Investing.com報導，美光因接受約62億美元晶片法案補助而受限兩年的大規模庫藏股限制於12月9日到期，可動用董事會10月擴大的逾350億美元回購授權，股價當日大漲約11%。報導指HBM需求強勁，美光2027財年出貨逾75%已獲承諾；但Bernstein日前調降評等，警告記憶體景氣可能接近高峰。",
+        "en": "Investing.com, via Yahoo Finance, said a two-year limit on large buybacks tied to Micron's roughly $6.2B CHIPS Act funding expired on Dec 9, freeing a board authorization of over $35B; shares rose about 11%. The report cited strong HBM demand, with over 75% of fiscal 2027 shipments committed, but noted Bernstein recently downgraded the stock on peak-cycle risk."
+      },
+      "impact": {
+        "zh-TW": "美光走強可能帶動市場重新關注台灣記憶體族群，但此次漲勢主要來自資本回饋而非新訂單；分析師對景氣高峰看法分歧，記憶體類股波動可能放大，屬推論。",
+        "en": "Micron's rally may revive interest in Taiwan memory names, but it stems from capital returns rather than new orders. Analysts are split on whether the cycle is peaking, so memory stocks may swing more; inference."
+      },
+      "sources": [
+        {"publisher": "Investing.com via Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/micron-jumps-10-35-billion-184716562.html"}
+      ]
+    },
+    {
+      "id": "taiwan-november-exports-37th-rise",
       "category": "economy",
       "published_date": "2026-12-09",
-      "published_at": "2026-12-09T07:15:00+08:00",
+      "published_at": "2026-12-09T17:46:00+08:00",
       "title": {
-        "zh-TW": "美股三大指數收紅、科技股回溫，費半小跌、輝達連五黑",
-        "en": "Major US indexes rise as tech rebounds; SOX slips and Nvidia falls a fifth day"
+        "zh-TW": "台灣11月出口927.3億美元、年增44.8%，連37個月正成長創紀錄",
+        "en": "Taiwan's November exports rise 44.8% to $92.73B, a record 37th straight gain"
       },
       "summary": {
-        "zh-TW": "經濟日報報導，12月8日道瓊漲0.63%收50,738.80點、標普500漲0.48%、那斯達克漲0.84%；費城半導體指數跌0.65%。微軟漲4%帶動資訊科技類股，輝達因延遲提交季報等議題再跌0.8%、連五日下跌。報導引述CME FedWatch，市場預期聯準會週三升息一碼，並等待週四CPI。",
-        "en": "Economic Daily News said the Dow rose 0.63% to 50,738.80 on Dec 8, the S&P 500 0.48% and the Nasdaq 0.84%, while the SOX fell 0.65%. Microsoft gained 4%. Nvidia slipped 0.8% for a fifth straight loss amid its delayed quarterly filing. Citing CME FedWatch, the report said markets expect a quarter-point Fed hike on Wednesday, with CPI due Thursday."
+        "zh-TW": "中央社報導，財政部公布11月出口927.3億美元、年增44.8%，為單月次高，連續37個月正成長、寫最長紀錄；進口768.4億美元創單月新高。前11月出口8,510.2億美元、年增47.4%，首度突破8千億美元。電子零組件出口年增54.8%，資通與視聽產品年增47.4%，財政部歸因於AI與高效能運算需求。",
+        "en": "CNA said Taiwan's November exports reached $92.73B, up 44.8% and the second-highest month on record, extending a record 37-month growth streak; imports hit a record $76.84B. Jan-Nov exports rose 47.4% to $851.02B, topping $800B for the first time. Electronic components rose 54.8% and ICT and audio-visual products 47.4%, which the finance ministry tied to AI and high-performance computing demand."
       },
       "impact": {
-        "zh-TW": "美股科技股止跌但半導體仍偏弱，台股電子權值股開盤情緒或較前日穩定；聯準會升息屬市場預期、尚未發生，決議結果可能左右資金動向，屬推論。",
-        "en": "Tech steadied but chips stayed weak, which may calm Taiwan's open for electronics heavyweights. The Fed hike is a market expectation, not a done deal, and the decision could sway fund flows; inference."
+        "zh-TW": "出口數據顯示AI供應鏈出貨仍強，可能支撐市場對電子零組件與伺服器族群的營運預期；但進口增幅高於出口，且外部升息與原料成本上升仍是變數，屬推論。",
+        "en": "The data show AI supply-chain shipments remain strong, which may support expectations for components and server makers. Imports grew faster than exports, and overseas rate hikes and rising input costs remain risks; inference."
       },
       "sources": [
-        {
-          "publisher": "經濟日報（聯合新聞網）",
-          "url": "https://money.udn.com/money/story/123398/9928576"
-        }
+        {"publisher": "中央社", "url": "https://www.cna.com.tw/news/afe/202612090258.aspx"},
+        {"publisher": "科技新報（中央社稿）", "url": "https://finance.technews.tw/2026/12/09/taiwan-november-exports-reach-92-73-billion"}
       ]
     },
     {
-      "id": "taiwan-november-cpi-2-53",
-      "category": "economy",
-      "published_date": "2026-12-08",
-      "published_at": "2026-12-08T20:20:00+08:00",
-      "title": {
-        "zh-TW": "台灣11月CPI年增2.53%，連7個月高於2%警戒線",
-        "en": "Taiwan's November CPI rises 2.53%, above the 2% alert line for a 7th month"
-      },
-      "summary": {
-        "zh-TW": "中央社英文新聞報導，主計總處公布11月消費者物價指數年增2.53%，高於10月的2.35%；核心CPI年增2.31%，前11月CPI平均年增2.04%。燃料價格年增14.32%、機票漲14.34%，外食費年增3.16%、連續第6個月逾3%。主計總處官員預期12月CPI年增率與11月相近。",
-        "en": "Focus Taiwan said DGBAS put November CPI at 2.53% year on year, up from 2.35% in October; core CPI rose 2.31% and Jan-Nov CPI averaged 2.04%. Fuel rose 14.32%, air fares 14.34% and dining out 3.16%, the sixth month above 3%. An official expects December's annual rate to be similar to November's."
-      },
-      "impact": {
-        "zh-TW": "通膨連續高於2%，可能增加市場對央行貨幣政策偏緊的關注；油價與外食成本若持續上升，內需與利率敏感類股可能承壓，屬推論，央行決策尚待公布。",
-        "en": "Inflation staying above 2% may keep attention on a tighter central bank stance; if fuel and dining costs keep rising, domestic demand and rate-sensitive stocks may feel pressure. Inference; no central bank decision has been made."
-      },
-      "sources": [
-        {
-          "publisher": "Focus Taiwan (CNA)",
-          "url": "https://focustaiwan.tw/business/202612080026"
-        }
-      ]
-    },
-    {
-      "id": "nvidia-blocked-super-micro-deals",
+      "id": "delta-november-revenue-ai-cooling",
       "category": "ai",
-      "published_date": "2026-12-08",
-      "published_at": "2026-12-08T07:47:00-08:00",
+      "published_date": "2026-12-10",
+      "published_at": "2026-12-10T02:59:00+08:00",
       "title": {
-        "zh-TW": "輝達法務長國會證詞：曾封鎖數筆美超微潛在交易",
-        "en": "Nvidia counsel told Congress it blocked several Super Micro opportunities"
+        "zh-TW": "台達電11月營收719.5億元寫同期最佳，AI伺服器與液冷拉貨熱",
+        "en": "Delta's November revenue of NT$71.95B is a best-ever November on AI servers and liquid cooling"
       },
       "summary": {
-        "zh-TW": "據Yahoo Finance轉載的24/7 Wall St.與彭博報導，輝達法務長Tim Teter於12月2日閉門訪談中表示，公司會追蹤透過伺服器廠購晶片的終端客戶，並曾封鎖數筆美超微潛在交易；訪談紀錄12月7日公開。他未說明數量與金額，並稱美超微無不當行為。美超微12月7日收跌5.91%，盤後再跌。",
-        "en": "Per 24/7 Wall St. and Bloomberg via Yahoo Finance, Nvidia general counsel Tim Teter said in a Dec 2 closed-door interview that Nvidia tracks end customers buying through server makers and blocked several Super Micro opportunities; the transcript was released Dec 7. He gave no counts or values and said Super Micro did nothing wrong. Super Micro fell 5.91% on Dec 7 and slid after hours."
+        "zh-TW": "經濟日報報導，台達電11月營收719.5億元、月減3.6%、年增42.4%，為歷年同期最佳及單月次高；前11月營收6,862.93億元、年增36.9%。董事長鄭平表示已與客戶協商漲價以反映原料成本，預期本季營收優於第三季、毛利率不低於第三季，並稱訂單能見度高，但資料中心建置受材料、電力與人力短缺影響而進度不一。",
+        "en": "Economic Daily News said Delta's November revenue was NT$71.95B, down 3.6% on the month but up 42.4% on the year, its best November and second-highest month; Jan-Nov revenue rose 36.9% to NT$686.29B. Chairman Ping Cheng said price increases are being passed to customers, and he expects Q4 revenue above Q3 with gross margin no worse. He cited high order visibility but uneven data center build-outs."
       },
       "impact": {
-        "zh-TW": "輝達對終端客戶審查趨嚴，AI伺服器供應鏈的出貨對象與出口合規可能受更多檢視；對個別廠商訂單的影響未經證實，屬推論。",
-        "en": "Tighter end-customer screening by Nvidia may bring more scrutiny of AI server shipments and export compliance across the supply chain. Any effect on specific orders is unconfirmed; inference."
+        "zh-TW": "AI電源與液冷需求延續，可能支撐市場對電源與散熱供應鏈的關注；本季優於上季為公司預期而非已實現結果，原料成本與客戶建置進度仍可能影響表現，屬推論。",
+        "en": "Continued AI power and liquid-cooling demand may keep attention on power and thermal suppliers. A stronger Q4 is a company expectation, not a result, and input costs or uneven customer build-outs could affect performance; inference."
       },
       "sources": [
-        {
-          "publisher": "24/7 Wall St. via Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-stock-slides-nvidia-154709923.html"
-        },
-        {
-          "publisher": "Bloomberg via Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-blocked-super-micro-deals-232335426.html"
-        }
-      ]
-    },
-    {
-      "id": "yageo-november-revenue-record",
-      "category": "ai",
-      "published_date": "2026-12-08",
-      "published_at": "2026-12-08T17:06:00+08:00",
-      "title": {
-        "zh-TW": "國巨11月營收180.31億元創單月新高，AI需求帶動",
-        "en": "Yageo's November revenue hits a record NT$18.03 billion on AI demand"
-      },
-      "summary": {
-        "zh-TW": "科技新報報導，被動元件大廠國巨11月合併營收180.31億元，月增2.5%、年增47%，連續第9個月創新高；前11月累計1,677.82億元、年增39.1%。公司稱特殊品與標準品需求持續成長，AI相關產品需求強勁，客戶庫存健康；未提供數字財測，並提及地緣政治與匯率不確定性。",
-        "en": "TechNews said passive-component maker Yageo posted November consolidated revenue of NT$18.031 billion, up 2.5% from October and 47% from a year earlier, a ninth straight record. Jan-Nov revenue rose 39.1% to NT$167.78 billion. Yageo cited strong AI-related demand and healthy customer inventory, gave no numeric guidance, and flagged geopolitical and currency risks."
-      },
-      "impact": {
-        "zh-TW": "第四季傳統淡季仍創新高，顯示AI伺服器對被動元件需求仍強；公司對AI需求延續的看法屬預估，後續月營收是否維持需再觀察。",
-        "en": "A record in the usual Q4 slow season suggests AI servers still drive strong passive-component demand. The company's view that AI demand will keep growing is a forecast; later monthly sales need watching."
-      },
-      "sources": [
-        {
-          "publisher": "科技新報 TechNews",
-          "url": "https://finance.technews.tw/2026/12/08/standard-product-demand"
-        }
-      ]
-    },
-    {
-      "id": "bbu-makers-november-revenue",
-      "category": "ai",
-      "published_date": "2026-12-08",
-      "published_at": "2026-12-08T16:27:00+08:00",
-      "title": {
-        "zh-TW": "BBU廠11月營收續強，AES-KY、新盛力雙創新高",
-        "en": "BBU makers' November sales stay strong; AES-KY and Xinshengli hit records"
-      },
-      "summary": {
-        "zh-TW": "科技新報報導，AI伺服器電池備援（BBU）相關廠商11月營收：AES-KY 18.50億元、年增25.01%，新盛力5.52億元、年增97.75%，兩者皆創新高；順達12.05億元、月增45.51%，新普56.81億元、年減29.05%。報導指低壓8kW與12kW BBU已量產，高壓產品送驗中，預計2027年中後量產。",
-        "en": "TechNews said AI server battery backup (BBU) makers reported November sales: AES-KY NT$1.85 billion, up 25.01% YoY, and Xinshengli NT$552 million, up 97.75%, both records; Shunda rose 45.51% MoM and Simplo fell 29.05% YoY. Low-voltage 8kW/12kW BBUs are in mass production; high-voltage units are in verification, with output expected from mid-2027."
-      },
-      "impact": {
-        "zh-TW": "AI伺服器耗電提升帶動BBU需求，但各廠表現分歧；高壓BBU量產時程與單價倍數屬公司預估，尚未實現。",
-        "en": "Higher AI server power draw supports BBU demand, but results vary by maker. High-voltage BBU timing and the higher unit value are company forecasts, not results yet."
-      },
-      "sources": [
-        {
-          "publisher": "科技新報 TechNews",
-          "url": "https://technews.tw/2026/12/08/bbu-makers-nov-revenue-strong-ai-server-battery-upgrade/"
-        }
+        {"publisher": "經濟日報（聯合新聞網）", "url": "https://udn.com/news/story/7240/9930748"}
       ]
     }
   ],
   "watchlist": [
     {
-      "symbol": "2327.TW",
-      "name": { "zh-TW": "國巨", "en": "Yageo" },
-      "sector": { "zh-TW": "電子零組件（被動元件）", "en": "Electronic components (passive)" },
+      "symbol": "2308.TW",
+      "name": {"zh-TW": "台達電", "en": "Delta Electronics"},
+      "sector": {"zh-TW": "電子零組件（電源管理、散熱）", "en": "Electronic components (power and cooling)"},
       "reason": {
-        "zh-TW": "報導直接提及國巨11月營收創單月新高、年增47%，公司稱AI相關需求強勁，可觀察後續月營收延續性。",
-        "en": "The report directly cites Yageo's record November revenue, up 47% YoY, and strong AI-related demand; watch whether monthly sales hold up."
+        "zh-TW": "報導直接提及台達電11月營收寫同期最佳、年增42.4%，公司預期本季營收優於第三季，可觀察12月營收與漲價轉嫁進度。",
+        "en": "The report directly cites Delta's best-ever November revenue, up 42.4%, and its expectation of a stronger Q4; watch December sales and price pass-through."
       },
       "risk": {
-        "zh-TW": "公司未給數字財測；地緣政治、關稅與匯率變動，以及AI需求放緩都可能影響營收。",
-        "en": "No numeric guidance; geopolitics, tariffs, currency moves or slower AI demand could weigh on revenue."
+        "zh-TW": "本季展望屬公司預期；原料成本上升、客戶資料中心建置受電力與人力短缺延宕，以及匯率變動都可能影響營收與毛利。",
+        "en": "The Q4 view is a forecast; higher input costs, customer build-outs delayed by power or labor shortages, and currency moves could hit sales and margins."
       },
-      "article_ids": ["yageo-november-revenue-record"],
+      "article_ids": ["delta-november-revenue-ai-cooling"],
       "relationship": "direct"
-    },
-    {
-      "symbol": "6781.TW",
-      "name": { "zh-TW": "AES-KY", "en": "AES-KY" },
-      "sector": { "zh-TW": "電子零組件（電池模組／BBU）", "en": "Electronic components (battery modules / BBU)" },
-      "reason": {
-        "zh-TW": "報導直接提及AES-KY 11月營收18.50億元創新高、年增25.01%，並說明其高壓BBU送驗與擴產計畫。",
-        "en": "The report directly cites AES-KY's record November revenue of NT$1.85 billion, up 25.01% YoY, plus its high-voltage BBU verification and capacity plans."
-      },
-      "risk": {
-        "zh-TW": "高壓BBU量產時程與單價屬預估，驗證或客戶拉貨延後可能使成長不如預期。",
-        "en": "High-voltage BBU timing and pricing are forecasts; verification or customer delays could slow growth."
-      },
-      "article_ids": ["bbu-makers-november-revenue"],
-      "relationship": "direct"
-    },
-    {
-      "symbol": "6669.TW",
-      "name": { "zh-TW": "緯穎", "en": "Wiwynn" },
-      "sector": { "zh-TW": "電腦及週邊設備（AI伺服器）", "en": "Computers and peripherals (AI servers)" },
-      "reason": {
-        "zh-TW": "緯穎為AI伺服器製造商，報導未提及該公司；輝達加強追蹤伺服器終端客戶，可觀察產業出貨合規審查趨勢。",
-        "en": "Wiwynn makes AI servers but is not named in the report; Nvidia's closer tracking of end customers makes industry compliance scrutiny worth watching."
-      },
-      "risk": {
-        "zh-TW": "出口管制與客戶審查趨嚴可能延後出貨；輝達內控與調查進展仍不明朗，影響屬推論。",
-        "en": "Tighter export controls and customer screening could delay shipments; Nvidia's control issues and probes remain unclear. Effects are inferred."
-      },
-      "article_ids": ["nvidia-blocked-super-micro-deals"],
-      "relationship": "industry_inference"
     },
     {
       "symbol": "2330.TW",
-      "name": { "zh-TW": "台積電", "en": "TSMC" },
-      "sector": { "zh-TW": "半導體（晶圓代工）", "en": "Semiconductors (foundry)" },
+      "name": {"zh-TW": "台積電", "en": "TSMC"},
+      "sector": {"zh-TW": "半導體（晶圓代工）", "en": "Semiconductors (foundry)"},
       "reason": {
-        "zh-TW": "美股科技股回溫但費半仍跌、輝達連五黑；台積電為AI晶片主要代工廠，可觀察半導體情緒是否止穩。報導未直接提及台積電。",
-        "en": "US tech rebounded but the SOX fell and Nvidia extended losses; as a key AI chip foundry, TSMC is a gauge of chip sentiment. Not named in the reports."
+        "zh-TW": "博通上調AI營收展望、費半大漲，且台灣電子零組件出口強勁；台積電為先進製程代工龍頭，屬產業推論，報導未提及其取得相關訂單。",
+        "en": "Broadcom's higher AI outlook, the SOX rally and strong component exports point to AI chip demand; TSMC is the leading advanced foundry. Industry inference; no orders are reported."
       },
       "risk": {
-        "zh-TW": "輝達調查與出口管制議題、聯準會升息決議及外資賣超，都可能加大股價波動。",
-        "en": "Nvidia probes, export-control issues, the Fed decision and foreign selling could all add volatility."
+        "zh-TW": "聯準會偏鷹指引、美國CPI結果、地緣政治與關稅，以及AI資本支出放緩，都可能影響股價與需求預期。",
+        "en": "Hawkish Fed guidance, US CPI data, geopolitics and tariffs, or slower AI capex could weigh on the stock and demand expectations."
       },
-      "article_ids": ["us-stocks-rebound-ahead-of-fed", "nvidia-blocked-super-micro-deals"],
+      "article_ids": ["broadcom-q4-ai-revenue-outlook", "fed-hikes-25bp-us-stocks-mixed", "taiwan-november-exports-37th-rise"],
       "relationship": "industry_inference"
     },
     {
-      "symbol": "2882.TW",
-      "name": { "zh-TW": "國泰金", "en": "Cathay Financial" },
-      "sector": { "zh-TW": "金融保險", "en": "Financials and insurance" },
+      "symbol": "2408.TW",
+      "name": {"zh-TW": "南亞科", "en": "Nanya Technology"},
+      "sector": {"zh-TW": "半導體（DRAM記憶體）", "en": "Semiconductors (DRAM)"},
       "reason": {
-        "zh-TW": "台灣CPI連7月高於2%，市場預期聯準會升息；利率環境變化可能影響壽險投資收益與債券評價，屬產業推論，報導未提及該公司。",
-        "en": "Taiwan CPI stayed above 2% and markets expect a Fed hike; rate shifts may affect life insurers' investment income and bond valuations. Industry inference; not named in the reports."
+        "zh-TW": "美光大漲並提及HBM需求強勁，可能帶動市場關注台灣DRAM族群；南亞科為台灣DRAM廠，屬產業推論，報導未提及南亞科。",
+        "en": "Micron's surge and its strong HBM demand may draw attention to Taiwan DRAM makers such as Nanya. Industry inference; the report does not mention Nanya."
       },
       "risk": {
-        "zh-TW": "升息若未如預期或股債市場大幅波動，可能影響金融股評價與獲利；匯率變動亦是風險。",
-        "en": "If rate moves differ from expectations or markets swing sharply, valuations and profits may suffer; currency moves are a further risk."
+        "zh-TW": "美光漲勢主要來自庫藏股而非產業基本面；分析師警告記憶體景氣可能接近高峰，報價反轉將影響獲利。",
+        "en": "Micron's gain was driven by buybacks rather than fundamentals; analysts warn the memory cycle may be peaking, and a price reversal would hurt earnings."
       },
-      "article_ids": ["taiwan-november-cpi-2-53", "us-stocks-rebound-ahead-of-fed"],
+      "article_ids": ["micron-buyback-limit-expires"],
+      "relationship": "industry_inference"
+    },
+    {
+      "symbol": "3017.TW",
+      "name": {"zh-TW": "奇鋐", "en": "Asia Vital Components"},
+      "sector": {"zh-TW": "電子零組件（散熱）", "en": "Electronic components (thermal)"},
+      "reason": {
+        "zh-TW": "台達電指出AI伺服器與液冷拉貨熱，博通也上調AI營收展望；奇鋐為散熱模組廠，屬產業推論，報導未提及該公司或其訂單。",
+        "en": "Delta cited hot demand for AI servers and liquid cooling, and Broadcom raised its AI outlook; AVC makes thermal modules. Industry inference; neither report mentions the company or its orders."
+      },
+      "risk": {
+        "zh-TW": "液冷需求推論未必轉為該公司營收；同業競爭、原料成本上升與客戶建置延遲都可能影響表現。",
+        "en": "Liquid-cooling demand may not translate into revenue for the company; competition, higher input costs and customer delays are risks."
+      },
+      "article_ids": ["delta-november-revenue-ai-cooling", "broadcom-q4-ai-revenue-outlook"],
+      "relationship": "industry_inference"
+    },
+    {
+      "symbol": "2881.TW",
+      "name": {"zh-TW": "富邦金", "en": "Fubon Financial"},
+      "sector": {"zh-TW": "金融保險", "en": "Financials and insurance"},
+      "reason": {
+        "zh-TW": "聯準會升息並暗示2027年可能續升，美債殖利率與美元走勢可能影響壽險業海外債券部位與避險成本；屬產業推論，報導未提及富邦金。",
+        "en": "The Fed hike and hints of more in 2027 may sway Treasury yields and the dollar, affecting life insurers' overseas bonds and hedging costs. Industry inference; the reports do not mention Fubon."
+      },
+      "risk": {
+        "zh-TW": "利率與匯率波動可能造成評價損益；台股與債市波動也可能影響投資收益，實際影響視公司部位而定。",
+        "en": "Rate and currency swings could cause valuation losses, and equity or bond market volatility could hit investment income; actual effects depend on its positions."
+      },
+      "article_ids": ["fed-hikes-25bp-us-stocks-mixed"],
       "relationship": "industry_inference"
     }
   ]
