@@ -1,190 +1,263 @@
 {
   "version": 1,
   "status": "ready",
-  "brief_date": "2026-12-11",
-  "generated_at": "2026-12-11T07:45:10+08:00",
+  "brief_date": "2026-12-12",
+  "generated_at": "2026-12-12T07:49:41+08:00",
   "articles": [
     {
-      "id": "us-stocks-slump-ai-financing-cpi",
+      "id": "taiex-plunges-2065-points",
       "category": "economy",
       "published_date": "2026-12-11",
-      "published_at": "2026-12-11T05:28:00+08:00",
+      "published_at": "2026-12-11T14:19:00+08:00",
       "title": {
-        "zh-TW": "AI融資疑慮與升息預期夾擊，道瓊重挫逾1,500點、費半跌4.7%",
-        "en": "AI financing worries and rate-hike bets sink US stocks; Dow sheds over 1,500 points, SOX falls 4.7%"
+        "zh-TW": "台股重挫2,065點、跌5.31%，寫史上第六大跌點；本週累跌逾1成",
+        "en": "Taiex plunges 2,065 points (5.31%), sixth-largest point drop on record; down over 10% for the week"
       },
       "summary": {
-        "zh-TW": "中央社報導，美股12月10日收盤道瓊跌3.13%至49,148.59點，標普500跌2.91%，那斯達克跌3.03%，費城半導體指數跌4.69%；報導指AI相關融資問題疑慮再起、賣壓加重。聯合報指美國11月CPI年增3.7%、核心年增2.9%均符預期，但交易員認為通膨仍高，加碼押注聯準會明年續升息，美元指數創21個月高、美債殖利率上揚。",
-        "en": "CNA said on Dec 10 the Dow fell 3.13% to 49,148.59, the S&P 500 2.91%, the Nasdaq 3.03% and the SOX 4.69%, as renewed worries over AI-related financing deepened selling. United Daily News said US November CPI rose 3.7% year on year and core 2.9%, both as expected, yet traders saw inflation as still high and raised bets on more Fed hikes next year; the dollar index hit a 21-month high."
+        "zh-TW": "中央社報導，加權指數12月11日收36,814.39點，跌2,065.73點，成交5,761.7億元，上漲僅49家、下跌1,026家。聯合報指台積電收2,010元、跌100元，聯發科、台達電、日月光投控跌逾8%；報導歸因於美國通膨數據引發升息預期、AI融資疑慮。中央社週報指本週大盤累跌10.13%，電子零組件類跌18.08%，上市市值減少約13.56兆元。",
+        "en": "CNA said the Taiex closed Dec 11 at 36,814.39, down 2,065.73 points on NT$576.2bn turnover, with 49 gainers versus 1,026 decliners. UDN said TSMC fell NT$100 to NT$2,010 and MediaTek, Delta and ASE lost over 8%, citing rate-hike bets after US inflation data and AI financing worries. CNA's weekly wrap said the index fell 10.13% this week and listed market value shrank about NT$13.56 trillion."
       },
       "impact": {
-        "zh-TW": "費半大跌可能使台股電子權值股今日承壓，且升息預期升溫或壓抑高評價AI股；報導未具體說明融資疑慮涉及哪些公司，後續發展仍待確認，以上屬推論。",
-        "en": "The SOX slump may weigh on Taiwan's tech heavyweights today, and rising rate expectations could pressure richly valued AI stocks. The report did not name the companies behind the financing worries; inference."
+        "zh-TW": "單日與單週跌幅均大，市場波動與融資性賣壓可能延續；報導中分析師建議勿追價、等待止穩訊號。週一走勢仍取決於美股與AI融資消息，以上屬推論，非預測。",
+        "en": "Such large daily and weekly losses suggest volatility and forced selling may persist; analysts quoted urged patience until selling eases. Monday's tone likely hinges on US stocks and AI financing news; this is inference, not a forecast."
       },
       "sources": [
-        {"publisher": "中央社", "url": "https://www.cna.com.tw/news/afe/202612110015.aspx"},
-        {"publisher": "聯合報（聯合新聞網）", "url": "https://udn.com/news/story/7238/9933296"}
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612110129.aspx"
+        },
+        {
+          "publisher": "聯合報（聯合新聞網）",
+          "url": "https://udn.com/news/story/7251/9934329"
+        },
+        {
+          "publisher": "中央社（聯合新聞網轉載）",
+          "url": "https://udn.com/news/story/7251/9935130"
+        }
       ]
     },
     {
-      "id": "nvidia-delayed-10q-risks",
-      "category": "ai",
-      "published_date": "2026-12-10",
-      "published_at": "2026-12-10T11:16:00+08:00",
+      "id": "us-tech-rebound-sox-up-4pct",
+      "category": "economy",
+      "published_date": "2026-12-12",
+      "published_at": "2026-12-12T06:23:00+08:00",
       "title": {
-        "zh-TW": "輝達遲交季報揭內控重大缺失與多項調查，黃仁勳年薪降為1美元",
-        "en": "Nvidia's delayed 10-Q flags control weaknesses and probes; Jensen Huang's salary cut to $1"
+        "zh-TW": "美股科技股跌深反彈：那指漲1.09%、費半漲4.24%，道瓊小跌",
+        "en": "US tech rebounds after selloff: Nasdaq up 1.09%, SOX up 4.24%, Dow edges lower"
       },
       "summary": {
-        "zh-TW": "中央社綜合路透報導，輝達遞交延遲的季報，揭露截至10月25日揭露控制未有效運作、列出四項重大缺失；SEC、司法部、商務部等正調查出口管制合規及與Megaspeed關係等事項。輝達正審查在台灣向一家客戶交付特定受管制產品，稱罰款可能重大。黃仁勳同意至2028財年底底薪1美元；對合作夥伴擔保上限增至1,180億美元。",
-        "en": "CNA, citing Reuters, said Nvidia's delayed 10-Q disclosed four material weaknesses and probes by the SEC, DOJ and Commerce into export compliance and Megaspeed ties. Nvidia is reviewing deliveries of certain controlled products to a Taiwan customer and said fines could be significant. Huang agreed to a $1 base salary through fiscal 2028; partner guarantee exposure rose to $118B."
+        "zh-TW": "中央社報導，美股12月11日多數收紅：那斯達克漲1.09%至23,587.96點，標普500漲0.28%至7,066.17點，費城半導體指數漲4.24%至9,167.84點；道瓊則跌0.31%至48,993.88點，是主要指數中唯一下跌者。報導指科技股跌深反彈，油價大跌亦有助多數指數收高。",
+        "en": "CNA said most US indexes rose on Dec 11: the Nasdaq gained 1.09% to 23,587.96, the S&P 500 0.28% to 7,066.17 and the Philadelphia Semiconductor Index 4.24% to 9,167.84, while the Dow slipped 0.31% to 48,993.88, the only major index to fall. CNA described a rebound in beaten-down tech, helped by a sharp drop in oil prices."
       },
       "impact": {
-        "zh-TW": "出口管制審查與治理疑慮可能增加AI供應鏈的合規成本與不確定性；輝達稱內控缺失未造成過往財報錯誤，調查結果與罰款規模尚未確定，以上屬推論。",
-        "en": "Export-control reviews and governance concerns may raise compliance costs and uncertainty across the AI supply chain. Nvidia said the weaknesses caused no past misstatements; probe outcomes and any fines remain unknown; inference."
+        "zh-TW": "費半反彈可能緩和台股電子股的短線賣壓，但前一日道瓊重挫逾1,500點，單日反彈不代表趨勢反轉；台股週一才反映，以上屬推論。",
+        "en": "The SOX rebound may ease near-term pressure on Taiwan tech names, but one up day after the prior 1,500-point Dow drop does not confirm a reversal. Taiwan trades again Monday; inference."
       },
       "sources": [
-        {"publisher": "中央社（綜合路透）", "url": "https://www.cna.com.tw/news/aopl/202612100068.aspx"}
+        {
+          "publisher": "中央社",
+          "url": "https://cna.com.tw/news/afe/202612120010.aspx"
+        }
       ]
     },
     {
-      "id": "tsmc-november-revenue-record",
-      "category": "ai",
-      "published_date": "2026-12-10",
-      "published_at": "2026-12-10T13:56:00+08:00",
+      "id": "oil-falls-to-august-low",
+      "category": "economy",
+      "published_date": "2026-12-12",
+      "published_at": "2026-12-12T06:47:00+08:00",
       "title": {
-        "zh-TW": "台積電11月營收5,619億元、年增63.5%，前11月突破5兆元",
-        "en": "TSMC November revenue NT$561.9B, up 63.5%; Jan-Nov tops NT$5 trillion"
+        "zh-TW": "國際油價單日跌約6%，布蘭特收84.77美元、創8月初以來新低",
+        "en": "Oil drops about 6%; Brent settles at $84.77, lowest since early August"
       },
       "summary": {
-        "zh-TW": "中央社報導，台積電11月營收5,619.07億元，較10月新高月減4.3%、年增63.5%，創歷年同期新高；前11月累計5兆475.24億元、年增45.3%。公司先前預估第四季營收523億至543億美元，法人認為依10、11月表現可望達標；報導亦提及美國商務部11月19日生效的出口管制規定可能使部分訂單遞延。",
-        "en": "CNA said TSMC's November revenue was NT$561.91B, down 4.3% from October's record but up 63.5% on the year, a best-ever November; Jan-Nov revenue rose 45.3% to NT$5.05 trillion. TSMC earlier guided Q4 revenue of $52.3B-$54.3B, which analysts see as achievable. The report also noted US export rules effective Nov 19 could delay some orders."
+        "zh-TW": "中央社綜合外電、聯合新聞網刊載，12月11日紐約西德州原油1月期貨跌5.8%、收每桶77.20美元；倫敦布蘭特2月期貨跌6%、收84.77美元，為8月初以來最低。報導指波斯灣原油出口強勁、投資人撤出原油市場，年底交易清淡。",
+        "en": "Per a CNA wire roundup carried by UDN, January WTI fell 5.8% to $77.20 a barrel on Dec 11 and February Brent dropped 6% to $84.77, the lowest since early August. The report cited strong Persian Gulf crude exports, investors exiting oil and thin year-end trading."
       },
       "impact": {
-        "zh-TW": "營收數據顯示先進製程需求延續，可能支撐市場對第四季財測的信心；但第四季結果尚未公布，出口管制與匯率變動仍可能影響實際表現，以上屬推論。",
-        "en": "The figures point to continued advanced-node demand, which may support confidence in Q4 guidance. Q4 results are not yet reported, and export controls or currency moves could still affect them; inference."
+        "zh-TW": "油價走低可能減輕通膨與升息壓力，並降低航運、塑化等產業原料成本，但也可能壓抑煉油庫存評價；實際影響視油價能否持續，以上屬推論。",
+        "en": "Lower oil could ease inflation and rate-hike pressure and cut input costs for transport and petrochemicals, while weighing on refiners' inventory values; the effect depends on whether prices stay low. Inference."
       },
       "sources": [
-        {"publisher": "中央社", "url": "https://www.cna.com.tw/news/afe/202612100136.aspx"}
+        {
+          "publisher": "中央社（聯合新聞網轉載）",
+          "url": "https://udn.com/news/story/6811/9935593"
+        }
       ]
     },
     {
-      "id": "trendforce-q3-foundry-ranking",
+      "id": "nvidia-lease-not-sell-overseas",
       "category": "ai",
-      "published_date": "2026-12-10",
-      "published_at": "2026-12-10T14:34:00+08:00",
+      "published_date": "2026-12-11",
+      "published_at": "2026-12-11T12:11:00+08:00",
       "title": {
-        "zh-TW": "集邦：第三季前十大晶圓代工營收季增13.9%創高，台積電市占升至74%",
-        "en": "TrendForce: top-10 foundry revenue hits record in Q3; TSMC share rises to 74%"
+        "zh-TW": "輝達擬對海外區域雲端業者「只租不賣」，防堵晶片轉運中國",
+        "en": "Nvidia plans to lease, not sell, AI systems to overseas regional clouds to curb diversion to China"
       },
       "summary": {
-        "zh-TW": "經濟日報引述集邦科技調查，2026年第三季全球前十大晶圓代工營收609.4億美元、季增13.9%創新高，十家全數成長。台積電營收467億美元、季增16.2%，市占由72.5%升至74%，為唯一市占上升者；聯電營收季增6.7%至23.2億美元居第四，世界先進第九、力積電第十。集邦預期第四季前十大營收持續成長，8吋產能偏緊。",
-        "en": "Economic Daily News cited TrendForce: Q3 2026 revenue of the top 10 foundries hit a record $60.94B, up 13.9% on the quarter, with all ten growing. TSMC rose 16.2% to $46.7B, lifting share to 74% from 72.5%, the only one to gain share. UMC ranked fourth with revenue up 6.7% to $2.32B; VIS was ninth and PSMC tenth. TrendForce expects further growth in Q4 and tight 8-inch capacity."
+        "zh-TW": "中央社引彭博報導，黃仁勳在給美國眾院情報委員會的書面證詞中表示，輝達將保留提供給海外雲端業者運算設備的所有權並定期實地查核，大型雲端業者不適用。經濟日報12月12日報導，新規據指從Vera Rubin世代起適用，並排除美國雲端業者；代工廠11日未公開回應，供應鏈人士稱具體影響仍不明。",
+        "en": "CNA, citing Bloomberg, said Jensen Huang told the House Intelligence Committee in written testimony that Nvidia will keep ownership of compute equipment supplied to overseas cloud providers and inspect sites periodically; hyperscalers are exempt. EDN said on Dec 12 the rule reportedly starts with Vera Rubin and excludes US clouds; a supply-chain source said the impact is unclear."
       },
       "impact": {
-        "zh-TW": "AI需求外溢至成熟製程與8吋產能，可能使市場關注台灣成熟製程代工廠的稼動率與報價；第四季成長屬研調機構預估，尚未實現，以上屬推論。",
-        "en": "AI demand spilling into mature nodes and 8-inch capacity may draw attention to utilization and pricing at Taiwan's mature-node foundries. Q4 growth is a research firm's forecast, not a result; inference."
+        "zh-TW": "經濟日報引業界看法，主要客戶在美國的鴻海、廣達、緯創可能相對有利，且美國產能重要性提高；但新模式細節與對出貨的影響尚未確認，以上為業界觀點與推論。",
+        "en": "EDN cited industry views that Foxconn, Quanta and Wistron, whose main customers are in the US, may be relatively advantaged and that US capacity gains importance. Details and shipment effects are unconfirmed; industry view and inference."
       },
       "sources": [
-        {"publisher": "經濟日報（聯合新聞網）", "url": "https://udn.com/news/story/7240/9932179"}
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612113003.aspx"
+        },
+        {
+          "publisher": "經濟日報（聯合新聞網）",
+          "url": "https://money.udn.com/money/story/5612/9935351"
+        }
       ]
     },
     {
-      "id": "wistron-quanta-november-revenue",
+      "id": "nscale-halts-ai-campus-neocloud",
       "category": "ai",
-      "published_date": "2026-12-08",
-      "published_at": "2026-12-08T20:34:00+08:00",
+      "published_date": "2026-12-11",
+      "published_at": "2026-12-11T09:20:00+08:00",
       "title": {
-        "zh-TW": "緯創11月營收5,608億元創新高，廣達寫同期最佳，AI伺服器撐盤",
-        "en": "Wistron posts record November revenue of NT$560.9B; Quanta logs best-ever November on AI servers"
+        "zh-TW": "英國Nscale融資卡關暫停AI資料中心工程，Neocloud與AI基建股重挫",
+        "en": "Nscale pauses AI campus over financing; neocloud and AI infrastructure stocks slide"
       },
       "summary": {
-        "zh-TW": "中央社報導，緯創11月營收5,608.67億元、月增39.31%、年增99.86%，創單月新高；廣達11月營收3,702.44億元、年增91.9%，寫同期新高。緯創稱AI產品占營收比重高，預期第四季為今年高峰；廣達表示VR200平台第四季小量出貨、明年首季放量，預期明年AI與通用伺服器營收皆雙位數成長，但下修明年全球筆電出貨預估至衰退10%至15%。",
-        "en": "CNA said Wistron's November revenue was a record NT$560.87B, up 39.31% on the month and 99.86% on the year; Quanta's rose 91.9% to NT$370.24B, a best-ever November. Wistron expects Q4 to be this year's AI-driven peak. Quanta said VR200 ships in small volumes in Q4 and ramps in Q1 2027, expects double-digit server growth next year, but sees notebook shipments falling 10%-15%."
+        "zh-TW": "科技新報轉載MoneyDJ報導，輝達支持的Nscale因融資問題暫停位於西維吉尼亞州、估值446億美元的Monarch運算園區工程。12月10日CoreWeave跌6.41%、Nebius跌9.87%，供應發電設備的開拓重工跌7.77%。馬斯克在X上稱債務危機「已經來了」。聯合新聞網報導指該資料中心原為Anthropic興建。",
+        "en": "TechNews, carrying MoneyDJ, said Nvidia-backed Nscale paused construction of its $44.6bn Monarch Compute Campus in West Virginia over financing problems. On Dec 10 CoreWeave fell 6.41%, Nebius 9.87% and power-equipment supplier Caterpillar 7.77%. Musk posted on X that a debt crisis is 'already here.' UDN reported the data center was being built for Anthropic."
       },
       "impact": {
-        "zh-TW": "AI伺服器出貨動能仍強，可能支撐組裝代工族群營運預期；但明年成長為公司預估，筆電需求轉弱與記憶體價格上漲可能抵銷部分動能，以上屬推論。",
-        "en": "Strong AI server shipments may support expectations for assemblers, but next year's growth is a company forecast, and weaker notebook demand and higher memory prices could offset part of it; inference."
+        "zh-TW": "新興雲端業者融資困難若擴大，可能延後部分AI伺服器與電力設備出貨時程；但報導未指出台廠訂單受影響，大型雲端業者需求仍待觀察，以上屬推論。",
+        "en": "If neocloud funding strains spread, some AI server and power-equipment deliveries could slip; the reports name no affected Taiwan orders and hyperscaler demand remains to be seen. Inference."
       },
       "sources": [
-        {"publisher": "中央社", "url": "https://www.cna.com.tw/news/afe/202612080307.aspx"}
+        {
+          "publisher": "科技新報（轉載MoneyDJ）",
+          "url": "https://finance.technews.tw/2026/12/11/neocloud-ai-infrastructure-stocks-plunge-musk-debt-crisis"
+        },
+        {
+          "publisher": "聯合報（聯合新聞網）",
+          "url": "https://udn.com/news/story/12806/9933121"
+        }
       ]
     }
   ],
   "watchlist": [
     {
       "symbol": "2330.TW",
-      "name": {"zh-TW": "台積電", "en": "TSMC"},
-      "sector": {"zh-TW": "半導體（晶圓代工）", "en": "Semiconductors (foundry)"},
+      "name": {
+        "zh-TW": "台積電",
+        "en": "TSMC"
+      },
+      "sector": {
+        "zh-TW": "半導體／晶圓代工",
+        "en": "Semiconductors / foundry"
+      },
       "reason": {
-        "zh-TW": "報導直接提及台積電11月營收年增63.5%創同期新高，集邦也指其第三季市占升至74%；可觀察12月營收與第四季財測達成情況。",
-        "en": "Reports directly cite TSMC's record November revenue, up 63.5%, and TrendForce's 74% Q3 share; watch December sales and whether Q4 guidance is met."
+        "zh-TW": "聯合報直接報導其12月11日收2,010元、跌100元，為台股重挫主要權值股；美股費半隨後反彈4.24%，觀察週一是否反映。",
+        "en": "UDN reported it fell NT$100 to NT$2,010 on Dec 11 as a key weight in the Taiex slump; the SOX then rebounded 4.24%, worth watching on Monday."
       },
       "risk": {
-        "zh-TW": "美股費半重挫、升息預期升溫，以及美國出口管制可能使部分訂單遞延，都可能影響股價與營收表現。",
-        "en": "The SOX slump, rising rate-hike expectations and US export rules that could delay some orders may weigh on the stock and revenue."
+        "zh-TW": "AI融資疑慮與升息預期若延續，高權值股易持續承壓；外資賣超及設備供應問題亦待觀察。",
+        "en": "Continued AI financing worries and rate-hike bets could keep pressure on heavyweights; foreign selling and equipment supply issues bear watching."
       },
-      "article_ids": ["tsmc-november-revenue-record", "trendforce-q3-foundry-ranking", "us-stocks-slump-ai-financing-cpi"],
+      "article_ids": [
+        "taiex-plunges-2065-points",
+        "us-tech-rebound-sox-up-4pct"
+      ],
       "relationship": "direct"
     },
     {
-      "symbol": "3231.TW",
-      "name": {"zh-TW": "緯創", "en": "Wistron"},
-      "sector": {"zh-TW": "電腦及週邊設備（AI伺服器代工）", "en": "Computers and peripherals (AI server assembly)"},
+      "symbol": "2317.TW",
+      "name": {
+        "zh-TW": "鴻海",
+        "en": "Hon Hai (Foxconn)"
+      },
+      "sector": {
+        "zh-TW": "電子代工／AI伺服器",
+        "en": "EMS / AI servers"
+      },
       "reason": {
-        "zh-TW": "報導直接提及緯創11月營收5,608億元創單月新高、年增近一倍，公司預期第四季為今年高峰；可觀察明年首季動能。",
-        "en": "The report directly cites Wistron's record November revenue of NT$560.9B, nearly doubling on the year, and its view that Q4 is this year's peak; watch Q1 2027 momentum."
+        "zh-TW": "經濟日報報導業界認為主要客戶在美國的鴻海在輝達只租不賣新模式下可能相對有利；12月11日股價跌3.29%。",
+        "en": "EDN cited industry views that Foxconn, with mainly US customers, may be relatively advantaged under Nvidia's lease model; its shares fell 3.29% on Dec 11."
       },
       "risk": {
-        "zh-TW": "公司預期第四季為高峰，後續營收可能回落；AI股融資疑慮、出口合規審查與筆電、桌機出貨下滑也是變數。",
-        "en": "With Q4 seen as the peak, revenue may ease afterward; AI financing worries, export-compliance reviews and falling PC shipments are risks."
+        "zh-TW": "新模式細節未定，業界看法不等於取得訂單；Neocloud融資困難可能影響部分伺服器需求。",
+        "en": "Lease-model details are unsettled and industry views are not orders; neocloud funding strains could hit some server demand."
       },
-      "article_ids": ["wistron-quanta-november-revenue", "nvidia-delayed-10q-risks"],
+      "article_ids": [
+        "nvidia-lease-not-sell-overseas",
+        "taiex-plunges-2065-points"
+      ],
       "relationship": "direct"
     },
     {
       "symbol": "2382.TW",
-      "name": {"zh-TW": "廣達", "en": "Quanta Computer"},
-      "sector": {"zh-TW": "電腦及週邊設備（伺服器、筆電）", "en": "Computers and peripherals (servers, notebooks)"},
+      "name": {
+        "zh-TW": "廣達",
+        "en": "Quanta Computer"
+      },
+      "sector": {
+        "zh-TW": "電腦週邊／AI伺服器",
+        "en": "Computers / AI servers"
+      },
       "reason": {
-        "zh-TW": "報導直接提及廣達11月營收年增91.9%寫同期新高，並預期明年AI與通用伺服器營收雙位數成長；可觀察VR200平台放量進度。",
-        "en": "The report directly cites Quanta's best-ever November revenue, up 91.9%, and its expected double-digit server growth next year; watch the VR200 ramp."
+        "zh-TW": "經濟日報點名廣達為主要客戶在美國、在輝達新規下可能相對有利的代工廠之一。",
+        "en": "EDN named Quanta among ODMs with mainly US customers that may be relatively advantaged under Nvidia's new rule."
       },
       "risk": {
-        "zh-TW": "明年成長屬公司預估；筆電出貨預估下修至衰退10%至15%、記憶體漲價，以及AI客戶資本支出與融資變化都可能影響表現。",
-        "en": "Next year's growth is a forecast; a deeper notebook decline of 10%-15%, higher memory prices and shifts in AI customer capex or financing are risks."
+        "zh-TW": "屬業界推估而非公司說法；AI基建融資疑慮及新雲端業者延後建置可能影響出貨節奏。",
+        "en": "This is an industry estimate, not a company statement; AI financing worries and neocloud delays could affect shipment timing."
       },
-      "article_ids": ["wistron-quanta-november-revenue"],
+      "article_ids": [
+        "nvidia-lease-not-sell-overseas",
+        "nscale-halts-ai-campus-neocloud"
+      ],
       "relationship": "direct"
     },
     {
-      "symbol": "2303.TW",
-      "name": {"zh-TW": "聯電", "en": "UMC"},
-      "sector": {"zh-TW": "半導體（晶圓代工）", "en": "Semiconductors (foundry)"},
+      "symbol": "3231.TW",
+      "name": {
+        "zh-TW": "緯創",
+        "en": "Wistron"
+      },
+      "sector": {
+        "zh-TW": "電腦週邊／AI伺服器",
+        "en": "Computers / AI servers"
+      },
       "reason": {
-        "zh-TW": "集邦報導直接提及聯電第三季營收季增6.7%、居全球第四，8吋與12吋稼動率因AI相關訂單回升；可觀察成熟製程報價與稼動率。",
-        "en": "TrendForce directly cites UMC's 6.7% Q3 revenue growth, ranking fourth, with 8- and 12-inch utilization recovering on AI-related orders; watch mature-node pricing."
+        "zh-TW": "經濟日報點名緯創為輝達只租不賣政策下可能相對有利的代工廠之一，美國產能重要性提高。",
+        "en": "EDN named Wistron among ODMs that may be relatively advantaged by Nvidia's lease-only policy as US capacity gains importance."
       },
       "risk": {
-        "zh-TW": "第四季成長為研調預估；中國成熟製程同業擴產、市占流失與半導體類股大幅波動都可能影響表現。",
-        "en": "Q4 growth is a forecast; capacity expansion by Chinese mature-node rivals, share loss and sharp chip-sector swings are risks."
+        "zh-TW": "政策影響尚不明確，供應鏈人士稱仍待觀察；AI伺服器需求若因融資問題放緩將有壓力。",
+        "en": "Policy impact is unclear per supply-chain sources; any slowdown in AI server demand from financing problems would weigh."
       },
-      "article_ids": ["trendforce-q3-foundry-ranking"],
+      "article_ids": [
+        "nvidia-lease-not-sell-overseas"
+      ],
       "relationship": "direct"
     },
     {
-      "symbol": "2881.TW",
-      "name": {"zh-TW": "富邦金", "en": "Fubon Financial"},
-      "sector": {"zh-TW": "金融保險", "en": "Financials and insurance"},
+      "symbol": "6505.TW",
+      "name": {
+        "zh-TW": "台塑化",
+        "en": "Formosa Petrochemical"
+      },
+      "sector": {
+        "zh-TW": "油電燃氣／煉油",
+        "en": "Oil & gas / refining"
+      },
       "reason": {
-        "zh-TW": "美國通膨仍高、市場押注明年續升息，美元走強與美債殖利率上揚可能影響壽險業海外債券部位與避險成本；屬產業推論，報導未提及富邦金。",
-        "en": "Sticky US inflation and bets on more Fed hikes, with a stronger dollar and higher Treasury yields, may affect life insurers' overseas bonds and hedging costs. Industry inference; the reports do not mention Fubon."
+        "zh-TW": "國際油價單日跌約6%至8月初以來低點，作為國內主要煉油業者，成本與產品價格可能隨之變動；報導未提及該公司，屬產業推論。",
+        "en": "Oil fell about 6% to an early-August low; as a major domestic refiner its costs and product prices may shift. The report does not mention the company; industry inference."
       },
       "risk": {
-        "zh-TW": "利率與匯率波動可能造成評價損益，股市重挫也可能影響投資收益；實際影響視公司部位而定。",
-        "en": "Rate and currency swings could cause valuation losses, and the equity selloff could hit investment income; actual effects depend on its positions."
+        "zh-TW": "油價下跌可能帶來庫存損失，且利差變化方向不確定；油價亦可能因地緣政治快速反彈。",
+        "en": "Falling oil may cause inventory losses and the margin effect is uncertain; prices could rebound quickly on geopolitics."
       },
-      "article_ids": ["us-stocks-slump-ai-financing-cpi"],
+      "article_ids": [
+        "oil-falls-to-august-low"
+      ],
       "relationship": "industry_inference"
     }
   ]
