@@ -1,146 +1,134 @@
 {
   "version": 1,
   "status": "ready",
-  "brief_date": "2026-12-13",
-  "generated_at": "2026-12-13T07:55:07+08:00",
+  "brief_date": "2026-12-14",
+  "generated_at": "2026-12-14T07:50:28+08:00",
   "articles": [
     {
-      "id": "taiwan-smart-nation-2gw-compute",
+      "id": "nvidia-lease-only-overseas-cloud",
       "category": "ai",
       "published_date": "2026-12-12",
-      "published_at": "2026-12-12T12:19:00+08:00",
+      "published_at": "2026-12-12T12:26:00+08:00",
       "title": {
-        "zh-TW": "台灣智慧國家行動方案：10年公私投資千億美元、建約2GW算力",
-        "en": "Taiwan Smart Nation plan targets US$100bn, about 2GW of compute over 10 years"
+        "zh-TW": "輝達對海外區域雲端業者改採「只租不賣」，防堵晶片轉運",
+        "en": "Nvidia moves to lease-only supply for overseas regional clouds to curb chip diversion"
       },
       "summary": {
-        "zh-TW": "賴總統12月11日於台南沙崙算力中心動土時宣布「台灣智慧國家行動方案」，三大支柱為主權AI基礎設施、核心關鍵技術及產業轉型。經濟日報指未來10年公私協力投資約1,000億美元（約新台幣3.3兆元），建置至少2GW先進算力。卓揆12日表示算力將服務大型科技業並分配給中小微企業，正式推動時程仍在行政程序中，尚無具體日期。",
-        "en": "President Lai unveiled the Taiwan Smart Nation Action Plan on Dec 11 in Tainan, built on sovereign AI infrastructure, core technologies and industrial upgrading. EDN said public and private parties aim to invest about US$100bn (NT$3.3tn) over 10 years for at least 2GW of compute. Premier Cho said on Dec 12 the rollout is still in administrative process, with no set date."
+        "zh-TW": "中央社彙整外媒報導，黃仁勳10日表示，輝達將保留供應區域雲端業者之運算系統所有權，以防晶片走私至中國；量產中的Vera Rubin將以租賃方式提供，業者須揭露終端用戶並取得美國出口許可，輝達將定期實地查核。報導指輝達約40%營收來自海外客戶；聯合新聞網指大型雲端業者不在新制範圍。",
+        "en": "CNA, compiling foreign reports, said Jensen Huang stated on Dec 10 that Nvidia will keep ownership of systems supplied to regional cloud providers to stop smuggling to China. Vera Rubin, now in volume production, will be leased; providers must disclose end users and get US export licenses, with periodic on-site checks. About 40% of Nvidia revenue is overseas; UDN said hyperscalers are not covered."
       },
       "impact": {
-        "zh-TW": "屬十年期規劃，投資金額為目標而非已簽訂案；若落實，資料中心電力、伺服器與散熱等環節需求可望受關注，但時程與分配細節未定，以上為推論。",
-        "en": "This is a 10-year plan and the sum is a target, not signed deals. If carried out, data-center power, server and cooling demand could draw attention, but timing and allocation are unsettled; this is inference."
+        "zh-TW": "分析師看法分歧：租賃可能帶來經常性收入，但輝達須承擔硬體折舊風險，部分客戶也可能抗拒；對伺服器供應鏈出貨模式的影響尚待觀察，以上為推論。",
+        "en": "Analysts are split: leasing could bring recurring revenue but leaves Nvidia with depreciation risk, and some customers may resist. Effects on server supply-chain shipment patterns remain to be seen; this is inference."
       },
       "sources": [
         {
           "publisher": "中央社",
-          "url": "https://www.cna.com.tw/news/aipl/202612120069.aspx"
+          "url": "https://www.cna.com.tw/news/ait/202612120071.aspx"
         },
         {
-          "publisher": "經濟日報（聯合新聞網）",
-          "url": "https://udn.com/news/story/7240/9935374"
+          "publisher": "聯合新聞網",
+          "url": "https://udn.com/news/story/12806/9935835"
         }
       ]
     },
     {
-      "id": "nand-supply-outpaces-demand-2027",
-      "category": "economy",
-      "published_date": "2026-12-12",
-      "published_at": "2026-12-12T18:27:00+08:00",
-      "title": {
-        "zh-TW": "集邦：2027年NAND Flash供給增幅勝需求，價格恐開始修正",
-        "en": "TrendForce: 2027 NAND supply growth to outpace demand, prices may correct"
-      },
-      "summary": {
-        "zh-TW": "中央社引述集邦科技，預估2027年NAND Flash位元供給年增25%至30%，高於需求約15%至20%，價格可能開始修正。伺服器占需求比重將由2026年44.9%升至57.7%，PC與手機比重下滑。分析師預估2026年第4季合約價漲約8%至13%，2027年第1季持平至跌5%。",
-        "en": "CNA cited TrendForce forecasting 2027 NAND bit supply growth of 25-30%, above demand growth of about 15-20%, so prices may begin to correct. Servers' share of demand is seen rising from 44.9% in 2026 to 57.7%, while PC and phone shares fall. An analyst expects Q4 2026 contract prices up about 8-13% and Q1 2027 flat to down 5%."
-      },
-      "impact": {
-        "zh-TW": "屬研調機構預估，非已發生；若成真，記憶體報價上行週期可能放緩，對NAND相關業者毛利形成壓力，伺服器需求則是支撐，以上為推論。",
-        "en": "These are research forecasts, not outcomes. If they hold, the memory price upcycle could slow and pressure NAND makers' margins, with server demand as support; this is inference."
-      },
-      "sources": [
-        {
-          "publisher": "中央社",
-          "url": "https://www.cna.com.tw/news/afe/202612120150.aspx"
-        },
-        {
-          "publisher": "中央社（聯合新聞網轉載）",
-          "url": "https://udn.com/news/story/7240/9936461"
-        }
-      ]
-    },
-    {
-      "id": "anthropic-joins-nasdaq-100",
-      "category": "economy",
-      "published_date": "2026-12-12",
-      "published_at": "2026-12-12T14:05:00+08:00",
-      "title": {
-        "zh-TW": "那指100成分股調整：Anthropic等5家公司12月21日前入列",
-        "en": "Nasdaq-100 rebalance: Anthropic among five additions effective before Dec 21 open"
-      },
-      "summary": {
-        "zh-TW": "中央社引述路透報導，那斯達克宣布Anthropic、通用汽車、希爾頓、金百利克拉克及Medline將於12月21日開盤前納入那指100；CoreWeave、Alnylam、DexCom、微芯及Old Dominion則被剔除。報導指成分股調整通常帶動基金買盤，Anthropic納入一事本月稍早已確認。",
-        "en": "CNA, citing Reuters, said Nasdaq will add Anthropic, General Motors, Hilton, Kimberly-Clark and Medline to the Nasdaq-100 before the Dec 21 open, removing CoreWeave, Alnylam, DexCom, Microchip and Old Dominion. Index changes typically bring fund buying, and Anthropic's inclusion was confirmed earlier this month."
-      },
-      "impact": {
-        "zh-TW": "生效日前後被動資金調整可能放大相關個股波動；CoreWeave被剔除與AI雲端股近期壓力並存，台股AI供應鏈情緒仍受美股AI股牽動，以上為推論。",
-        "en": "Passive flows around the effective date may amplify volatility in affected names. CoreWeave's removal comes amid pressure on AI cloud stocks, and Taiwan's AI supply chain remains sensitive to US AI shares; this is inference."
-      },
-      "sources": [
-        {
-          "publisher": "中央社",
-          "url": "https://www.cna.com.tw/news/afe/202612120094.aspx"
-        },
-        {
-          "publisher": "中央社（經濟日報轉載）",
-          "url": "https://money.udn.com/money/story/123398/9936253"
-        }
-      ]
-    },
-    {
-      "id": "us-quantum-export-controls",
-      "category": "economy",
-      "published_date": "2026-12-12",
-      "published_at": "2026-12-12T16:08:00+08:00",
-      "title": {
-        "zh-TW": "美國擴大出口管制，納入量子運算與晶背供電相關技術",
-        "en": "US widens export controls to quantum and backside-power technologies"
-      },
-      "summary": {
-        "zh-TW": "中央社引述美國聯邦公報與路透，美國商務部工業暨安全局將對四類量子與半導體項目實施全球出口許可：大型氦冷卻系統、Cryo-ECAD軟體、超穩定共振腔及晶背供電（BSPD）軟體與技術；法新社指15日生效。經濟日報指這是個案審查、非全面禁止，新思科技11日跌1.6%、益華漲0.6%。",
-        "en": "CNA, citing the Federal Register and Reuters, said BIS will require global export licenses for four quantum and chip items: large helium cooling systems, Cryo-ECAD software, ultra-stable resonant cavities, and backside power delivery (BSPD) software and technology, effective the 15th per AFP. EDN said licenses are case-by-case, not a ban; Synopsys fell 1.6% and Cadence rose 0.6% on Dec 11."
-      },
-      "impact": {
-        "zh-TW": "管制範圍延伸至先進製程技術，可能增加跨國晶片設計與製造的法遵成本；實際影響取決於許可審查尺度，目前未見企業具體受損說明，以上為推論。",
-        "en": "Extending controls to advanced process technology may raise compliance costs for cross-border chip design and manufacturing. Actual impact depends on licensing practice, and no company has detailed losses; this is inference."
-      },
-      "sources": [
-        {
-          "publisher": "中央社",
-          "url": "https://www.cna.com.tw/news/aopl/202612120115.aspx"
-        },
-        {
-          "publisher": "經濟日報（聯合新聞網）",
-          "url": "https://udn.com/news/story/6811/9936704"
-        }
-      ]
-    },
-    {
-      "id": "openai-revenue-misses-new-model",
+      "id": "tsmc-foundry-share-record-74pct",
       "category": "ai",
       "published_date": "2026-12-12",
-      "published_at": "2026-12-12T09:33:42+08:00",
+      "published_at": "2026-12-12T18:53:00+08:00",
       "title": {
-        "zh-TW": "華爾街日報：OpenAI 11月營收多數落後目標，推GPT-6.3拚回溫",
-        "en": "WSJ: OpenAI's November revenue missed most targets; GPT-6.3 launched to revive growth"
+        "zh-TW": "集邦：台積電第3季晶圓代工市占創74%新高",
+        "en": "TrendForce: TSMC's Q3 foundry share hits record 74%"
       },
       "summary": {
-        "zh-TW": "經濟日報引述華爾街日報取得的內部資料，OpenAI 11月幾乎所有業務營收落後第四季目標，企業營收低於內部目標42%，GitHub、Jane Street等大客戶支出驟減。OpenAI於11日推出GPT-6.3 Astra並提高訂閱用量上限；發言人稱企業年化營收第三季倍增。報導指其約7,500億美元算力合約壓力仍在。",
-        "en": "EDN, citing internal data seen by the WSJ, said OpenAI's November revenue missed Q4 targets in nearly all units, with enterprise 42% below target and big customers such as GitHub and Jane Street cutting spend. OpenAI released GPT-6.3 Astra on Dec 11 and raised usage limits; a spokesperson said enterprise run-rate doubled in Q3. About US$750bn in compute commitments remain."
+        "zh-TW": "中央社英文新聞引述集邦科技，2026年第3季台積電全球晶圓代工市占由72.5%升至74%，營收467億美元、季增16.2%，動能來自新iPhone、AI平台晶片需求及平均售價提升。三星市占5.4%、中芯5.1%，聯電3.7%；前十大合計營收608.9億美元創高。集邦預估第4季先進製程維持滿載。",
+        "en": "Focus Taiwan, citing TrendForce, said TSMC's global foundry share rose to a record 74% in Q3 2026 from 72.5%, on revenue of US$46.7bn, up 16.2% quarter on quarter, driven by new iPhones, AI platform chips and higher prices. Samsung had 5.4%, SMIC 5.1% and UMC 3.7%; top-10 revenue hit a record US$60.94bn. TrendForce expects advanced nodes to stay fully loaded in Q4."
       },
       "impact": {
-        "zh-TW": "屬媒體取得的內部數據，公司未全面證實；若AI營收放緩延續，市場可能更質疑算力投資回收，牽動AI伺服器供應鏈評價，以上為推論。",
-        "en": "This rests on internal data reported by media, not fully confirmed by the company. If AI revenue growth keeps slowing, doubts about compute payback could weigh on AI server supply-chain valuations; this is inference."
+        "zh-TW": "市占為已發生的第3季數據，第4季滿載屬研調預估；在AI疑慮造成股價劇烈波動之際，基本面數據與市場情緒可能出現落差，以上為推論。",
+        "en": "The share figures are actual Q3 results, while full Q4 loading is a forecast. Amid sharp AI-driven share price swings, fundamentals and sentiment may diverge; this is inference."
       },
       "sources": [
         {
-          "publisher": "經濟日報（聯合新聞網）",
-          "url": "https://udn.com/news/story/6811/9935730"
+          "publisher": "Focus Taiwan（中央社）",
+          "url": "https://focustaiwan.tw/business/202612120011"
+        }
+      ]
+    },
+    {
+      "id": "tgv-glass-via-advanced-packaging",
+      "category": "ai",
+      "published_date": "2026-12-13",
+      "published_at": "2026-12-13T09:48:00+08:00",
+      "title": {
+        "zh-TW": "玻璃通孔（TGV）布局升溫，特化廠晶呈瞄準AI先進封裝",
+        "en": "Glass through-via push grows as a specialty-gas maker targets AI packaging"
+      },
+      "summary": {
+        "zh-TW": "中央社報導，特化廠晶呈科技以雷射設備搭配化學蝕刻氣體製作玻璃通孔，已取得客戶認證，規劃用於AI先進封裝、CPO、探針卡等，但公司指量產仍待整體供應鏈到位。報導並指大立光6月下旬以來8度公告購置台中土地廠房、合計約94億元以布局CPO，群創、友達、宸鴻也已切入TGV領域。",
+        "en": "CNA reported that Taiwan specialty-gas maker Jing Cheng (晶呈) makes glass through-vias with lasers and etching gas and has passed customer certification, aiming at AI packaging, CPO and probe cards, though mass production awaits the wider supply chain. Largan has announced eight Taichung land and plant buys since late June, about NT$9.4bn, for CPO; Innolux, AUO and TPK have also entered TGV."
+      },
+      "impact": {
+        "zh-TW": "TGV與CPO多屬規劃或認證階段，報導未提供量產時程；相關投資轉為營收的速度仍不確定，市場關注度可能先於實際貢獻，以上為推論。",
+        "en": "TGV and CPO efforts are mostly at planning or certification stage, with no mass-production timeline given. How fast spending turns into revenue is uncertain, and attention may run ahead of actual contribution; this is inference."
+      },
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612130028.aspx"
+        }
+      ]
+    },
+    {
+      "id": "cbc-rate-decision-dec17",
+      "category": "economy",
+      "published_date": "2026-12-13",
+      "published_at": "2026-12-13T10:12:00+08:00",
+      "title": {
+        "zh-TW": "央行17日理監事會登場，學者與經濟學家多預期升息半碼",
+        "en": "Taiwan central bank meets Dec 17; economists largely expect a 12.5bp hike"
+      },
+      "summary": {
+        "zh-TW": "央行將於17日召開年度最後一次理監事會。中央社引述中央大學吳大任，認為升息半碼機率高，可縮小台美利差、支撐新台幣；台經院劉佩真預期房市管制維持審慎。聯合報指11月CPI年增2.53%、前11月平均2.04%，兆豐金經濟學家估升息半碼機率約70%，但法巴、德銀已延後或撤回年底升息預測。美國聯準會10日已升息一碼。",
+        "en": "The central bank holds its last 2026 board meeting on Dec 17. CNA quoted Wu Ta-jen saying a 12.5bp hike is likely, to narrow the US rate gap and support the currency; TIER's Liu Pei-chen sees housing curbs staying cautious. UDN said November CPI rose 2.53%; a Mega economist puts hike odds near 70%, while BNP Paribas and Deutsche Bank delayed or dropped year-end hike calls. The Fed hiked on Dec 10."
+      },
+      "impact": {
+        "zh-TW": "會議結果尚未公布，升息與否皆屬預期；若升息，可能牽動新台幣匯率、房貸與金融股利差，台股劇烈震盪亦可能成為決策變數，以上為推論。",
+        "en": "The decision is pending, so any hike is an expectation, not a fact. A hike could affect the TWD, mortgages and bank spreads, and the recent stock rout may weigh on the decision; this is inference."
+      },
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612130032.aspx"
         },
         {
-          "publisher": "中央社（經濟日報轉載）",
-          "url": "https://money.udn.com/money/story/123398/9935961"
+          "publisher": "聯合報（聯合新聞網）",
+          "url": "https://udn.com/news/story/7238/9937928"
+        }
+      ]
+    },
+    {
+      "id": "taiex-weekly-slump-10pct",
+      "category": "economy",
+      "published_date": "2026-12-13",
+      "published_at": "2026-12-13T09:54:00+08:00",
+      "title": {
+        "zh-TW": "台股單週重挫逾一成，美股費半反彈後法人關注前波低點",
+        "en": "Taiex sheds over 10% in a week; analysts watch prior low after US chip rebound"
+      },
+      "summary": {
+        "zh-TW": "中央社報導，加權指數12日收36,814.39點，單週下跌4,149.07點、跌幅10.13%，上市融資餘額單日減少約95.8億元；報導歸因於聯準會升息、AI融資成本升高及美國出口管制趨嚴。同日美股費城半導體指數漲4.24%、那斯達克漲1.09%，台積電ADR漲2.07%。法人認為前波低點約35,000點附近，並關注美商務部長17日參院聽證。",
+        "en": "CNA said the Taiex closed at 36,814.39 on Dec 12, down 4,149.07 points or 10.13% for the week, blamed on the Fed hike, higher AI financing costs and tighter US export controls. That day the Philadelphia chip index rose 4.24%, Nasdaq 1.09% and TSMC's ADR 2.07%. Analysts see the prior low near 35,000 and watch the US Commerce Secretary's Dec 17 Senate hearing."
+      },
+      "impact": {
+        "zh-TW": "週跌幅為已發生事實，反彈與支撐位屬投顧看法；本週央行決議、期貨結算與美國聽證可能加大波動，以上為推論。",
+        "en": "The weekly drop is fact; rebound and support levels are adviser views. This week's central bank decision, futures settlement and the US hearing may add volatility; this is inference."
+      },
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612130029.aspx"
         }
       ]
     }
@@ -157,64 +145,64 @@
         "en": "Semiconductors / foundry"
       },
       "reason": {
-        "zh-TW": "美國新管制納入晶背供電（BSPD）技術，台積電已公開規劃A16製程採用晶背供電；報導未提及該公司，屬產業推論，觀察是否影響跨境技術協作。",
-        "en": "New US controls cover backside power delivery, which TSMC has publicly planned for its A16 node. The report does not name the company; industry inference on cross-border technology work."
+        "zh-TW": "集邦報告直接點名台積電第3季市占升至74%創高；台積電ADR於12日上漲，亦是台股單週重挫後反彈的關注焦點。",
+        "en": "TrendForce directly names TSMC's record 74% Q3 share; its ADR rose on Dec 12, making it a focus for any rebound after the Taiex's weekly slump."
       },
       "risk": {
-        "zh-TW": "管制實際範圍與許可審查尺度未明；AI營收放緩疑慮若延續，高權值半導體股可能受壓。",
-        "en": "The real scope and licensing practice are unclear; lingering doubts over AI revenue could weigh on heavyweight chip stocks."
+        "zh-TW": "市占為過去數據，第4季滿載屬預估；AI疑慮、美國出口管制與外資賣超可能持續壓抑高權值股。",
+        "en": "Share data are historical and full Q4 loading is a forecast; AI doubts, US export controls and foreign selling may keep weighing on heavyweights."
       },
       "article_ids": [
-        "us-quantum-export-controls",
-        "openai-revenue-misses-new-model"
+        "tsmc-foundry-share-record-74pct",
+        "taiex-weekly-slump-10pct"
       ],
-      "relationship": "industry_inference"
+      "relationship": "direct"
     },
     {
-      "symbol": "2337.TW",
+      "symbol": "2303.TW",
       "name": {
-        "zh-TW": "旺宏",
-        "en": "Macronix"
+        "zh-TW": "聯電",
+        "en": "United Microelectronics (UMC)"
       },
       "sector": {
-        "zh-TW": "半導體／記憶體",
-        "en": "Semiconductors / memory"
+        "zh-TW": "半導體／晶圓代工",
+        "en": "Semiconductors / foundry"
       },
       "reason": {
-        "zh-TW": "旺宏為台灣上市快閃記憶體業者；集邦預估2027年NAND供給增幅勝需求、價格可能修正。報導未提及該公司，屬產業推論。",
-        "en": "Macronix is a listed Taiwan flash memory maker; TrendForce expects 2027 NAND supply growth to outpace demand and prices to correct. The report does not name it; industry inference."
+        "zh-TW": "集邦報告直接列出聯電第3季營收23.2億美元、市占3.7%，並預估成熟製程產能利用率維持高檔、8吋產能結構性吃緊。",
+        "en": "TrendForce directly lists UMC with US$2.32bn Q3 revenue and 3.7% share, and expects high mature-node utilization and structurally tight 8-inch capacity."
       },
       "risk": {
-        "zh-TW": "旺宏產品組合以NOR等為主，與NAND報價連動程度有限；記憶體價格循環轉向可能壓抑毛利。",
-        "en": "Its mix leans to NOR and other products, so links to NAND pricing are limited; a turn in the memory cycle could squeeze margins."
+        "zh-TW": "利用率展望為研調預估；成熟製程面臨中國業者價格競爭，市占落後龍頭甚多。",
+        "en": "The utilization outlook is a forecast; mature nodes face Chinese price competition and UMC's share trails the leader by far."
       },
       "article_ids": [
-        "nand-supply-outpaces-demand-2027"
+        "tsmc-foundry-share-record-74pct"
       ],
-      "relationship": "industry_inference"
+      "relationship": "direct"
     },
     {
-      "symbol": "2308.TW",
+      "symbol": "3008.TW",
       "name": {
-        "zh-TW": "台達電",
-        "en": "Delta Electronics"
+        "zh-TW": "大立光",
+        "en": "Largan Precision"
       },
       "sector": {
-        "zh-TW": "電子零組件／電源管理",
-        "en": "Electronic components / power"
+        "zh-TW": "光學元件",
+        "en": "Optical components"
       },
       "reason": {
-        "zh-TW": "智慧國家方案規劃10年建置約2GW算力，資料中心電源與散熱為建置要素；台達電為電源管理業者，報導未提及該公司，屬產業推論。",
-        "en": "The Smart Nation plan targets about 2GW of compute over 10 years, where data-center power and cooling are key; Delta makes power systems but is not named. Industry inference."
+        "zh-TW": "中央社報導直接提及大立光6月下旬以來8度公告購置台中土地廠房、合計約94億元，以布局CPO業務。",
+        "en": "CNA directly notes Largan's eight Taichung land and plant purchases since late June, about NT$9.4bn, to build a CPO business."
       },
       "risk": {
-        "zh-TW": "方案仍在行政程序、無具體時程，投資金額為目標；不代表取得訂單，AI基建融資疑慮亦可能延後建置。",
-        "en": "The plan is still in process with no timeline and the sum is a target; no orders are implied, and AI funding worries could delay builds."
+        "zh-TW": "報導未提供CPO量產時程，屬新事業布局，投資回收與技術進度不確定；本業仍受手機鏡頭需求影響。",
+        "en": "No CPO production timeline is given; payback and progress of the new business are uncertain, and the core business still hinges on phone lens demand."
       },
       "article_ids": [
-        "taiwan-smart-nation-2gw-compute"
+        "tgv-glass-via-advanced-packaging"
       ],
-      "relationship": "industry_inference"
+      "relationship": "direct"
     },
     {
       "symbol": "2382.TW",
@@ -227,40 +215,39 @@
         "en": "Computers / AI servers"
       },
       "reason": {
-        "zh-TW": "OpenAI營收傳落後目標，及Anthropic納入那指100，均牽動市場對AI算力需求的看法；廣達為AI伺服器代工廠，報導未提及，屬產業推論。",
-        "en": "Reports of OpenAI missing revenue targets and Anthropic joining the Nasdaq-100 both shape views on AI compute demand; Quanta builds AI servers but is not named. Industry inference."
+        "zh-TW": "輝達對海外區域雲端改採租賃模式，可能改變AI系統的交付與資金安排；廣達為AI伺服器代工廠，報導未提及，屬產業推論。",
+        "en": "Nvidia's lease-only model for overseas regional clouds may change how AI systems are delivered and financed; Quanta builds AI servers but is not named. Industry inference."
       },
       "risk": {
-        "zh-TW": "AI業者營收放緩可能延後算力採購；客戶集中與美股AI股波動均可能影響評價。",
-        "en": "Slower AI revenue could delay compute purchases; customer concentration and US AI stock swings may hit valuation."
+        "zh-TW": "新制對出貨量與付款條件的實際影響未明，不代表訂單變動；美國管制與AI融資疑慮可能延後雲端業者建置。",
+        "en": "The real effect on volumes and payment terms is unclear and implies no order change; US controls and AI funding worries could delay cloud builds."
       },
       "article_ids": [
-        "openai-revenue-misses-new-model",
-        "anthropic-joins-nasdaq-100"
+        "nvidia-lease-only-overseas-cloud"
       ],
       "relationship": "industry_inference"
     },
     {
-      "symbol": "2317.TW",
+      "symbol": "2881.TW",
       "name": {
-        "zh-TW": "鴻海",
-        "en": "Hon Hai (Foxconn)"
+        "zh-TW": "富邦金",
+        "en": "Fubon Financial"
       },
       "sector": {
-        "zh-TW": "電子代工／AI伺服器",
-        "en": "EMS / AI servers"
+        "zh-TW": "金融保險",
+        "en": "Financials / insurance"
       },
       "reason": {
-        "zh-TW": "國內2GW算力建置規劃及AI大型模型業者的支出動向，攸關AI伺服器需求；鴻海為主要伺服器代工廠，報導未提及，屬產業推論。",
-        "en": "Taiwan's 2GW compute plan and spending by large AI model makers bear on AI server demand; Foxconn is a major server maker but is not named. Industry inference."
+        "zh-TW": "央行17日可能升息影響銀行利差，台股單週重挫亦牽動壽險股票部位評價；富邦金為大型金控，報導未提及，屬產業推論。",
+        "en": "A possible Dec 17 rate hike affects bank spreads, and the Taiex's weekly slump bears on insurers' equity holdings; Fubon is a major financial group but is not named. Industry inference."
       },
       "risk": {
-        "zh-TW": "國內方案尚無時程與標案，AI營收疑慮可能壓抑雲端資本支出；匯率與地緣政治亦為變數。",
-        "en": "The domestic plan has no timeline or tenders, and AI revenue doubts may curb cloud capex; currency and geopolitics also matter."
+        "zh-TW": "升息與否尚未確定；股市續跌可能侵蝕投資收益，匯率與債券評價變動亦影響淨值。",
+        "en": "The hike is not certain; further stock declines could erode investment income, and currency and bond valuation swings affect book value."
       },
       "article_ids": [
-        "taiwan-smart-nation-2gw-compute",
-        "openai-revenue-misses-new-model"
+        "cbc-rate-decision-dec17",
+        "taiex-weekly-slump-10pct"
       ],
       "relationship": "industry_inference"
     }
