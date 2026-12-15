@@ -1,138 +1,138 @@
 {
   "version": 1,
   "status": "ready",
-  "brief_date": "2026-12-15",
-  "generated_at": "2026-12-15T07:44:43+08:00",
+  "brief_date": "2026-12-16",
+  "generated_at": "2026-12-16T07:44:46+08:00",
   "articles": [
     {
-      "id": "taiex-rebound-fades-dec14",
+      "id": "taiex-drops-926-dec15",
       "category": "economy",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T13:47:00+08:00",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T14:59:00+08:00",
       "title": {
-        "zh-TW": "台股盤中漲近千點後收斂，收37,028點；外資上週賣超近1,300億元",
-        "en": "Taiex gives back most of a near-1,000-point jump; foreigners sold NT$130bn last week"
+        "zh-TW": "台股重挫926點收36,102點，台積電守住2,000元；無人機、資安股逆勢走強",
+        "en": "Taiex sinks 926 points to 36,102 as TSMC holds NT$2,000; drone and cybersecurity stocks buck the slide"
       },
       "summary": {
-        "zh-TW": "中央社報導，加權指數14日收37,028.17點、漲213.78點（0.58%），盤中最高37,811點，成交值6,153.7億元。台積電漲1.99%至2,050元，鴻海漲約1.5%，聯發科跌1%；油價因伊朗戰事可望緩解而下跌，航空股大漲、南亞跌逾9%。外資當日買超249.1億元，但上週賣超1,298.7億元，今年累計賣超約3.59兆元。",
-        "en": "CNA said the Taiex closed at 37,028.17 on Dec 14, up 213.78 points (0.58%) after touching 37,811, on NT$615.4bn turnover. TSMC rose 1.99% to NT$2,050 and Hon Hai about 1.5%; MediaTek fell 1%. Oil slid on hopes of easing the Iran war, lifting airlines while Nan Ya Plastics fell over 9%. Foreigners bought NT$24.9bn that day but sold NT$129.9bn last week and about NT$3.59tn year to date."
+        "zh-TW": "中央社報導，加權指數15日收36,102.06點、跌926.11點（2.5%），盤中一度跌逾千點，成交值6,019.8億元。台積電跌2.44%至2,000元，聯發科跌2.75%、台達電跌2.23%、鴻海跌1.44%。費半前一交易日跌逾3%、AI疑慮未散。國防部約321.9億元無人機採購案帶動雷虎等無人機股漲停，資安股亦走強。三大法人合計賣超298.42億元，其中外資賣超89.77億元、投信賣超213.99億元。",
+        "en": "CNA said the Taiex closed at 36,102.06 on Dec 15, down 926.11 points (2.5%) after an intraday drop of over 1,000, on NT$602bn turnover. TSMC fell 2.44% to NT$2,000, MediaTek 2.75%, Delta 2.23% and Hon Hai 1.44%, after the SOX fell over 3%. A NT$32.2bn defense drone tender sent drone stocks limit-up. Institutions sold a net NT$29.8bn, incl. NT$9.0bn by foreigners and NT$21.4bn by trusts."
       },
       "impact": {
-        "zh-TW": "反彈為已發生事實，但投顧形容為弱勢反彈、追價意願低，並指五日均線約38,058點為壓力；週四央行可能升息及美國對中AI晶片管制疑慮仍可能壓抑資金，以上為推論。",
-        "en": "The rebound is fact, but advisers called it weak with little appetite to chase, citing resistance near the 38,058 five-day average. A possible rate hike on Thursday and US AI chip curbs on China may keep weighing on flows; this is inference."
+        "zh-TW": "下跌為已發生事實。投顧認為外資進入耶誕假期、利空未明，市場觀望，預期1月後方向較明朗；17日美國商務部長盧特尼克國會聽證為關注點。無人機標案預計1月開標，尚未決標，以上展望屬推論。",
+        "en": "The drop is fact. An adviser said foreigners are heading into holidays amid unclear risks, so markets may wait until January for direction; Commerce Secretary Lutnick's Dec 17 hearing is in focus. The drone tender opens in January and is not awarded; this outlook is inference."
       },
       "sources": [
         {
           "publisher": "中央社",
-          "url": "https://www.cna.com.tw/news/afe/202612140118.aspx"
+          "url": "https://www.cna.com.tw/news/afe/202612150167.aspx"
         },
         {
           "publisher": "中央社",
-          "url": "https://www.cna.com.tw/news/afe/202612140126.aspx"
+          "url": "https://www.cna.com.tw/news/afe/202612150062.aspx"
         },
         {
-          "publisher": "Focus Taiwan（中央社）",
-          "url": "https://focustaiwan.tw/business/202612140015"
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612150169.aspx"
         }
       ]
     },
     {
-      "id": "ai-chip-backed-debt-232bn",
+      "id": "nvidia-pauses-china-compliant-chips",
       "category": "ai",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T15:55:00+08:00",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T14:33:00+08:00",
       "title": {
-        "zh-TW": "金融時報：以AI晶片為抵押的融資達2,320億美元，專家示警景氣反轉風險",
-        "en": "FT: AI chip-backed debt reaches US$232bn as experts warn of downturn risk"
+        "zh-TW": "路透：輝達傳暫停對中出貨多款合規AI晶片，RTX Pro 5500試量出貨取消",
+        "en": "Reuters: Nvidia reportedly pauses China shipments of several export-compliant AI chips, scraps RTX Pro 5500 trial"
       },
       "summary": {
-        "zh-TW": "中央社引述金融時報，AI公司與新興雲端業者以晶片作抵押借款購買輝達、Google處理器，此類債務至2026年12月達2,320億美元。高盛與Apollo為SpaceX安排440億美元交易，由Apollo旗下實體購買輝達晶片租給SpaceX五年；博通協助募資980億美元購晶片租給Anthropic。亞馬遜、Alphabet、Meta第3季資本支出均超過營運現金流。",
-        "en": "CNA, citing the FT, said AI firms and newer clouds had borrowed US$232bn by December against chips to buy Nvidia and Google processors. Goldman and Apollo arranged a US$44bn SpaceX deal in which an Apollo entity buys Nvidia chips and leases them to SpaceX for five years; Broadcom helped raise US$98bn for chips leased to Anthropic. Amazon, Alphabet and Meta out-spent operating cash flow in Q3."
+        "zh-TW": "中央社編譯路透報導，兩名知情人士指輝達已告知中國客戶，將暫停出貨四款符合美國出口管制的AI晶片，已點名L20、RTX Pro 5000及RTX Pro 6000D，並取消原定12月小量出貨的RTX Pro 5500。消息人士未說明原因與暫停期間。Tom's Hardware報導指，字節跳動、阿里巴巴、騰訊合計訂購逾300萬張RTX Pro 5500，牌價至少350億美元。輝達未回應置評。",
+        "en": "CNA, compiling Reuters, said two sources say Nvidia told Chinese clients it will pause shipments of four AI chips compliant with US export rules, incl. the L20, RTX Pro 5000 and RTX Pro 6000D, and cancelled a small December RTX Pro 5500 shipment. No reason or duration was given. Tom's Hardware said ByteDance, Alibaba and Tencent ordered 3m+ RTX Pro 5500 cards (US$35bn+). Nvidia didn't comment."
       },
       "impact": {
-        "zh-TW": "摩根大通分析師預估晶片融資將大幅成長，芝加哥大學教授則警告晶片貶值時借款人與晶片商可能同時受衝擊；融資成本與條件變化或影響AI伺服器需求能見度，以上為推論。",
-        "en": "A JPMorgan analyst expects chip financing to grow sharply, while a Chicago Booth professor warns falling chip values could hit borrowers and chipmakers at once. Changes in financing cost or terms may affect AI server demand visibility; this is inference."
-      },
-      "sources": [
-        {
-          "publisher": "中央社",
-          "url": "https://www.cna.com.tw/news/aopl/202612140164.aspx"
-        }
-      ]
-    },
-    {
-      "id": "asia-ai-trade-cools-state-support",
-      "category": "economy",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T14:51:00+08:00",
-      "title": {
-        "zh-TW": "路透：亞洲AI交易退燒，台韓中政府相繼推出護盤措施",
-        "en": "Reuters: Asia's AI trade cools as Taiwan, Korea and China step in to steady markets"
-      },
-      "summary": {
-        "zh-TW": "中央社編譯路透報導，投資人質疑晶片商2027年後獲利，三星、SK海力士與台積電股價反覆下挫。南韓KOSPI上半年翻倍後下跌約40%，台股上半年漲59%、下半年迄今跌約20%。11月以來南韓擴大穩市基金至80億美元；台灣啟動150億美元國安基金、放寬融資並收緊借券賣出；中國表示將加大國家隊角色。",
-        "en": "CNA, compiling Reuters, said doubts over chipmaker profits beyond 2027 keep hitting Samsung, SK Hynix and TSMC. The KOSPI doubled in H1 then fell about 40%; the Taiex rose 59% in H1 and is down about 20% since. Since November Korea has grown a stabilization fund to US$8bn, Taiwan activated a US$15bn state fund, eased margin rules and tightened short selling, and China pledged more state buying."
-      },
-      "impact": {
-        "zh-TW": "報導指投資人認為護盤措施或能穩定市場，但未必帶來真正復甦；台韓出口高度依賴晶片，AI交易降溫的影響可能超出股市，以上為推論。",
-        "en": "Investors cited by the report think support steps may calm markets without sparking a real recovery. With Taiwan and Korea's exports leaning on chips, a cooling AI trade may matter beyond stocks; this is inference."
+        "zh-TW": "此為匿名消息人士說法，輝達未證實。若屬實，對中AI晶片營收能見度可能下降，並延續美國兩黨對其中國業務的審視壓力；對台灣供應鏈的影響屬推論。",
+        "en": "This rests on unnamed sources and Nvidia has not confirmed it. If accurate, visibility of China AI chip revenue may fall amid bipartisan US scrutiny of its China business; any effect on Taiwan's supply chain is inference."
       },
       "sources": [
         {
           "publisher": "中央社（編譯路透）",
-          "url": "https://www.cna.com.tw/news/ait/202612140137.aspx"
-        }
-      ]
-    },
-    {
-      "id": "us-china-ai-dialogue-stalls-g20",
-      "category": "ai",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T03:00:00+08:00",
-      "title": {
-        "zh-TW": "金融時報：G20川習會前美中AI對話停滯；黃仁勳傳將出席G20晚宴",
-        "en": "FT: US-China AI dialogue stalls before G20; Nvidia's Huang reportedly to attend G20 dinner"
-      },
-      "summary": {
-        "zh-TW": "中央社引述金融時報，9月設立的美中AI對話陷入停滯，原定配合邁阿密G20的會談卡關；消息人士指美國商務部上月未事先知會即發布限制中方遠端存取先進晶片新規，以及黃仁勳爭議都增添變數。另據彭博，川普將在海湖莊園舉辦G20領袖晚宴，黃仁勳預計出席，習近平等領袖也預計與會。",
-        "en": "CNA, citing the FT, said a US-China AI dialogue set up in September has stalled, with talks planned around the Miami G20 stuck; sources cited new US curbs on Chinese remote access to advanced chips, issued without notice, and controversy around Jensen Huang. Separately, Bloomberg reported Huang is expected at a G20 leaders' dinner Trump will host at Mar-a-Lago, with Xi among expected guests."
-      },
-      "impact": {
-        "zh-TW": "晚宴與會名單屬消息人士說法，尚未確認；美中AI溝通停滯與遠端存取限制，可能延續對AI晶片出口管制的不確定性，以上為推論。",
-        "en": "Dinner attendance is per unnamed sources and unconfirmed. Stalled US-China AI talks and remote-access curbs may prolong uncertainty over AI chip export controls; this is inference."
-      },
-      "sources": [
-        {
-          "publisher": "中央社",
-          "url": "https://www.cna.com.tw/news/aopl/202612140003.aspx"
+          "url": "https://www.cna.com.tw/news/aopl/202612150159.aspx"
         },
         {
-          "publisher": "中央社",
-          "url": "https://www.cna.com.tw/news/aopl/202612153001.aspx"
+          "publisher": "Tom's Hardware via Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-suspends-china-shipments-ai-115526807.html"
         }
       ]
     },
     {
-      "id": "fed-kashkari-no-full-ai-bubble",
-      "category": "economy",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T08:02:00+08:00",
+      "id": "nvidia-amazon-364-day-payment",
+      "category": "ai",
+      "published_date": "2026-12-16",
+      "published_at": "2026-12-16T03:41:00+08:00",
       "title": {
-        "zh-TW": "明尼亞波利斯聯準銀行總裁：未見AI產業完全泡沫化跡象",
-        "en": "Minneapolis Fed's Kashkari sees no sign of a full AI bubble"
+        "zh-TW": "金融時報：輝達給予亞馬遜最長364天付款期購買AI晶片",
+        "en": "FT: Nvidia gives Amazon up to 364 days to pay for AI chips"
       },
       "summary": {
-        "zh-TW": "中央社引述路透，明尼亞波利斯聯準銀行總裁卡什卡利13日接受CBS節目訪問時表示，目前未見AI產業完全泡沫化的跡象，企業正找到有意義的應用並提升生產力，長期將有助美國經濟；但他也確信短期會出現挫折與錯誤投資，對前景抱持審慎樂觀。",
-        "en": "CNA, citing Reuters, said Minneapolis Fed President Neel Kashkari told CBS's Face the Nation on Dec 13 that he sees no sign of a full AI bubble, as businesses find meaningful uses and productivity gains that should help the US economy long term. He added he is sure there will be setbacks and misguided investments in the short run, and is cautiously optimistic."
+        "zh-TW": "中央社引述金融時報，輝達今年稍早與亞馬遜簽約，出售價值數百億美元的最先進GPU，給予最長364天付款期；Meta另一筆交易獲90天付款期。輝達財報指自7月起對部分投資等級客戶提供90天至一年付款期，1月底至10月底應收帳款增逾一倍、應收帳款天數由51天升至64天。路透未能立即證實，相關公司未回應。",
+        "en": "CNA, citing the FT, said Nvidia signed a deal earlier this year selling Amazon tens of billions of dollars of top GPUs with up to 364 days to pay; Meta got 90 days in a separate deal. Filings say it has offered some investment-grade clients 90 days to a year since July; receivables more than doubled Jan-Oct and DSO rose from 51 to 64 days. Reuters could not verify."
       },
       "impact": {
-        "zh-TW": "此為個別官員看法，不代表聯準會政策立場；在AI融資與獲利疑慮升溫之際，其評論可能被市場視為降溫泡沫論的參考之一，以上為推論。",
-        "en": "This is one official's view, not Fed policy. Amid rising worries over AI financing and profits, markets may treat it as one counterpoint to bubble fears; this is inference."
+        "zh-TW": "路透依LSEG共識估算，微軟等五大科技公司2027年資本支出可能超過自由現金流；延長付款期反映AI建置資金壓力，若現金流收緊可能影響伺服器拉貨節奏，以上為推論。",
+        "en": "Reuters, using LSEG consensus, estimates five big tech firms' 2027 capex may exceed free cash flow. Longer payment terms point to AI funding strain; tighter cash flow could affect server build timing. This is inference."
       },
       "sources": [
         {
           "publisher": "中央社",
-          "url": "https://www.cna.com.tw/news/aopl/202612140012.aspx"
+          "url": "https://www.cna.com.tw/news/aopl/202612160007.aspx"
+        }
+      ]
+    },
+    {
+      "id": "cathay-gdp-13pct-rate-hike-watch",
+      "category": "economy",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T19:44:00+08:00",
+      "title": {
+        "zh-TW": "國泰金上修台灣今年GDP成長至13.1%，並預期央行週四可能升息半碼",
+        "en": "Cathay Financial lifts Taiwan 2026 GDP forecast to 13.1%, sees possible rate hike Thursday"
+      },
+      "summary": {
+        "zh-TW": "Focus Taiwan報導，國泰金控因出口強勁，將今年經濟成長預測由11.6%上修至13.1%，接近主計總處13.28%；2027年預估放緩至5.1%，低於主計總處6.51%。該團隊估美國五大雲端業者2027年資本支出合計1.2兆美元，每減少1,000億美元將拖累台灣GDP成長0.8個百分點。11月CPI年增2.53%，連七個月高於2%。",
+        "en": "Focus Taiwan said Cathay Financial raised its 2026 Taiwan growth forecast to 13.1% from 11.6% on strong exports, near DGBAS's 13.28%, and sees 2027 slowing to 5.1%, below DGBAS's 6.51%. It expects top US cloud providers to spend US$1.2tn in 2027; each US$100bn cut would trim Taiwan GDP growth by 0.8 points. November CPI rose 2.53%, above 2% for a seventh month."
+      },
+      "impact": {
+        "zh-TW": "成長數字為預估，非已實現結果。國泰金與學者認為央行週四起的理監事會可能升息半碼，但尚未決定；升息可能影響銀行利差與股市資金，2027年AI資本支出若縮減則壓抑出口，以上為推論。",
+        "en": "Growth figures are forecasts, not outcomes. Cathay and an economist see a possible 12.5bp hike at the central bank meeting starting Thursday, not yet decided. A hike may affect bank spreads and market liquidity, and lower 2027 AI capex could weigh on exports; this is inference."
+      },
+      "sources": [
+        {
+          "publisher": "Focus Taiwan（中央社）",
+          "url": "https://focustaiwan.tw/business/202612150022"
+        }
+      ]
+    },
+    {
+      "id": "us-stocks-close-lower-dec15",
+      "category": "economy",
+      "published_date": "2026-12-16",
+      "published_at": "2026-12-16T06:18:00+08:00",
+      "title": {
+        "zh-TW": "AI前景與利率走向不明，美股15日四大指數收黑，道瓊跌786點",
+        "en": "US stocks close lower on Dec 15 amid AI and rate uncertainty; Dow drops 786 points"
+      },
+      "summary": {
+        "zh-TW": "中央社報導，美股15日早盤反彈後轉弱，道瓊工業指數跌786.04點（1.62%）收47,713.51點，標普500跌1.30%收6,893.46點，那斯達克跌0.87%收23,106.43點，費城半導體指數跌0.52%收8,840.19點。報導指企業AI發展計畫與未來利率走向的不確定性壓抑市場。",
+        "en": "CNA said US stocks faded an early rebound on Dec 15: the Dow fell 786.04 points (1.62%) to 47,713.51, the S&P 500 fell 1.30% to 6,893.46, the Nasdaq slipped 0.87% to 23,106.43 and the SOX fell 0.52% to 8,840.19. The report cited uncertainty over corporate AI plans and the path of interest rates."
+      },
+      "impact": {
+        "zh-TW": "費半跌幅較前一交易日收斂，但美股持續受AI投資與升息疑慮壓抑，可能延續台股電子權值股的震盪；16日台股開盤反應尚未可知，以上為推論。",
+        "en": "The SOX fell less than in the prior session, but AI spending and rate worries keep weighing on US stocks, which may prolong volatility in Taiwan's tech heavyweights. Taiwan's Dec 16 reaction is not yet known; this is inference."
+      },
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612160013.aspx"
         }
       ]
     }
@@ -149,16 +149,40 @@
         "en": "Semiconductors / foundry"
       },
       "reason": {
-        "zh-TW": "14日漲1.99%，貢獻加權指數約320點；路透報導亦直接點名台積電因市場質疑晶片商2027年後獲利而股價反覆下挫，且占台股市值逾四成。",
-        "en": "It rose 1.99% on Dec 14, adding about 320 Taiex points; Reuters also names TSMC among chip stocks repeatedly hit by doubts over profits beyond 2027, and it is over 40% of Taiex value."
+        "zh-TW": "中央社報導直接提及台積電15日一度跌破2,000元、收跌2.44%；美股與費半走弱、AI投資疑慮持續影響其股價表現。",
+        "en": "CNA directly notes TSMC briefly fell below NT$2,000 on Dec 15 and closed down 2.44%; weaker US stocks and AI spending doubts keep weighing on the shares."
       },
       "risk": {
-        "zh-TW": "外資今年累計大幅賣超；AI獲利疑慮、美國出口管制與可能升息仍可能壓抑權值股。",
-        "en": "Heavy foreign selling this year, AI profit doubts, US export controls and a possible rate hike may keep pressure on heavyweights."
+        "zh-TW": "法人賣超、美國出口管制與科技巨頭現金流壓力可能延續；央行若升息亦可能影響資金面。",
+        "en": "Institutional selling, US export controls and big tech cash-flow strain may persist; a central bank hike could also affect liquidity."
       },
       "article_ids": [
-        "taiex-rebound-fades-dec14",
-        "asia-ai-trade-cools-state-support"
+        "taiex-drops-926-dec15",
+        "us-stocks-close-lower-dec15"
+      ],
+      "relationship": "direct"
+    },
+    {
+      "symbol": "2308.TW",
+      "name": {
+        "zh-TW": "台達電",
+        "en": "Delta Electronics"
+      },
+      "sector": {
+        "zh-TW": "電子零組件／電源",
+        "en": "Electronic components / power"
+      },
+      "reason": {
+        "zh-TW": "中央社報導直接提及台達電15日跌2.23%；其資料中心電源業務與AI建置資金及付款條件的關聯屬產業推論。",
+        "en": "CNA directly notes Delta fell 2.23% on Dec 15; the link between its data center power business and AI build funding or payment terms is industry inference."
+      },
+      "risk": {
+        "zh-TW": "輝達付款期報導未提及台達電，不代表訂單變化；雲端資本支出若縮減可能影響需求。",
+        "en": "The Nvidia payment report does not name Delta and implies no order change; cloud capex cuts could hurt demand."
+      },
+      "article_ids": [
+        "taiex-drops-926-dec15",
+        "nvidia-amazon-364-day-payment"
       ],
       "relationship": "direct"
     },
@@ -173,16 +197,17 @@
         "en": "Electronics manufacturing / AI servers"
       },
       "reason": {
-        "zh-TW": "中央社報導直接提及鴻海14日上漲約1.5%；AI晶片抵押融資擴張牽動雲端與伺服器建置資金來源，與其伺服器業務的關聯屬產業推論。",
-        "en": "CNA directly notes Hon Hai rose about 1.5% on Dec 14; the link between expanding chip-backed AI financing and its server business is industry inference."
+        "zh-TW": "中央社報導直接提及鴻海15日跌1.44%至206元；輝達對中出貨暫停與客戶付款期延長，與其AI伺服器業務的關聯屬產業推論。",
+        "en": "CNA directly notes Hon Hai fell 1.44% to NT$206 on Dec 15; links between Nvidia's China pause, longer customer payment terms and its AI server business are industry inference."
       },
       "risk": {
-        "zh-TW": "融資報導未提及鴻海，不代表訂單變化；若晶片貶值或融資收緊，雲端建置可能放緩。",
-        "en": "The financing report does not name Hon Hai and implies no order change; falling chip values or tighter credit could slow cloud builds."
+        "zh-TW": "輝達相關報導未提及鴻海，不代表已取得或失去訂單；美中管制與AI融資變化增加不確定性。",
+        "en": "Nvidia reports do not name Hon Hai and imply no orders won or lost; US-China controls and AI financing shifts add uncertainty."
       },
       "article_ids": [
-        "taiex-rebound-fades-dec14",
-        "ai-chip-backed-debt-232bn"
+        "taiex-drops-926-dec15",
+        "nvidia-pauses-china-compliant-chips",
+        "nvidia-amazon-364-day-payment"
       ],
       "relationship": "direct"
     },
@@ -197,62 +222,38 @@
         "en": "Computers / AI servers"
       },
       "reason": {
-        "zh-TW": "AI公司與雲端業者以晶片抵押、租賃方式籌資購買輝達處理器，可能影響AI系統採購節奏；廣達為AI伺服器代工廠，報導未提及，屬產業推論。",
-        "en": "AI firms and clouds are funding Nvidia processor purchases through chip-backed loans and leases, which may shape AI system buying; Quanta builds AI servers but is not named. Industry inference."
+        "zh-TW": "輝達延長大型客戶付款期以支持資料中心建置，反映AI伺服器採購的資金安排；廣達為AI伺服器代工廠，報導未提及，屬產業推論。",
+        "en": "Nvidia is extending payment terms to help big clients build data centers, reflecting how AI server purchases are funded; Quanta builds AI servers but is not named. Industry inference."
       },
       "risk": {
-        "zh-TW": "融資擴張不等於訂單；景氣反轉時晶片抵押品貶值可能衝擊客戶資金，美國對中管制亦增不確定性。",
-        "en": "Financing growth is not orders; a downturn could cut collateral values and customer funding, and US curbs on China add uncertainty."
+        "zh-TW": "付款期延長不等於新增訂單；科技巨頭資本支出若超過現金流而放緩，可能影響伺服器拉貨。",
+        "en": "Longer terms are not new orders; if big tech capex outruns cash flow and slows, server demand could suffer."
       },
       "article_ids": [
-        "ai-chip-backed-debt-232bn",
-        "us-china-ai-dialogue-stalls-g20"
+        "nvidia-amazon-364-day-payment"
       ],
       "relationship": "industry_inference"
     },
     {
-      "symbol": "2610.TW",
+      "symbol": "2882.TW",
       "name": {
-        "zh-TW": "華航",
-        "en": "China Airlines"
-      },
-      "sector": {
-        "zh-TW": "航空運輸",
-        "en": "Airlines"
-      },
-      "reason": {
-        "zh-TW": "Focus Taiwan報導直接列出華航14日上漲7.51%，因伊朗戰事可望緩解、油價下跌，市場預期燃油成本降低。",
-        "en": "Focus Taiwan directly lists China Airlines up 7.51% on Dec 14 as oil fell on hopes of easing the Iran war, raising expectations of lower fuel costs."
-      },
-      "risk": {
-        "zh-TW": "油價走勢取決於地緣政治進展，戰事緩解尚未確定；單日漲幅不代表獲利改善。",
-        "en": "Oil depends on geopolitics and any easing of the war is unconfirmed; a one-day jump does not mean better earnings."
-      },
-      "article_ids": [
-        "taiex-rebound-fades-dec14"
-      ],
-      "relationship": "direct"
-    },
-    {
-      "symbol": "2881.TW",
-      "name": {
-        "zh-TW": "富邦金",
-        "en": "Fubon Financial"
+        "zh-TW": "國泰金",
+        "en": "Cathay Financial Holding"
       },
       "sector": {
         "zh-TW": "金融保險",
         "en": "Financials / insurance"
       },
       "reason": {
-        "zh-TW": "Focus Taiwan報導直接列出富邦金14日上漲1.69%；投顧指週四央行理監事會升息半碼預期升溫，可能影響銀行利差與資金面。",
-        "en": "Focus Taiwan directly lists Fubon up 1.69% on Dec 14; advisers said expectations of a 12.5bp hike at Thursday's central bank meeting are growing, which may affect bank spreads and liquidity."
+        "zh-TW": "Focus Taiwan報導直接引述國泰金上修台灣今年GDP成長預測至13.1%，並預期央行週四起的理監事會可能升息半碼。",
+        "en": "Focus Taiwan directly cites Cathay Financial raising its 2026 Taiwan GDP forecast to 13.1% and expecting a possible 12.5bp hike at the central bank meeting starting Thursday."
       },
       "risk": {
-        "zh-TW": "升息尚未確定；股市波動與外資賣超可能侵蝕壽險投資收益，匯率與債券評價亦影響淨值。",
-        "en": "A hike is not certain; market swings and foreign selling may erode insurance investment income, and FX and bond valuations affect book value."
+        "zh-TW": "升息尚未決定；股市大跌與法人賣超可能侵蝕壽險投資收益，匯率與債券評價亦影響淨值。",
+        "en": "A hike is not decided; the market slide and institutional selling may erode insurance investment income, and FX and bond valuations affect book value."
       },
       "article_ids": [
-        "taiex-rebound-fades-dec14"
+        "cathay-gdp-13pct-rate-hike-watch"
       ],
       "relationship": "direct"
     }
