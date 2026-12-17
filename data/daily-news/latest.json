@@ -1,126 +1,126 @@
 {
   "version": 1,
   "status": "ready",
-  "brief_date": "2026-12-17",
-  "generated_at": "2026-12-17T07:49:56+08:00",
+  "brief_date": "2026-12-18",
+  "generated_at": "2026-12-18T07:44:17+08:00",
   "articles": [
     {
-      "id": "taiex-rebound-764-dec16",
-      "category": "economy",
-      "published_date": "2026-12-16",
-      "published_at": "2026-12-16T13:46:00+08:00",
-      "title": {
-        "zh-TW": "台股盤中跌逾1,200點後強彈，16日收漲764點至36,866點",
-        "en": "Taiex recovers from a 1,200-point intraday slump to close up 764 points at 36,866 on Dec 16"
-      },
-      "summary": {
-        "zh-TW": "中央社報導，加權指數16日早盤受AI前景疑慮拖累，一度重挫逾1,200點、跌破35,000點，之後自低點反彈近2,100點，終場收36,866.52點、漲764.46點（2.12%），成交值8,646.18億元。台積電翻紅收2,020元、漲1%。報導指台積電德州建廠定案、美股期貨翻揚及日韓股市轉紅帶動回升；當日為台指期結算日。",
-        "en": "CNA said the Taiex dropped more than 1,200 points early on Dec 16 on AI doubts, briefly falling below 35,000, then rebounded nearly 2,100 points from the low to close at 36,866.52, up 764.46 (2.12%), on NT$864.6bn turnover. TSMC turned positive to close at NT$2,020, up 1%. CNA credited TSMC's finalized Texas fab plan, firmer US futures and gains in Japan and Korea; it was futures settlement day."
-      },
-      "impact": {
-        "zh-TW": "反彈為已發生事實。單日振幅近2,100點顯示市場對AI前景仍高度分歧；在央行利率決議與美股走勢明朗前，波動可能延續，以上為推論。",
-        "en": "The rebound is fact. A swing of nearly 2,100 points in one session shows sharp disagreement over the AI outlook; volatility may persist until the central bank decision and US market direction are clearer. This is inference."
-      },
-      "sources": [
-        {
-          "publisher": "中央社",
-          "url": "https://www.cna.com.tw/news/afe/202612160146.aspx"
-        }
-      ]
-    },
-    {
-      "id": "tsmc-texas-fab-22-6bn",
-      "category": "ai",
-      "published_date": "2026-12-16",
-      "published_at": "2026-12-16T09:23:00+08:00",
-      "title": {
-        "zh-TW": "台積電德州建廠定案，預計投資226億美元、初步規劃2奈米",
-        "en": "TSMC finalizes Texas fab plan with an expected US$22.6bn investment, initially planned for 2nm"
-      },
-      "summary": {
-        "zh-TW": "聯合新聞網轉載中央社報導，台積電德州設廠計畫拍板，地點為布拉索斯郡，預計投資226億美元（彭博換算約新台幣7,485億元），獲德州兩項基金合計2.6億美元補助。初步規劃為2奈米晶圓廠，第一期預估創造2,099個工作機會；報導未提供動工與量產時程。董事長魏哲家表示此里程碑展現客戶信任與先進晶片需求強勁。",
-        "en": "UDN, carrying a CNA report, said TSMC finalized plans for a fab in Brazos County, Texas, with an expected US$22.6bn investment and US$260m in grants from two Texas funds. It is preliminarily planned as a 2nm fab, with phase one expected to create 2,099 jobs; no build or production timeline was given. Chairman C.C. Wei said it reflects customer trust and strong demand for advanced chips."
-      },
-      "impact": {
-        "zh-TW": "投資金額、製程與就業均為規劃與預估，尚未建成。中央社將此列為16日台股翻紅原因之一；海外擴產可能提高資本支出與成本，對毛利率的影響屬推論。",
-        "en": "Investment, process node and jobs are plans and estimates, not completed. CNA cited the plan as one reason Taiwan stocks turned higher on Dec 16; overseas expansion may raise capex and costs, and any margin effect is inference."
-      },
-      "sources": [
-        {
-          "publisher": "聯合新聞網（中央社）",
-          "url": "https://udn.com/news/story/7240/9942773"
-        }
-      ]
-    },
-    {
-      "id": "us-stocks-sox-up-6pct-dec16",
+      "id": "taiwan-cbc-hike-dec17",
       "category": "economy",
       "published_date": "2026-12-17",
-      "published_at": "2026-12-17T05:38:00+08:00",
+      "published_at": "2026-12-17T17:01:00+08:00",
       "title": {
-        "zh-TW": "科技股領軍，美股16日反彈收紅，費城半導體指數大漲5.99%",
-        "en": "Tech leads a US rebound on Dec 16 as the Philadelphia Semiconductor Index jumps 5.99%"
+        "zh-TW": "央行升息半碼終結連10次凍結，重貼現率升至2.125%並鬆綁房市管制",
+        "en": "Taiwan's central bank hikes 12.5bp, ending 10 straight holds, and eases housing curbs"
       },
       "summary": {
-        "zh-TW": "中央社綜合外電報導，美股16日由科技股領軍反彈：道瓊工業指數漲202.91點（0.43%）收47,916.42點，標普500漲1.17%收6,974.08點，那斯達克漲1.48%收23,448.50點，費城半導體指數漲529.74點（5.99%）收9,369.93點。報導指最新經濟數據使市場仍預期聯準會下次會議升息。",
-        "en": "CNA, compiling wire reports, said tech led a US rebound on Dec 16: the Dow rose 202.91 points (0.43%) to 47,916.42, the S&P 500 gained 1.17% to 6,974.08, the Nasdaq rose 1.48% to 23,448.50 and the SOX jumped 529.74 points (5.99%) to 9,369.93. It said the latest data kept markets expecting a Federal Reserve rate hike at its next meeting."
+        "zh-TW": "中央社報導，央行17日理監事會決議升息半碼，重貼現率由2%升至2.125%，為約18年來高點，擔保放款融通利率升至2.5%，18日起實施。房市管制同步鬆綁，包括調高高價住宅門檻、取消工業區閒置土地抵押貸款相關規定。央行上修今年GDP成長預測至13.5%、明年7.08%，今明兩年CPI預測分別為2.07%與2.02%。",
+        "en": "CNA said the central bank raised rates by 12.5bp on Dec 17, lifting the discount rate from 2% to 2.125%, about an 18-year high, and the secured-loan rate to 2.5%, effective Dec 18. It also eased housing curbs, including a higher luxury-home threshold and dropping a rule on loans backed by idle industrial land. It raised its 2026 GDP forecast to 13.5%, saw 7.08% for 2027 and CPI at 2.07% and 2.02%."
       },
       "impact": {
-        "zh-TW": "費半大漲為已發生事實，可能有助17日台股半導體權值股開盤氣氛；但聯準會升息預期未變，反彈能否延續仍不確定，以上為推論。",
-        "en": "The SOX surge is fact and may support sentiment toward Taiwan chip heavyweights on Dec 17, but expectations of a Fed hike remain, so whether the rebound lasts is uncertain. This is inference."
+        "zh-TW": "升息與房市鬆綁為已發生決議；GDP與CPI為央行預測。升息可能擴大銀行利差，房市管制鬆綁或有利營建類股，但也可能增加房貸負擔，以上為推論。",
+        "en": "The hike and easing are decided; GDP and CPI figures are central bank forecasts. A hike may widen bank spreads and looser housing rules may support builders, though borrowing costs rise. This is inference."
       },
       "sources": [
         {
           "publisher": "中央社",
-          "url": "https://www.cna.com.tw/news/afe/202612170013.aspx"
+          "url": "https://www.cna.com.tw/news/afe/202612170233.aspx"
         }
       ]
     },
     {
-      "id": "taiwan-cbc-meeting-dec17",
+      "id": "taiex-surges-1400-dec17",
       "category": "economy",
-      "published_date": "2026-12-16",
-      "published_at": "2026-12-16T13:26:00+08:00",
+      "published_date": "2026-12-17",
+      "published_at": "2026-12-17T13:46:00+08:00",
       "title": {
-        "zh-TW": "央行17日召開理監事會，三三會林伯豐主張不應再升息",
-        "en": "Taiwan's central bank meets Dec 17; business leader Lin Por-fong argues against another hike"
+        "zh-TW": "電子權值股領漲，台股17日大漲1,400點收38,267點",
+        "en": "Tech heavyweights lift the Taiex 1,400 points to close at 38,267 on Dec 17"
       },
       "summary": {
-        "zh-TW": "中央社報導，央行理監事會訂於12月17日舉行，市場關注是否升息。三三會理事長林伯豐表示，AI與晶片產業表現好，但傳統產業面臨許多挑戰，通膨仍在控制範圍，因此主張不應再升息，並建議重新檢視GDP成長的衡量方式。他也表示國安基金護盤應以政策面為主，並主張提高核電占比。",
-        "en": "CNA said the central bank's board meets on Dec 17, with markets watching for a rate hike. Lin Por-fong, head of the Third Wednesday Club, said AI and chip firms are doing well but traditional industries face many challenges and inflation is under control, so rates should not rise again. He also urged a review of how GDP growth is measured and said state market support should be mainly policy-led."
+        "zh-TW": "中央社報導，加權指數17日由電子權值股帶動，終場收38,267.23點、漲1,400.71點（3.8%），盤中最高38,411.45點，成交值約7,366.7億元。台積電收2,090元、漲3.47%，聯發科收3,610元、漲2.85%，台達電收1,035元、漲6.59%。",
+        "en": "CNA said electronics heavyweights drove the Taiex to close at 38,267.23 on Dec 17, up 1,400.71 points (3.8%), after an intraday high of 38,411.45, on about NT$736.7bn turnover. TSMC closed at NT$2,090, up 3.47%; MediaTek at NT$3,610, up 2.85%; Delta Electronics at NT$1,035, up 6.59%."
       },
       "impact": {
-        "zh-TW": "會議為預定活動，截至整理時尚未公布決議；部分學者與金融業先前預期升息半碼，但並非定論。升息可能影響銀行利差、房貸成本與股市資金面，以上為推論。",
-        "en": "The meeting is scheduled and no decision had been announced at the time of writing; some economists and banks had expected a 12.5bp hike, but nothing is settled. A hike could affect bank spreads, mortgage costs and market liquidity. This is inference."
+        "zh-TW": "大漲為已發生事實，延續16日反彈；收盤在央行宣布升息前。連兩日大幅波動顯示市場對AI前景仍敏感，後續走勢不確定，以上為推論。",
+        "en": "The rally is fact and extends the Dec 16 rebound; it came before the central bank announced its hike. Two days of big swings show the market remains sensitive to the AI outlook, and the path ahead is uncertain. This is inference."
       },
       "sources": [
         {
           "publisher": "中央社",
-          "url": "https://www.cna.com.tw/news/afe/202612160139.aspx"
+          "url": "https://www.cna.com.tw/news/afe/202612170138.aspx"
         }
       ]
     },
     {
-      "id": "spacex-broadcom-ai-chip",
-      "category": "ai",
-      "published_date": "2026-12-17",
-      "published_at": "2026-12-17T05:27:00+08:00",
+      "id": "us-stocks-sox-up-8pct-dec17",
+      "category": "economy",
+      "published_date": "2026-12-18",
+      "published_at": "2026-12-18T05:36:00+08:00",
       "title": {
-        "zh-TW": "路透：SpaceX傳與博通合作開發AI晶片，以降低對輝達依賴",
-        "en": "Reuters: SpaceX reportedly working with Broadcom on an AI chip to reduce reliance on Nvidia"
+        "zh-TW": "美股17日延續反彈，那指漲4.14%、費半飆8.65%，輝達漲近12%",
+        "en": "US stocks extend rebound on Dec 17: Nasdaq up 4.14%, SOX soars 8.65%, Nvidia up nearly 12%"
       },
       "summary": {
-        "zh-TW": "中央社引述路透16日獨家報導，兩名知情人士表示SpaceX正與博通合作開發自有AI晶片，以減少對輝達的依賴。其中一名消息人士稱SpaceX最快計畫2028年中開始生產，但兩人均表示晶片設計可能要到2029年才能準備好投產。報導未說明晶片規格或代工廠，亦未提及雙方是否證實。",
-        "en": "CNA, citing a Reuters exclusive from Dec 16, said two people familiar with the matter say SpaceX is developing its own AI chip with Broadcom to reduce its reliance on Nvidia. One said SpaceX plans production as early as mid-2028, but both said the design may not be ready for manufacturing until 2029. The report gave no specs or foundry and did not say whether either company confirmed it."
+        "zh-TW": "中央社報導，美股17日延續反彈：道瓊工業指數漲1,057.37點（2.21%）收48,973.79點，標普500漲3.19%收7,196.60點，那斯達克漲4.14%收24,420.18點，費城半導體指數漲810.10點（8.65%）收10,180.03點。輝達大漲近12%。報導指投資人樂觀認為AI相關股賣壓已告一段落。",
+        "en": "CNA said US stocks extended their rebound on Dec 17: the Dow rose 1,057.37 points (2.21%) to 48,973.79, the S&P 500 gained 3.19% to 7,196.60, the Nasdaq rose 4.14% to 24,420.18 and the SOX jumped 810.10 points (8.65%) to 10,180.03. Nvidia rose nearly 12%. It said investors bet that selling in AI stocks had run its course."
       },
       "impact": {
-        "zh-TW": "此為匿名消息人士說法，時程屬預估。若屬實，延續大型科技業者自研ASIC的趨勢，可能分散對輝達GPU的需求；對台灣代工與設計服務供應鏈的影響屬推論。",
-        "en": "This rests on unnamed sources and the timeline is an estimate. If accurate, it extends the trend of big tech building custom ASICs, which may spread demand away from Nvidia GPUs; any effect on Taiwan's foundry and design-service chain is inference."
+        "zh-TW": "美股大漲為已發生事實，可能支撐18日台股半導體族群氣氛；但美光盤後下跌，且連續劇烈波動代表情緒仍不穩，反彈能否延續不確定，以上為推論。",
+        "en": "The US rally is fact and may support sentiment toward Taiwan chip stocks on Dec 18, but Micron fell after hours and sharp swings signal fragile sentiment, so whether the rebound lasts is uncertain. This is inference."
       },
       "sources": [
         {
-          "publisher": "中央社（引述路透）",
-          "url": "https://www.cna.com.tw/news/aopl/202612170012.aspx"
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612180011.aspx"
+        }
+      ]
+    },
+    {
+      "id": "micron-fq1-beat-shares-drop",
+      "category": "ai",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "title": {
+        "zh-TW": "美光季營收年增逾360%優於預期，但盤後股價重挫逾7%",
+        "en": "Micron beats with revenue up over 360%, yet shares fall more than 7% after hours"
+      },
+      "summary": {
+        "zh-TW": "科技新報報導，美光2027會計年度第一季營收636.1億美元、年增逾360%，調整後每股盈餘39.93美元，均優於市場預期；第二季營收財測665億至695億美元，中值略高於預期。然而盤後股價重挫逾7%，報導指市場預期過高、財報前五個交易日已漲約20%引發獲利了結，以及長約後高成長能否延續的疑問。",
+        "en": "TechNews said Micron's fiscal Q1 2027 revenue was US$63.61bn, up over 360% year on year, with adjusted EPS of US$39.93, both above estimates; Q2 revenue guidance of US$66.5-69.5bn had a midpoint slightly above forecasts. Shares still fell more than 7% after hours, which it tied to lofty expectations, profit-taking after a ~20% run in five sessions, and doubts on sustaining growth."
+      },
+      "impact": {
+        "zh-TW": "財報數字為已公布事實，第二季為公司財測。記憶體需求強勁可能延續，但股價反應顯示預期已高；對台灣記憶體族群的影響屬推論。",
+        "en": "The results are reported facts; Q2 figures are company guidance. Strong memory demand may persist, but the share reaction shows expectations are high; any effect on Taiwan memory makers is inference."
+      },
+      "sources": [
+        {
+          "publisher": "科技新報",
+          "url": "https://technews.tw/2026/12/18/micron-earnings-beat-fails-high-expectations-shares-drop"
+        }
+      ]
+    },
+    {
+      "id": "ai-chip-smuggling-taiwan-cable",
+      "category": "ai",
+      "published_date": "2026-12-18",
+      "published_at": "2026-12-18T03:11:32+08:00",
+      "title": {
+        "zh-TW": "美國務院電報指台灣成AI晶片轉運樞紐，晶片走私中國再受關注",
+        "en": "US cable says Taiwan became a hub for AI chip transshipment, renewing focus on smuggling to China"
+      },
+      "summary": {
+        "zh-TW": "聯合新聞網引述經濟日報報導，CBS報導一份美國國務院電報，駐台官員半年前警告商務部未能有效阻止敏感晶片走私至中國，並指台灣已成先進晶片與AI技術轉運的核心樞紐，涉及至少12億美元晶片與硬體，包括輝達Blackwell Ultra。參議員華倫另要求商務部提供輝達出口紀錄。",
+        "en": "UDN, citing Economic Daily News, said CBS reported a US State Department cable in which officials in Taiwan warned six months ago that Commerce was not stopping sensitive chip smuggling to China, calling Taiwan a central transshipment hub involving at least US$1.2bn in chips and hardware, including Nvidia Blackwell Ultra. Senator Warren also sought Nvidia export records."
+      },
+      "impact": {
+        "zh-TW": "電報內容為媒體報導，尚未見具體處分。若美方加強出口管制或查核，台灣AI伺服器與晶片供應鏈的合規成本與出貨審查可能增加，以上為推論。",
+        "en": "The cable is a media report and no penalties have been announced. If the US tightens export controls or checks, compliance costs and shipment scrutiny for Taiwan's AI server and chip supply chain could rise. This is inference."
+      },
+      "sources": [
+        {
+          "publisher": "聯合新聞網（經濟日報）",
+          "url": "https://udn.com/news/story/6813/9947295"
         }
       ]
     }
@@ -137,17 +137,17 @@
         "en": "Semiconductors / foundry"
       },
       "reason": {
-        "zh-TW": "報導直接提及台積電德州建廠定案、預計投資226億美元，且16日翻紅收2,020元，被列為台股反彈原因之一；美國費半同日大漲5.99%。",
-        "en": "Reports directly cite TSMC's finalized Texas fab plan with an expected US$22.6bn investment and its turn higher to NT$2,020 on Dec 16, named as one reason for the Taiex rebound; the SOX rose 5.99% the same day."
+        "zh-TW": "報導直接提及台積電17日收2,090元、漲3.47%，帶動台股大漲；美國費半同日再飆8.65%，輝達漲近12%。",
+        "en": "Reports directly cite TSMC closing at NT$2,090, up 3.47%, leading the Taiex rally on Dec 17; the SOX jumped another 8.65% the same day and Nvidia rose nearly 12%."
       },
       "risk": {
-        "zh-TW": "德州廠仍屬規劃，海外擴產可能壓抑毛利；AI前景分歧使股價波動大，美國出口管制與升息預期亦為變數。",
-        "en": "The Texas fab is still a plan and overseas expansion may weigh on margins; split views on AI keep shares volatile, and US export controls and rate expectations add uncertainty."
+        "zh-TW": "連日劇烈波動顯示AI前景分歧；美方對AI晶片經台灣走私的關注可能帶來更嚴格出口管制，央行升息亦影響資金面。",
+        "en": "Sharp daily swings show split views on AI; US scrutiny of AI chip smuggling via Taiwan may bring tighter export controls, and the rate hike affects liquidity."
       },
       "article_ids": [
-        "tsmc-texas-fab-22-6bn",
-        "taiex-rebound-764-dec16",
-        "us-stocks-sox-up-6pct-dec16"
+        "taiex-surges-1400-dec17",
+        "us-stocks-sox-up-8pct-dec17",
+        "ai-chip-smuggling-taiwan-cable"
       ],
       "relationship": "direct"
     },
@@ -162,63 +162,62 @@
         "en": "Semiconductors / IC design"
       },
       "reason": {
-        "zh-TW": "費半大漲5.99%可能改善IC設計股氣氛；SpaceX傳與博通合作自研AI晶片，延續客製化ASIC趨勢，聯發科亦經營ASIC業務，但報導未提及，屬產業推論。",
-        "en": "The 5.99% SOX jump may lift sentiment toward chip designers; SpaceX reportedly working with Broadcom on its own AI chip extends the custom ASIC trend, a business MediaTek also pursues, but it is not named. Industry inference."
+        "zh-TW": "報導直接提及聯發科17日收3,610元、漲2.85%；費半大漲8.65%可能延續IC設計股氣氛，後者屬推論。",
+        "en": "Reports directly cite MediaTek closing at NT$3,610, up 2.85%, on Dec 17; the 8.65% SOX surge may extend sentiment toward chip designers, which is inference."
       },
       "risk": {
-        "zh-TW": "SpaceX報導未經證實且未提及聯發科，不代表取得訂單；ASIC競爭激烈，手機需求與AI投資疑慮可能影響營運。",
-        "en": "The SpaceX report is unconfirmed and does not name MediaTek, implying no orders; ASIC competition is intense, and handset demand and AI spending doubts may weigh on results."
+        "zh-TW": "單日上漲不代表趨勢；AI投資疑慮、手機需求及出口管制變化可能影響營運與股價。",
+        "en": "A one-day gain is not a trend; AI spending doubts, handset demand and export control changes may affect results and shares."
       },
       "article_ids": [
-        "us-stocks-sox-up-6pct-dec16",
-        "spacex-broadcom-ai-chip"
+        "taiex-surges-1400-dec17",
+        "us-stocks-sox-up-8pct-dec17"
       ],
-      "relationship": "industry_inference"
+      "relationship": "direct"
     },
     {
-      "symbol": "3443.TW",
+      "symbol": "2308.TW",
       "name": {
-        "zh-TW": "創意",
-        "en": "Global Unichip"
+        "zh-TW": "台達電",
+        "en": "Delta Electronics"
       },
       "sector": {
-        "zh-TW": "半導體／ASIC設計服務",
-        "en": "Semiconductors / ASIC design services"
+        "zh-TW": "電子零組件／電源管理",
+        "en": "Electronic components / power management"
       },
       "reason": {
-        "zh-TW": "SpaceX傳自研AI晶片反映科技業者擴大客製化晶片的趨勢；創意為ASIC設計服務業者，報導未提及，與此趨勢的關聯屬產業推論。",
-        "en": "SpaceX's reported in-house AI chip reflects tech firms' growing push into custom silicon; Global Unichip provides ASIC design services but is not named, so the link is industry inference."
+        "zh-TW": "報導直接提及台達電17日收1,035元、大漲6.59%，為當日漲幅較大的電子權值股之一。",
+        "en": "Reports directly cite Delta Electronics closing at NT$1,035, up 6.59% on Dec 17, among the stronger electronics heavyweights that day."
       },
       "risk": {
-        "zh-TW": "報導合作對象為博通，未涉及創意；客製化晶片專案時程長且集中，客戶需求變化可能使營收波動。",
-        "en": "The reported partner is Broadcom, not GUC; custom chip projects have long, concentrated timelines, and shifts in customer demand could make revenue volatile."
+        "zh-TW": "短線漲幅大，若AI資料中心投資預期轉弱可能回檔；出口管制與匯率變動亦為變數。",
+        "en": "After a sharp short-term gain, shares could pull back if AI data center spending expectations weaken; export controls and currency moves add uncertainty."
       },
       "article_ids": [
-        "spacex-broadcom-ai-chip"
+        "taiex-surges-1400-dec17"
       ],
-      "relationship": "industry_inference"
+      "relationship": "direct"
     },
     {
-      "symbol": "3711.TW",
+      "symbol": "2408.TW",
       "name": {
-        "zh-TW": "日月光投控",
-        "en": "ASE Technology Holding"
+        "zh-TW": "南亞科",
+        "en": "Nanya Technology"
       },
       "sector": {
-        "zh-TW": "半導體／封裝測試",
-        "en": "Semiconductors / packaging and testing"
+        "zh-TW": "半導體／DRAM",
+        "en": "Semiconductors / DRAM"
       },
       "reason": {
-        "zh-TW": "費半16日大漲5.99%，半導體族群氣氛回溫；日月光投控為封測龍頭，報導未提及，與半導體反彈的關聯屬產業推論。",
-        "en": "The SOX jumped 5.99% on Dec 16, improving chip-sector sentiment; ASE is a leading packaging and testing firm but is not named, so the link to the rebound is industry inference."
+        "zh-TW": "美光財報顯示記憶體營收大幅成長且財測優於預期；南亞科同為DRAM廠，報導未提及，關聯屬產業推論。",
+        "en": "Micron's results show steep memory revenue growth and guidance above estimates; Nanya also makes DRAM but is not named, so the link is industry inference."
       },
       "risk": {
-        "zh-TW": "單日反彈不代表趨勢反轉；AI資本支出疑慮、聯準會升息預期與匯率變動仍可能影響封測需求與獲利。",
-        "en": "A one-day rebound is not a trend reversal; AI capex doubts, Fed hike expectations and currency moves may still affect packaging demand and profits."
+        "zh-TW": "美光盤後重挫逾7%，顯示記憶體股預期已高；報價循環反轉或產能擴張可能壓抑獲利。",
+        "en": "Micron fell more than 7% after hours, showing memory expectations are high; a price-cycle reversal or capacity expansion could squeeze profits."
       },
       "article_ids": [
-        "us-stocks-sox-up-6pct-dec16",
-        "taiex-rebound-764-dec16"
+        "micron-fq1-beat-shares-drop"
       ],
       "relationship": "industry_inference"
     },
@@ -233,15 +232,15 @@
         "en": "Financials / banking"
       },
       "reason": {
-        "zh-TW": "央行17日理監事會是否升息為市場焦點；升息通常影響銀行存放款利差，中信金未被報導提及，屬產業推論。",
-        "en": "Whether the central bank hikes at its Dec 17 meeting is in focus; rate moves typically affect bank lending spreads. CTBC is not named, so this is industry inference."
+        "zh-TW": "央行升息半碼，利率調整通常影響銀行存放款利差；中信金未被報導提及，屬產業推論。",
+        "en": "The central bank hiked 12.5bp, and rate changes typically affect bank lending spreads; CTBC is not named, so this is industry inference."
       },
       "risk": {
-        "zh-TW": "央行尚未決議，也可能不升息；升息亦可能增加債券評價損失與房貸放款壓力，股市波動影響投資收益。",
-        "en": "No decision has been made and rates may stay unchanged; a hike could also raise bond valuation losses and mortgage stress, and market swings affect investment income."
+        "zh-TW": "升息可能增加債券評價損失與房貸戶負擔；利差改善幅度不確定，股市波動也影響投資收益。",
+        "en": "The hike may raise bond valuation losses and borrower burdens; any spread gain is uncertain, and market swings affect investment income."
       },
       "article_ids": [
-        "taiwan-cbc-meeting-dec17"
+        "taiwan-cbc-hike-dec17"
       ],
       "relationship": "industry_inference"
     }
