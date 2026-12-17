@@ -20,7 +20,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from stockpredict.calendar import available_at, is_session, latest_published
+from stockpredict.calendar import available_at, is_session, latest_published, next_session
 from stockpredict.data import DataSourceError, parse_csv, yahoo_data
 from stockpredict.forecast import validate_points
 
@@ -38,6 +38,10 @@ MAX_CSV_BYTES = 2_000_000
 PRIOR_SNAPSHOTS = 5
 REQUEST_INTERVAL = 3.0
 _sleep = time.sleep
+
+
+def _utcnow() -> datetime:
+    return datetime.now(timezone.utc)
 
 
 def _download(symbol: str, session_date: str, attempts: int):
@@ -364,6 +368,74 @@ def _report_failure(reason: str, http_status: int | None = None) -> None:
             pass
 
 
+# Upstream conditions that clear on their own; a later scheduled run retries.
+TRANSIENT_REASONS = frozenset({"us_rate_limited", "us_unavailable", "us_connection_failed"})
+
+
+def _published_session(root: Path) -> date | None:
+    """Session date of the currently published manifest, or None if unreadable."""
+    path = root / "manifest.json"
+    try:
+        if path.is_symlink() or path.stat().st_size > MAX_MANIFEST_BYTES:
+            return None
+        value = json.loads(path.read_bytes())["session_date"]
+        return date.fromisoformat(value) if isinstance(value, str) else None
+    except (OSError, ValueError, KeyError, TypeError, UnicodeError):
+        return None
+
+
+def missed_sessions(root: Path | str, now: datetime) -> int | None:
+    """Completed New York sessions newer than the published snapshot.
+
+    None means no readable snapshot exists, which is never treated as tolerable.
+    """
+    published = _published_session(Path(root))
+    if published is None:
+        return None
+    expected = latest_published(now, "XNYS")
+    missed, day = 0, published
+    while day < expected and missed <= 30:
+        day = next_session(day, "XNYS")
+        missed += 1
+    return missed
+
+
+def _report_tolerated(reason: str, missed: int) -> None:
+    """A transient upstream delay within tolerance: visible, but not a failure."""
+    message = (
+        f"上游資料暫時未就緒，目前落後 {missed} 個交易日，仍在容許範圍內；"
+        f"本次不發布、不視為失敗，後續排程會自動補上。（reason={reason}）"
+    )
+    print(json.dumps({"status": "deferred", "reason": reason, "missed_sessions": missed}))
+    if os.environ.get("GITHUB_ACTIONS") != "true":
+        return
+    title = "資料延遲，稍後自動重試 — 不需處理"
+    print(
+        f"::notice title={_escape_command(title, property_value=True)}::{_escape_command(message)}",
+        flush=True,
+    )
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        try:
+            with open(summary, "a", encoding="utf-8") as output:
+                output.write(f"\n### ⏳ {title}\n\n{message}\n")
+        except OSError:
+            pass
+
+
+def _report_stale(missed: int | None) -> None:
+    """Escalate: retries have not caught up, so a person should look."""
+    if os.environ.get("GITHUB_ACTIONS") != "true":
+        return
+    lag = "找不到已發布的快照" if missed is None else f"已落後 {missed} 個交易日"
+    title = "美股收盤資料過期 — 需要確認"
+    message = f"{lag}，多次排程重試仍未補上，網站可能顯示舊資料。"
+    print(
+        f"::error title={_escape_command(title, property_value=True)}::{_escape_command(message)}",
+        flush=True,
+    )
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Refresh completed US reference-price CSVs.")
     parser.add_argument("--output-dir", type=Path, required=True)
@@ -373,12 +445,29 @@ def main() -> int:
         action="store_true",
         help="Recover the most recent published exchange session, including before open/weekends.",
     )
+    parser.add_argument(
+        "--max-missed-sessions",
+        type=int,
+        choices=range(0, 6),
+        default=0,
+        help=(
+            "Exit 0 on transient upstream errors while the published snapshot is at most "
+            "this many completed sessions behind; 0 always fails."
+        ),
+    )
     args = parser.parse_args()
+    now = _utcnow()
     try:
         result = refresh(
-            args.output_dir, attempts=args.attempts, latest_completed=args.latest_completed
+            args.output_dir, now=now, attempts=args.attempts, latest_completed=args.latest_completed
         )
     except DataSourceError as exc:
+        if args.max_missed_sessions and exc.code in TRANSIENT_REASONS:
+            missed = missed_sessions(args.output_dir, now)
+            if missed is not None and missed <= args.max_missed_sessions:
+                _report_tolerated(exc.code, missed)
+                return 0
+            _report_stale(missed)
         print(
             json.dumps(
                 {

@@ -6,6 +6,9 @@ on:
     # The generator exits before downloading if the session is not complete.
     # Later runs recover delayed provider closes; intact snapshots skip downloads.
     - cron: "30 20,21,22,23 * * 1-5"
+    # Catch-up runs the next day (Taipei 09:17, 13:17, 17:17, 21:17). GitHub can
+    # delay or drop scheduled runs by hours, so recovery never relies on one slot.
+    - cron: "17 1,5,9,13 * * 2-6"
   workflow_dispatch:
   push:
     branches: [main]
@@ -64,7 +67,8 @@ jobs:
         run: |
           set -euo pipefail
           PYTHONPATH="$GITHUB_WORKSPACE" "$GITHUB_WORKSPACE/.venv/bin/python" \
-            -m stockpredict.refresh_market_data --output-dir "$CSV_DATA_DIR" --latest-completed
+            -m stockpredict.refresh_market_data --output-dir "$CSV_DATA_DIR" --latest-completed \
+            --max-missed-sessions 1
       - name: Publish only validated CSV data
         env:
           CSV_DATA_DIR: ${{ steps.data.outputs.data_dir }}

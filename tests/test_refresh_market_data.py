@@ -506,3 +506,96 @@ def test_recovery_still_refuses_stale_data(monkeypatch, tmp_path):
             tmp_path, now=datetime.fromisoformat("2026-11-13T12:15:00+00:00"), latest_completed=True
         )
     assert not (tmp_path / "manifest.json").exists()
+
+
+# 2026-12-16 09:15 UTC: latest completed New York session is 2026-12-15.
+DELAYED_AT = datetime.fromisoformat("2026-12-16T09:15:00+00:00")
+
+
+def _published(root, session_date):
+    root.mkdir(parents=True, exist_ok=True)
+    (root / "manifest.json").write_text(json.dumps({"session_date": session_date}))
+
+
+def _run_cli(monkeypatch, root, error, *extra):
+    def failing(*args, **kwargs):
+        raise error
+
+    monkeypatch.setattr(refresh_job, "refresh", failing)
+    monkeypatch.setattr(refresh_job, "_utcnow", lambda: DELAYED_AT)
+    monkeypatch.setattr(sys, "argv", ["refresh", "--output-dir", str(root), *extra])
+    return refresh_job.main()
+
+
+@pytest.mark.parametrize(
+    ("published", "expected"),
+    [("2026-12-15", 0), ("2026-12-14", 1), ("2026-12-11", 2), ("2026-12-10", 3)],
+)
+def test_missed_sessions_counts_exchange_sessions_not_weekdays(tmp_path, published, expected):
+    _published(tmp_path, published)
+    assert refresh_job.missed_sessions(tmp_path, DELAYED_AT) == expected
+
+
+def test_missed_sessions_is_none_without_a_readable_snapshot(tmp_path):
+    assert refresh_job.missed_sessions(tmp_path, DELAYED_AT) is None
+    (tmp_path / "manifest.json").write_text("not json")
+    assert refresh_job.missed_sessions(tmp_path, DELAYED_AT) is None
+
+
+@pytest.mark.parametrize("code", ["us_unavailable", "us_rate_limited", "us_connection_failed"])
+def test_transient_delay_within_tolerance_is_not_a_failure(monkeypatch, capsys, tmp_path, code):
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+    summary = tmp_path / "summary.md"
+    monkeypatch.setenv("GITHUB_STEP_SUMMARY", str(summary))
+    root = tmp_path / "out"
+    _published(root, "2026-12-14")
+    error = DataSourceError("x", code=code)
+    assert _run_cli(monkeypatch, root, error, "--max-missed-sessions", "1") == 0
+    lines = capsys.readouterr().out.splitlines()
+    assert json.loads(lines[0]) == {"status": "deferred", "reason": code, "missed_sessions": 1}
+    assert lines[1].startswith("::notice title=")
+    assert "不需處理" in summary.read_text(encoding="utf-8")
+
+
+def test_delay_beyond_tolerance_still_fails_and_says_data_is_stale(monkeypatch, capsys, tmp_path):
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+    monkeypatch.delenv("GITHUB_STEP_SUMMARY", raising=False)
+    root = tmp_path / "out"
+    _published(root, "2026-12-11")
+    error = DataSourceError("x", code="us_unavailable")
+    assert _run_cli(monkeypatch, root, error, "--max-missed-sessions", "1") == 1
+    out = capsys.readouterr().out
+    assert "::error title=" in out and "落後 2 個交易日" in out
+
+
+@pytest.mark.parametrize(
+    ("error", "published", "extra"),
+    [
+        (
+            DataSourceError("x", code="us_invalid_data"),
+            "2026-12-14",
+            ("--max-missed-sessions", "1"),
+        ),
+        (
+            DataSourceError("x", code="us_access_denied", http_status=403),
+            "2026-12-14",
+            ("--max-missed-sessions", "1"),
+        ),
+        (DataSourceError("x", code="us_unavailable"), None, ("--max-missed-sessions", "1")),
+        (DataSourceError("x", code="us_unavailable"), "2026-12-14", ()),
+    ],
+)
+def test_real_problems_and_default_cli_still_fail(monkeypatch, tmp_path, error, published, extra):
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
+    root = tmp_path / "out"
+    if published:
+        _published(root, published)
+    assert _run_cli(monkeypatch, root, error, *extra) == 1
+
+
+def test_workflow_tolerates_one_missed_session_and_has_catch_up_slots():
+    workflow = (
+        Path(__file__).resolve().parents[1] / ".github/workflows/update-market-data.yml"
+    ).read_text(encoding="utf-8")
+    assert "--max-missed-sessions 1" in workflow
+    assert 'cron: "17 1,5,9,13 * * 2-6"' in workflow
