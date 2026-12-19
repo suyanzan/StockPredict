@@ -1,176 +1,155 @@
 {
   "version": 1,
   "status": "ready",
-  "brief_date": "2026-12-19",
-  "generated_at": "2026-12-19T07:44:28+08:00",
+  "brief_date": "2026-12-20",
+  "generated_at": "2026-12-20T07:50:04+08:00",
   "articles": [
     {
-      "id": "us-stocks-third-gain-dec18",
-      "category": "economy",
-      "published_date": "2026-12-19",
-      "published_at": "2026-12-19T06:28:00+08:00",
+      "id": "nvidia-vets-downstream-users",
+      "category": "ai",
+      "published_date": "2026-12-20",
+      "published_at": "2026-12-20T01:37:00+08:00",
       "title": {
-        "zh-TW": "AI疑慮緩解，美股18日連三漲，那指漲1.92%、費半僅微漲",
-        "en": "US stocks rise a third day on Dec 18 as AI worries ease; Nasdaq +1.92%, SOX barely up"
+        "zh-TW": "報導：輝達要求AI雲端商審查「客戶的客戶」以防晶片違規外流",
+        "en": "Report: Nvidia asks AI cloud providers to vet their customers' customers to curb chip diversion"
       },
       "summary": {
-        "zh-TW": "中央社報導，市場對AI投資熱潮能否延續的疑慮減輕，美股18日連續第3天上漲：道瓊漲600.84點收49,574.63點，標普500漲1.46%收7,301.33點，那斯達克漲1.92%收24,888.18點，費城半導體指數僅漲0.14%收10,194.41點。同日美光因財測未達市場期待，早盤一度重挫逾10%。",
-        "en": "CNA said easing doubts over the AI investment boom lifted US stocks for a third straight day on Dec 18: the Dow rose 600.84 points to 49,574.63, the S&P 500 gained 1.46% to 7,301.33 and the Nasdaq 1.92% to 24,888.18, while the SOX index edged up just 0.14% to 10,194.41. Micron fell more than 10% early after guidance missed lofty hopes."
+        "zh-TW": "經濟日報編譯CNBC取得的法遵文件指出，輝達要求新興AI雲端業者若知悉或懷疑違反美國出口管制須直接通報，並審查直接客戶的下游使用者、依要求提供紀錄。文件在美國11月阻斷中國遠端使用AI晶片的新規後發出；兩名知情人士稱可能延遲出貨。黃仁勳12月3日在參院作證時表示，相信部分晶片確遭走私至中國。輝達拒絕置評。",
+        "en": "Economic Daily News, citing compliance documents obtained by CNBC, said Nvidia is requiring neocloud providers to report known or suspected export-control breaches and to vet their direct customers' downstream users, sharing records on request. The documents followed November US rules blocking Chinese remote use of AI chips; two sources said shipments could be delayed; Nvidia declined comment."
       },
       "impact": {
-        "zh-TW": "指數漲幅為已發生事實。推論：大盤走強但費半幾乎持平，顯示資金在半導體內部出現分化，記憶體股承壓；台股週一開盤可能反映此結構，實際走勢仍不確定。",
-        "en": "The index moves are reported facts. Inference: broad gains with a flat SOX suggest rotation within chips, with memory names under pressure; Taiwan's Monday open may reflect this split, but the actual move is uncertain."
+        "zh-TW": "內容來自媒體取得的文件與匿名人士，輝達未證實。推論：下游審查與通報義務若落實，AI算力租用與伺服器交付流程可能拉長，合規成本上升，出貨時點不確定性增加。",
+        "en": "This rests on documents seen by the media and unnamed sources; Nvidia has not confirmed it. Inference: if enforced, downstream vetting may lengthen AI compute rental and server delivery processes, raise compliance costs and add uncertainty to shipment timing."
       },
       "sources": [
         {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612190009.aspx"
+          "publisher": "經濟日報（聯合新聞網）",
+          "url": "https://money.udn.com/money/story/123398/9950766"
         }
       ]
     },
     {
-      "id": "taiex-closes-38437-dec18",
-      "category": "economy",
-      "published_date": "2026-12-18",
-      "published_at": "2026-12-18T14:41:00+08:00",
-      "title": {
-        "zh-TW": "台股18日39,000點得而復失，收漲170點，記憶體股重挫",
-        "en": "TAIEX gives up 39,000 on Dec 18, ends up 170 points as memory stocks slump"
-      },
-      "summary": {
-        "zh-TW": "中央社報導，加權指數18日早盤一度大漲逾1,100點、衝上39,409點，後因獲利賣壓收斂，終場漲170.15點收38,437.38點，週線漲1,622.99點；富時指數調整使成交值擴增至約1兆211億元。台積電漲1.67%收2,125元，鴻海漲3.01%；南亞科、南亞跌逾8%。營建股在央行鬆綁房市管制後走強。",
-        "en": "CNA said the TAIEX jumped over 1,100 points to 39,409 early on Dec 18 before profit-taking, closing up 170.15 at 38,437.38 and 1,622.99 higher for the week. FTSE index rebalancing lifted turnover to about NT$1.02 trillion. TSMC rose 1.67% to NT$2,125 and Hon Hai 3.01%, while Nanya Technology and Nan Ya Plastics fell more than 8%. Builders gained after the central bank eased housing curbs."
-      },
-      "impact": {
-        "zh-TW": "收盤數字為事實；投顧預期短線轉為區間震盪屬引述看法。推論：高檔獲利了結與記憶體股賣壓同時出現，短線波動可能放大，需觀察明年第一季企業獲利展望。",
-        "en": "Closing figures are facts; an adviser's view of range-bound trading is a quoted opinion. Inference: profit-taking near highs plus memory-stock selling may widen near-term swings; watch Q1 2027 earnings outlooks."
-      },
-      "sources": [
-        {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612180162.aspx"
-        }
-      ]
-    },
-    {
-      "id": "boj-hikes-to-1-5pct",
-      "category": "economy",
-      "published_date": "2026-12-18",
-      "published_at": null,
-      "title": {
-        "zh-TW": "日本央行升息1碼至1.5%，利率創31年新高",
-        "en": "Bank of Japan raises rates 25bp to 1.5%, a 31-year high"
-      },
-      "summary": {
-        "zh-TW": "中央社報導，日本央行18日宣布將基準利率調升0.25個百分點至1.5%，為31年來最高，此舉符合市場普遍預期，目的在因應持續升溫的通膨。日銀10月會議曾按兵不動，並表示通膨已達2%政策目標；2%目標是13年多前為擺脫通縮而設定。",
-        "en": "CNA said the Bank of Japan raised its benchmark rate by 0.25 percentage point to 1.5% on Dec 18, the highest in 31 years. The widely expected move targets persistent inflation. The BOJ held in October, saying inflation had reached its 2% goal, a target set more than 13 years ago to escape deflation."
-      },
-      "impact": {
-        "zh-TW": "升息為已發生決議。推論：日圓利率走高可能影響日圓套利交易與國際資金流向，對持有大量海外資產的台灣壽險業避險成本也可能有影響；實際程度取決於後續升息步調與匯率。",
-        "en": "The hike is a decided fact. Inference: higher yen rates may affect carry trades and global fund flows, and could change hedging costs for Taiwan life insurers with large overseas holdings; the impact depends on future hikes and FX."
-      },
-      "sources": [
-        {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/aopl/202612180065.aspx"
-        }
-      ]
-    },
-    {
-      "id": "us-entity-list-megaspeed-indonesia",
+      "id": "google-gemini-helium-launch",
       "category": "ai",
       "published_date": "2026-12-19",
-      "published_at": "2026-12-19T04:24:00+08:00",
+      "published_at": "2026-12-19T10:27:00+08:00",
       "title": {
-        "zh-TW": "美商務部將47實體列出口管制清單，含Megaspeed印尼子公司",
-        "en": "US adds 47 entities to export blacklist, including Megaspeed's Indonesian unit"
+        "zh-TW": "Google推Gemini Helium主力模型，宣稱部分程式任務成本降20%–30%",
+        "en": "Google launches Gemini Helium workhorse model, claims 20-30% lower cost on some coding tasks"
       },
       "summary": {
-        "zh-TW": "聯合新聞網轉載中央社綜合路透報導，美國商務部將47個實體列入實體清單，含3家中國企業及新加坡雲端業者Megaspeed的印尼子公司，理由是可能將先進運算產品轉給受關切用戶。Megaspeed涉嫌將輝達晶片走私至中國，遭美、新調查，指控尚無定論。商務部同時公布新規，阻止中國客戶遠端使用東南亞資料中心的美國AI晶片。",
-        "en": "UDN, citing CNA and Reuters, said the US Commerce Dept added 47 entities to its Entity List, including three Chinese firms and the Indonesian unit of Singapore cloud firm Megaspeed, over risks of diverting advanced computing. Megaspeed faces US and Singapore probes over alleged Nvidia chip smuggling to China, unproven so far. A new rule targets Chinese remote use of US AI chips in Southeast Asia."
+        "zh-TW": "科技新報報導，Google於18日推出Gemini Helium，定位為處理除錯、程式碼審查等大量工作的主力模型，每百萬輸入／輸出Token定價1.5／7.5美元，已上線Gemini API、AI Studio、Antigravity等，並取代Gemini App中約五週前推出的Hydrogen。成本降低20%–30%、速度最高兩倍等數據為Google依內部測試的宣稱。",
+        "en": "TechNews said Google launched Gemini Helium on Dec 18 as a workhorse model for high-volume work such as debugging and code review, priced at $1.50/$7.50 per million input/output tokens and available in the Gemini API, AI Studio and Antigravity, replacing Hydrogen in the Gemini app about five weeks after its debut. The 20-30% cost cut and up to 2x speed are Google's internal-test claims."
       },
       "impact": {
-        "zh-TW": "列管與新規為已公布事實；走私指控尚未證實。推論：東南亞資料中心的AI晶片出貨與租用審查可能趨嚴，相關伺服器出貨節奏與客戶結構面臨不確定性。",
-        "en": "The listing and new rule are published facts; smuggling claims are unproven. Inference: scrutiny of AI chip sales and rentals in Southeast Asia may tighten, adding uncertainty to server shipment timing and customer mix."
+        "zh-TW": "上線與定價為已發生事實；效能與成本改善屬公司宣稱、未經獨立驗證。推論：模型推出節奏加快與價格競爭，可能持續推升推論算力需求，同時壓縮AI模型服務的單價。",
+        "en": "The launch and pricing are facts; performance and cost gains are company claims not independently verified. Inference: faster release cycles and price competition may keep lifting inference compute demand while squeezing per-unit AI service prices."
       },
       "sources": [
         {
-          "publisher": "聯合新聞網（中央社）",
-          "url": "https://udn.com/news/story/125066/9949687"
+          "publisher": "科技新報 TechNews",
+          "url": "https://technews.tw/2026/12/19/google-gemini-helium-model-cuts-dev-costs/"
         }
       ]
     },
     {
-      "id": "nvidia-rent-not-sell-report",
-      "category": "ai",
-      "published_date": "2026-12-18",
-      "published_at": "2026-12-18T14:10:00+08:00",
+      "id": "taiwan-cbc-hike-jpm-outlook",
+      "category": "economy",
+      "published_date": "2026-12-19",
+      "published_at": "2026-12-19T14:51:00+08:00",
       "title": {
-        "zh-TW": "外媒報導輝達研議海外AI伺服器「只租不賣」與雲端業者分潤",
-        "en": "Report says Nvidia weighs keeping ownership of overseas AI servers and sharing rental revenue"
+        "zh-TW": "台灣央行預防性升息半碼後，小摩預估2027上半年再升兩次",
+        "en": "After Taiwan's precautionary 12.5bp hike, JPMorgan expects two more in 1H 2027"
       },
       "summary": {
-        "zh-TW": "科技新報刊載中央社報導，引述匿名消息與IBTimes指出，輝達研議在美國以外資料中心保留Vera Rubin AI伺服器所有權，與簽多年約的雲端業者依GPU每小時租金分潤：約首5美元歸輝達、5至8美元歸雲端業者，超過部分共享。細節未定，輝達未回應。",
-        "en": "TechNews, carrying a CNA report citing unnamed sources and IBTimes, said Nvidia is weighing keeping ownership of Vera Rubin AI servers in data centers outside the US and splitting hourly GPU rental revenue with cloud providers on multi-year deals: roughly the first $5 to Nvidia, $5-8 to the provider, and the rest shared. Details are not final; Nvidia has not commented."
+        "zh-TW": "中央社報導，央行17日決議升息半碼，重貼現率升至2.125%、為18年來最高；楊金龍定調為預防性升息，是否進入升息循環將逐季觀察，並上修今明年經濟成長率至13.5%與7.08%。經濟日報19日報導，摩根大通預估央行2027年上半年將再升息兩次、各半碼，並認為部分月份CPI年增率可能接近2.5%。",
+        "en": "CNA said Taiwan's central bank raised rates 12.5bp on Dec 17, taking the discount rate to 2.125%, an 18-year high; Governor Yang called it precautionary, to be reviewed quarterly, and GDP forecasts were raised to 13.5% for 2026 and 7.08% for 2027. Economic Daily News said on Dec 19 that JPMorgan expects two more 12.5bp hikes in 1H 2027 and sees CPI near 2.5% in some months."
       },
       "impact": {
-        "zh-TW": "此為未經證實的報導，非公司正式宣布。推論：若實施，輝達將從賣晶片轉向持有與營運算力，可能改變伺服器採購與出貨模式，代工廠的訂單型態與營運資金需求存在變數。",
-        "en": "This is an unconfirmed report, not a company announcement. Inference: if adopted, Nvidia would shift toward owning and operating compute, which could change how servers are bought and shipped and alter order patterns for assemblers."
+        "zh-TW": "升息與央行預測為已公布事實；再升息兩次為外資預估。推論：利率走升可能有利銀行利差，但提高企業與房貸借款成本，對高估值成長股評價形成壓力。",
+        "en": "The hike and central bank forecasts are published facts; two further hikes is a broker forecast. Inference: rising rates may support bank margins but lift corporate and mortgage borrowing costs and pressure high-valuation growth stocks."
       },
       "sources": [
         {
-          "publisher": "科技新報（中央社）",
-          "url": "https://technews.tw/2026/12/18/nvidias-rental-only-model-turns-it-into-a-gatekeeper-for-ai-computing-power"
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/afe/202612170338.aspx"
+        },
+        {
+          "publisher": "經濟日報（聯合新聞網）",
+          "url": "https://money.udn.com/money/story/5613/9950373"
+        }
+      ]
+    },
+    {
+      "id": "taiwan-fhc-record-profit",
+      "category": "economy",
+      "published_date": "2026-12-20",
+      "published_at": "2026-12-20T01:17:00+08:00",
+      "title": {
+        "zh-TW": "上市金控前11月獲利6,907億元創新高，市場預期配發率約64%",
+        "en": "Taiwan listed FHCs earn record NT$690.7bn in Jan-Nov; payout seen near 64%"
+      },
+      "summary": {
+        "zh-TW": "經濟日報報導，上市金控前11月稅後純益6,907.1億元、年增23.2%，已超越歷史全年紀錄；13家中除中信金外均已超過去年全年。兆豐金、華南金、玉山金股利目標配發率70%，永豐金65%–70%、第一金60%以上。市場預估2026年度主要金控現金股利配發率約64.2%，12月獲利可能因年底增提呆帳而趨緩。",
+        "en": "Economic Daily News said listed financial holding companies earned NT$690.71bn after tax in Jan-Nov, up 23.2% and above any prior full year; 12 of 13 have topped last year's total, CTBC the exception. Mega, Hua Nan and E.Sun target 70% payouts, SinoPac 65-70%, First 60%+. The market expects a 2026 cash payout ratio near 64.2%, with December profits possibly slowing on year-end provisions."
+      },
+      "impact": {
+        "zh-TW": "獲利數字與公司目標配發率為已公布資訊；整體配發率64.2%為市場預估。推論：配息能力仍取決於壽險OCI處分利益能否作為股利來源，需待主管機關審核，股市波動也可能影響壽險未實現損益。",
+        "en": "Profits and company payout targets are published; the 64.2% ratio is a market estimate. Inference: payouts still hinge on whether regulators let life insurers' OCI disposal gains fund dividends, and market swings may hit insurers' unrealized gains."
+      },
+      "sources": [
+        {
+          "publisher": "經濟日報（聯合新聞網）",
+          "url": "https://money.udn.com/money/story/5613/9950779"
+        }
+      ]
+    },
+    {
+      "id": "taiwan-overseas-funding-cooling",
+      "category": "economy",
+      "published_date": "2026-12-20",
+      "published_at": "2026-12-20T01:48:00+08:00",
+      "title": {
+        "zh-TW": "台廠今年海外籌資逾276億美元創高，投銀預期明年條件轉趨嚴格",
+        "en": "Taiwan tech firms raise record $27.6bn overseas; bankers see tougher terms next year"
+      },
+      "summary": {
+        "zh-TW": "經濟日報綜合外電與彭博資料指出，台灣硬體業者今年透過可轉債與GDR籌資逾276億美元，約為去年六倍、創新高，包括聯發科39億美元可轉債（輝達認購35億）、廣達22億美元GDR、鴻海12.5億美元可轉債。台股自10月高點跌逾二成，花旗、瑞銀等預期明年籌資回歸常態、投資人條件更審慎。",
+        "en": "Economic Daily News, citing Bloomberg data, said Taiwan hardware firms raised over $27.6bn via convertibles and GDRs this year, about six times last year and a record, including MediaTek's $3.9bn CB ($3.5bn taken by Nvidia), Quanta's $2.2bn GDR and Hon Hai's $1.25bn CB. With Taiwan stocks down over 20% from October highs, Citi and UBS expect normalization and pickier investors next year."
+      },
+      "impact": {
+        "zh-TW": "籌資金額為已發生事實；明年趨緩屬投銀看法。推論：若股市持續疲弱，AI供應鏈擴產的外部資金成本可能上升、發行時機延後，對資本支出規劃形成變數。",
+        "en": "The amounts raised are facts; a slowdown next year is bankers' view. Inference: if stocks stay weak, external funding costs for AI supply-chain expansion may rise and issuance may be delayed, adding uncertainty to capex plans."
+      },
+      "sources": [
+        {
+          "publisher": "經濟日報（聯合新聞網）",
+          "url": "https://money.udn.com/money/story/5612/9950762"
         }
       ]
     }
   ],
   "watchlist": [
     {
-      "symbol": "2330.TW",
+      "symbol": "2454.TW",
       "name": {
-        "zh-TW": "台積電",
-        "en": "TSMC"
+        "zh-TW": "聯發科",
+        "en": "MediaTek"
       },
       "sector": {
-        "zh-TW": "半導體",
-        "en": "Semiconductors"
+        "zh-TW": "IC設計",
+        "en": "IC design"
       },
       "reason": {
-        "zh-TW": "中央社報導台積電18日漲1.67%收2,125元，為台股權值撐盤主力；美股費半當日僅微漲，可觀察半導體內部分化對其股價的影響。",
-        "en": "CNA said TSMC rose 1.67% to NT$2,125 on Dec 18, a key index support; with the SOX nearly flat on Dec 18, watch how rotation within chips affects it."
+        "zh-TW": "報導指聯發科今年發行39億美元可轉債、其中35億美元由輝達認購，為台廠海外籌資熱潮代表案例；可觀察明年籌資環境轉變與市場評價。",
+        "en": "The report says MediaTek issued a $3.9bn convertible bond, $3.5bn of it taken by Nvidia, a flagship of Taiwan's overseas fundraising boom; watch how tighter funding conditions and sentiment evolve."
       },
       "risk": {
-        "zh-TW": "台股高檔獲利了結、半導體類股分化，以及美國出口管制新規帶來的不確定性。",
-        "en": "Profit-taking near highs, divergence within chip stocks, and uncertainty from new US export rules."
+        "zh-TW": "台股自高點回落逾二成、AI投資情緒反覆；可轉債轉換與股本稀釋效果仍取決於股價走勢。",
+        "en": "Taiwan stocks are down over 20% from highs and AI sentiment is volatile; conversion and dilution effects depend on share prices."
       },
       "article_ids": [
-        "taiex-closes-38437-dec18",
-        "us-stocks-third-gain-dec18"
-      ],
-      "relationship": "direct"
-    },
-    {
-      "symbol": "2317.TW",
-      "name": {
-        "zh-TW": "鴻海",
-        "en": "Hon Hai"
-      },
-      "sector": {
-        "zh-TW": "電子代工／AI伺服器",
-        "en": "EMS / AI servers"
-      },
-      "reason": {
-        "zh-TW": "中央社報導鴻海18日大漲3.01%；作為AI伺服器組裝廠，輝達可能改採只租不賣的報導若成真，可能影響伺服器出貨與訂單型態（產業推論）。",
-        "en": "CNA said Hon Hai rose 3.01% on Dec 18; as an AI server assembler, a possible Nvidia rent-not-sell model, if real, could change server shipments and order patterns (industry inference)."
-      },
-      "risk": {
-        "zh-TW": "輝達商業模式報導未經證實；東南亞AI晶片出口審查趨嚴可能影響出貨節奏。",
-        "en": "The Nvidia model report is unconfirmed; tighter scrutiny of Southeast Asian AI chip exports could affect shipment timing."
-      },
-      "article_ids": [
-        "taiex-closes-38437-dec18",
-        "nvidia-rent-not-sell-report"
+        "taiwan-overseas-funding-cooling"
       ],
       "relationship": "direct"
     },
@@ -185,66 +164,89 @@
         "en": "AI servers"
       },
       "reason": {
-        "zh-TW": "報導未直接提及廣達。其為AI伺服器主要代工廠之一，輝達海外伺服器所有權模式與東南亞資料中心管制可能影響產業出貨與客戶結構，屬產業推論。",
-        "en": "Quanta is not named. As a major AI server maker, Nvidia's possible overseas ownership model and Southeast Asian data-center curbs may affect industry shipments and customer mix; this is an industry inference."
+        "zh-TW": "報導指廣達7月發行22億美元GDR，為台灣史上最大GDR案。另作為AI伺服器代工廠，輝達要求下游審查可能影響交付流程，屬產業推論。",
+        "en": "The report says Quanta's $2.2bn GDR in July was Taiwan's largest ever. Separately, as an AI server maker, Nvidia's downstream vetting may affect delivery processes; this part is an industry inference."
       },
       "risk": {
-        "zh-TW": "相關報導與規則細節未定，不代表已取得或失去訂單；AI投資情緒反覆。",
-        "en": "Report and rule details are unsettled and do not imply won or lost orders; AI sentiment remains volatile."
+        "zh-TW": "輝達法遵要求屬未證實報導，不代表訂單增減；出口管制趨嚴與籌資環境轉弱可能影響出貨節奏。",
+        "en": "The Nvidia compliance report is unconfirmed and implies no order change; tighter export controls and weaker funding conditions may affect shipment timing."
       },
       "article_ids": [
-        "nvidia-rent-not-sell-report",
-        "us-entity-list-megaspeed-indonesia"
-      ],
-      "relationship": "industry_inference"
-    },
-    {
-      "symbol": "2408.TW",
-      "name": {
-        "zh-TW": "南亞科",
-        "en": "Nanya Technology"
-      },
-      "sector": {
-        "zh-TW": "記憶體",
-        "en": "Memory chips"
-      },
-      "reason": {
-        "zh-TW": "中央社報導南亞科18日跌逾8%，為AI相關股下挫焦點；同日美光財測未達期待、早盤重挫，可觀察記憶體股情緒變化。",
-        "en": "CNA said Nanya Technology fell more than 8% on Dec 18 amid AI-stock weakness; Micron slumped early the same day on guidance, so watch memory-sector sentiment."
-      },
-      "risk": {
-        "zh-TW": "記憶體價格與需求預期變化快，市場對財測的高期待可能放大股價波動。",
-        "en": "Memory prices and demand expectations shift quickly, and high expectations can amplify share swings."
-      },
-      "article_ids": [
-        "taiex-closes-38437-dec18",
-        "us-stocks-third-gain-dec18"
+        "taiwan-overseas-funding-cooling",
+        "nvidia-vets-downstream-users"
       ],
       "relationship": "direct"
     },
     {
-      "symbol": "2882.TW",
+      "symbol": "2317.TW",
       "name": {
-        "zh-TW": "國泰金",
-        "en": "Cathay Financial"
+        "zh-TW": "鴻海",
+        "en": "Hon Hai"
       },
       "sector": {
-        "zh-TW": "金融／壽險",
-        "en": "Financials / life insurance"
+        "zh-TW": "電子代工／AI伺服器",
+        "en": "EMS / AI servers"
       },
       "reason": {
-        "zh-TW": "報導未提及國泰金。旗下壽險持有大量海外資產，日銀升息至1.5%可能影響國際資金流向、匯率與避險成本，屬產業推論。",
-        "en": "Cathay is not named. Its life insurer holds large overseas assets, and the BOJ hike to 1.5% may affect global flows, FX and hedging costs; this is an industry inference."
+        "zh-TW": "報導指鴻海11月發行12.5億美元可轉債；其AI伺服器業務可能受輝達下游客戶審查要求影響交付與合規流程，後者屬產業推論。",
+        "en": "The report says Hon Hai issued a $1.25bn convertible bond in November; its AI server business may see delivery and compliance processes affected by Nvidia's downstream vetting, which is an industry inference."
       },
       "risk": {
-        "zh-TW": "匯率與利率變動方向不確定；台股18日金融指數下跌0.59%，類股情緒偏弱。",
-        "en": "FX and rate direction is uncertain; Taiwan's financial index fell 0.59% on Dec 18, signaling weak sector sentiment."
+        "zh-TW": "輝達要求細節未經證實；出口管制與合規成本上升、籌資條件轉嚴皆為不確定因素。",
+        "en": "Details of Nvidia's requirements are unverified; export controls, rising compliance costs and tighter funding terms are all uncertainties."
       },
       "article_ids": [
-        "boj-hikes-to-1-5pct",
-        "taiex-closes-38437-dec18"
+        "taiwan-overseas-funding-cooling",
+        "nvidia-vets-downstream-users"
       ],
-      "relationship": "industry_inference"
+      "relationship": "direct"
+    },
+    {
+      "symbol": "2886.TW",
+      "name": {
+        "zh-TW": "兆豐金",
+        "en": "Mega Financial"
+      },
+      "sector": {
+        "zh-TW": "金融／銀行",
+        "en": "Financials / banking"
+      },
+      "reason": {
+        "zh-TW": "報導指兆豐金股利目標配發率70%，金控前11月獲利創新高；央行升息半碼對銀行利差的影響可持續觀察（後者屬推論）。",
+        "en": "The report says Mega targets a 70% payout as FHC profits hit records; the effect of the 12.5bp rate hike on bank margins is worth watching (an inference)."
+      },
+      "risk": {
+        "zh-TW": "配發率為公司目標而非確定配息；年底增提呆帳、升息對放款需求的影響可能壓抑獲利。",
+        "en": "The payout is a target, not a declared dividend; year-end provisions and the impact of hikes on loan demand may weigh on profits."
+      },
+      "article_ids": [
+        "taiwan-fhc-record-profit",
+        "taiwan-cbc-hike-jpm-outlook"
+      ],
+      "relationship": "direct"
+    },
+    {
+      "symbol": "2891.TW",
+      "name": {
+        "zh-TW": "中信金",
+        "en": "CTBC Financial"
+      },
+      "sector": {
+        "zh-TW": "金融／銀行與壽險",
+        "en": "Financials / banking & insurance"
+      },
+      "reason": {
+        "zh-TW": "報導指中信金是13家金控中唯一前11月獲利未超過去年全年者，但加計壽險子公司OCI股票處分利益則已超過；可觀察OCI利得能否作為股利來源的審核結果。",
+        "en": "The report says CTBC is the only one of 13 FHCs not yet above last year's profit, though it is when its life unit's OCI stock disposal gains are included; watch the regulatory decision on using OCI gains for dividends."
+      },
+      "risk": {
+        "zh-TW": "OCI利得計入股利需主管機關審核，結果不確定；股市波動可能影響壽險未實現損益與獲利。",
+        "en": "Using OCI gains for dividends needs regulatory approval with an uncertain outcome; market swings may affect insurers' unrealized gains and profits."
+      },
+      "article_ids": [
+        "taiwan-fhc-record-profit"
+      ],
+      "relationship": "direct"
     }
   ]
 }
