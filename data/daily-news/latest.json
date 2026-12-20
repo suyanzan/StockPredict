@@ -1,179 +1,152 @@
 {
   "version": 1,
   "status": "ready",
-  "brief_date": "2026-12-20",
-  "generated_at": "2026-12-20T07:50:04+08:00",
+  "brief_date": "2026-12-21",
+  "generated_at": "2026-12-21T07:44:26+08:00",
   "articles": [
     {
-      "id": "nvidia-vets-downstream-users",
+      "id": "us-senate-chip-export-bills",
       "category": "ai",
-      "published_date": "2026-12-20",
-      "published_at": "2026-12-20T01:37:00+08:00",
+      "published_date": "2026-12-21",
+      "published_at": "2026-12-21T07:30:00+08:00",
       "title": {
-        "zh-TW": "報導：輝達要求AI雲端商審查「客戶的客戶」以防晶片違規外流",
-        "en": "Report: Nvidia asks AI cloud providers to vet their customers' customers to curb chip diversion"
+        "zh-TW": "美參院無異議通過三項晶片出口管制法案，待眾院表決",
+        "en": "US Senate passes three chip export-control bills unopposed; House vote pending"
       },
       "summary": {
-        "zh-TW": "經濟日報編譯CNBC取得的法遵文件指出，輝達要求新興AI雲端業者若知悉或懷疑違反美國出口管制須直接通報，並審查直接客戶的下游使用者、依要求提供紀錄。文件在美國11月阻斷中國遠端使用AI晶片的新規後發出；兩名知情人士稱可能延遲出貨。黃仁勳12月3日在參院作證時表示，相信部分晶片確遭走私至中國。輝達拒絕置評。",
-        "en": "Economic Daily News, citing compliance documents obtained by CNBC, said Nvidia is requiring neocloud providers to report known or suspected export-control breaches and to vet their direct customers' downstream users, sharing records on request. The documents followed November US rules blocking Chinese remote use of AI chips; two sources said shipments could be delayed; Nvidia declined comment."
+        "zh-TW": "聯合報編譯外電指出，美參院20日凌晨無異議通過出口管制法案包：《AI監督法》擴大國會監督先進AI晶片出口；《晶片安全法》要求商務部對出口先進AI晶片實施位置追蹤或庫存監控；《MATCH法》要求盟友進一步限制對中國銷售含浸潤式DUV在內的製程設備及維修。眾院預計21日以須三分之二多數的快速程序審議，尚未成為法律。",
+        "en": "UDN, citing wires, said the US Senate passed an export-control package unopposed on Dec 20: the AI Overwatch Act widens congressional oversight of AI chip exports; the Chip Security Act requires tracking or inventory monitoring of exported AI chips; the MATCH Act urges allies to curb chip-tool sales and servicing to China. The House may vote Dec 21 under a two-thirds rule; it is not yet law."
       },
       "impact": {
-        "zh-TW": "內容來自媒體取得的文件與匿名人士，輝達未證實。推論：下游審查與通報義務若落實，AI算力租用與伺服器交付流程可能拉長，合規成本上升，出貨時點不確定性增加。",
-        "en": "This rests on documents seen by the media and unnamed sources; Nvidia has not confirmed it. Inference: if enforced, downstream vetting may lengthen AI compute rental and server delivery processes, raise compliance costs and add uncertainty to shipment timing."
+        "zh-TW": "參院通過為事實，眾院結果與施行細則未定。推論：若成法，AI伺服器廠可能須協助追蹤晶片流向，合規成本與交付流程受影響；限制設備對中供應與維修，可能拉大中國晶圓廠與先進製程差距。",
+        "en": "Senate passage is fact; the House outcome and rules are pending. Inference: if enacted, AI server makers may need to help track chip flows, adding compliance cost and delivery friction, while curbs on tool sales and servicing could widen China's gap in advanced nodes."
       },
       "sources": [
         {
-          "publisher": "經濟日報（聯合新聞網）",
-          "url": "https://money.udn.com/money/story/123398/9950766"
+          "publisher": "聯合新聞網 UDN",
+          "url": "https://udn.com/news/story/6811/9952288"
         }
       ]
     },
     {
-      "id": "google-gemini-helium-launch",
+      "id": "nvidia-gpu-rental-model",
       "category": "ai",
-      "published_date": "2026-12-19",
-      "published_at": "2026-12-19T10:27:00+08:00",
+      "published_date": "2026-12-18",
+      "published_at": "2026-12-18T13:13:00+08:00",
       "title": {
-        "zh-TW": "Google推Gemini Helium主力模型，宣稱部分程式任務成本降20%–30%",
-        "en": "Google launches Gemini Helium workhorse model, claims 20-30% lower cost on some coding tasks"
+        "zh-TW": "知情人士：輝達研議保留AI伺服器所有權、與雲端商分潤GPU租金",
+        "en": "Sources: Nvidia weighs keeping AI server ownership and sharing GPU rental revenue with clouds"
       },
       "summary": {
-        "zh-TW": "科技新報報導，Google於18日推出Gemini Helium，定位為處理除錯、程式碼審查等大量工作的主力模型，每百萬輸入／輸出Token定價1.5／7.5美元，已上線Gemini API、AI Studio、Antigravity等，並取代Gemini App中約五週前推出的Hydrogen。成本降低20%–30%、速度最高兩倍等數據為Google依內部測試的宣稱。",
-        "en": "TechNews said Google launched Gemini Helium on Dec 18 as a workhorse model for high-volume work such as debugging and code review, priced at $1.50/$7.50 per million input/output tokens and available in the Gemini API, AI Studio and Antigravity, replacing Hydrogen in the Gemini app about five weeks after its debut. The 20-30% cost cut and up to 2x speed are Google's internal-test claims."
+        "zh-TW": "中央社引述知情人士報導，輝達計劃新模式：保留AI伺服器所有權，與雲端業者分享GPU租用收入，初期針對美國以外資料中心的Vera Rubin晶片，雲端商須簽多年承諾。據稱每GPU小時前約5美元歸輝達、5至8美元歸雲端商、逾8美元雙方分享。條款尚未定案，輝達總部未回應。",
+        "en": "CNA, citing people familiar, reported Nvidia plans a model in which it keeps ownership of AI servers and shares GPU rental revenue with cloud providers, initially for Vera Rubin chips in data centers outside the US under multi-year commitments. Reportedly Nvidia takes roughly the first $5 per GPU-hour, clouds get $5-8 and revenue above $8 is shared. Terms are not final; Nvidia did not respond."
       },
       "impact": {
-        "zh-TW": "上線與定價為已發生事實；效能與成本改善屬公司宣稱、未經獨立驗證。推論：模型推出節奏加快與價格競爭，可能持續推升推論算力需求，同時壓縮AI模型服務的單價。",
-        "en": "The launch and pricing are facts; performance and cost gains are company claims not independently verified. Inference: faster release cycles and price competition may keep lifting inference compute demand while squeezing per-unit AI service prices."
-      },
-      "sources": [
-        {
-          "publisher": "科技新報 TechNews",
-          "url": "https://technews.tw/2026/12/19/google-gemini-helium-model-cuts-dev-costs/"
-        }
-      ]
-    },
-    {
-      "id": "taiwan-cbc-hike-jpm-outlook",
-      "category": "economy",
-      "published_date": "2026-12-19",
-      "published_at": "2026-12-19T14:51:00+08:00",
-      "title": {
-        "zh-TW": "台灣央行預防性升息半碼後，小摩預估2027上半年再升兩次",
-        "en": "After Taiwan's precautionary 12.5bp hike, JPMorgan expects two more in 1H 2027"
-      },
-      "summary": {
-        "zh-TW": "中央社報導，央行17日決議升息半碼，重貼現率升至2.125%、為18年來最高；楊金龍定調為預防性升息，是否進入升息循環將逐季觀察，並上修今明年經濟成長率至13.5%與7.08%。經濟日報19日報導，摩根大通預估央行2027年上半年將再升息兩次、各半碼，並認為部分月份CPI年增率可能接近2.5%。",
-        "en": "CNA said Taiwan's central bank raised rates 12.5bp on Dec 17, taking the discount rate to 2.125%, an 18-year high; Governor Yang called it precautionary, to be reviewed quarterly, and GDP forecasts were raised to 13.5% for 2026 and 7.08% for 2027. Economic Daily News said on Dec 19 that JPMorgan expects two more 12.5bp hikes in 1H 2027 and sees CPI near 2.5% in some months."
-      },
-      "impact": {
-        "zh-TW": "升息與央行預測為已公布事實；再升息兩次為外資預估。推論：利率走升可能有利銀行利差，但提高企業與房貸借款成本，對高估值成長股評價形成壓力。",
-        "en": "The hike and central bank forecasts are published facts; two further hikes is a broker forecast. Inference: rising rates may support bank margins but lift corporate and mortgage borrowing costs and pressure high-valuation growth stocks."
+        "zh-TW": "此為未經證實、條款未定的消息。推論：若實施，輝達角色可能由賣晶片延伸至持有與營運算力，伺服器採購與融資結構改變，也可能強化對晶片流向的掌控，以回應走私疑慮。",
+        "en": "This is unconfirmed and terms are unsettled. Inference: if adopted, Nvidia may shift from selling chips toward owning and running compute, changing server procurement and financing, and tightening control over chip flows amid smuggling concerns."
       },
       "sources": [
         {
           "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612170338.aspx"
-        },
-        {
-          "publisher": "經濟日報（聯合新聞網）",
-          "url": "https://money.udn.com/money/story/5613/9950373"
+          "url": "https://www.cna.com.tw/news/aopl/202612180122.aspx"
         }
       ]
     },
     {
-      "id": "taiwan-fhc-record-profit",
-      "category": "economy",
-      "published_date": "2026-12-20",
-      "published_at": "2026-12-20T01:17:00+08:00",
+      "id": "intel-tsmc-n2p-nova-lake",
+      "category": "ai",
+      "published_date": "2026-12-21",
+      "published_at": "2026-12-21T02:21:00+08:00",
       "title": {
-        "zh-TW": "上市金控前11月獲利6,907億元創新高，市場預期配發率約64%",
-        "en": "Taiwan listed FHCs earn record NT$690.7bn in Jan-Nov; payout seen near 64%"
+        "zh-TW": "市場傳英特爾產能吃緊，擴大委由台積電N2P生產Nova Lake運算模組",
+        "en": "Market talk: capacity-tight Intel to shift more Nova Lake compute dies to TSMC N2P"
       },
       "summary": {
-        "zh-TW": "經濟日報報導，上市金控前11月稅後純益6,907.1億元、年增23.2%，已超越歷史全年紀錄；13家中除中信金外均已超過去年全年。兆豐金、華南金、玉山金股利目標配發率70%，永豐金65%–70%、第一金60%以上。市場預估2026年度主要金控現金股利配發率約64.2%，12月獲利可能因年底增提呆帳而趨緩。",
-        "en": "Economic Daily News said listed financial holding companies earned NT$690.71bn after tax in Jan-Nov, up 23.2% and above any prior full year; 12 of 13 have topped last year's total, CTBC the exception. Mega, Hua Nan and E.Sun target 70% payouts, SinoPac 65-70%, First 60%+. The market expects a 2026 cash payout ratio near 64.2%, with December profits possibly slowing on year-end provisions."
+        "zh-TW": "經濟日報報導，市場傳出英特爾因自家產能不足，Nova Lake主流與高階運算模組將採台積電2奈米家族N2P製程，入門款仍留在自家18A-P；先前外資估計八至九成運算晶粒由英特爾自製。業界估英特爾2027、2028年仍可望為台積電前七大客戶。台積電表示不評論單一客戶與市場傳聞，英特爾亦未置評。",
+        "en": "Economic Daily News reported market talk that Intel, short of capacity, will put mainstream and high-end Nova Lake compute dies on TSMC's 2nm-family N2P, keeping entry-level dies on its own 18A-P; foreign investors had estimated 80-90% would be made in-house. Industry estimates see Intel remaining a top-seven TSMC customer in 2027-28. TSMC does not comment on rumors; Intel declined comment."
       },
       "impact": {
-        "zh-TW": "獲利數字與公司目標配發率為已公布資訊；整體配發率64.2%為市場預估。推論：配息能力仍取決於壽險OCI處分利益能否作為股利來源，需待主管機關審核，股市波動也可能影響壽險未實現損益。",
-        "en": "Profits and company payout targets are published; the 64.2% ratio is a market estimate. Inference: payouts still hinge on whether regulators let life insurers' OCI disposal gains fund dividends, and market swings may hit insurers' unrealized gains."
+        "zh-TW": "屬市場傳聞，雙方均未證實。推論：若屬實，台積電先進製程需求與客戶組合可能更集中於2奈米家族，同時反映英特爾自家晶圓代工進度仍有挑戰。",
+        "en": "This is unconfirmed market talk. Inference: if accurate, demand for TSMC's 2nm family could rise further, while it would also signal continuing challenges in Intel's in-house foundry ramp."
       },
       "sources": [
         {
           "publisher": "經濟日報（聯合新聞網）",
-          "url": "https://money.udn.com/money/story/5613/9950779"
+          "url": "https://money.udn.com/money/story/5612/9952089"
         }
       ]
     },
     {
-      "id": "taiwan-overseas-funding-cooling",
+      "id": "nand-flash-price-slump",
       "category": "economy",
-      "published_date": "2026-12-20",
-      "published_at": "2026-12-20T01:48:00+08:00",
+      "published_date": "2026-12-21",
+      "published_at": "2026-12-21T02:03:00+08:00",
       "title": {
-        "zh-TW": "台廠今年海外籌資逾276億美元創高，投銀預期明年條件轉趨嚴格",
-        "en": "Taiwan tech firms raise record $27.6bn overseas; bankers see tougher terms next year"
+        "zh-TW": "快閃記憶體現貨價急跌，NAND晶圓兩週跌近26%、合約價23個月來首降",
+        "en": "Flash spot prices slump: NAND wafers down ~26% in two weeks, contract prices fall for first time in 23 months"
       },
       "summary": {
-        "zh-TW": "經濟日報綜合外電與彭博資料指出，台灣硬體業者今年透過可轉債與GDR籌資逾276億美元，約為去年六倍、創新高，包括聯發科39億美元可轉債（輝達認購35億）、廣達22億美元GDR、鴻海12.5億美元可轉債。台股自10月高點跌逾二成，花旗、瑞銀等預期明年籌資回歸常態、投資人條件更審慎。",
-        "en": "Economic Daily News, citing Bloomberg data, said Taiwan hardware firms raised over $27.6bn via convertibles and GDRs this year, about six times last year and a record, including MediaTek's $3.9bn CB ($3.5bn taken by Nvidia), Quanta's $2.2bn GDR and Hon Hai's $1.25bn CB. With Taiwan stocks down over 20% from October highs, Citi and UBS expect normalization and pickier investors next year."
+        "zh-TW": "經濟日報引集邦科技數據，512Gb TLC NAND晶圓現貨均價由11月底12.659美元跌至12月14日9.375美元、跌25.9%；128Gb MLC合約價11月月減8%，為2024年12月以來首跌。深圳華強北部分晶片現貨價跌回一年多前水準。群聯稱逢低加碼備貨、看好明年企業級SSD；威剛稱AI伺服器缺料延緩部分企業SSD拉貨。",
+        "en": "Economic Daily News, citing TrendForce, said 512Gb TLC NAND wafer spot prices fell 25.9% from $12.659 at end-November to $9.375 on Dec 14, and 128Gb MLC contract prices fell 8% m/m in November, the first drop since Dec 2024. Some Huaqiangbei spot prices are back to year-ago levels. Phison plans to stock up on dips; ADATA said AI server part shortages delayed some enterprise SSD orders."
       },
       "impact": {
-        "zh-TW": "籌資金額為已發生事實；明年趨緩屬投銀看法。推論：若股市持續疲弱，AI供應鏈擴產的外部資金成本可能上升、發行時機延後，對資本支出規劃形成變數。",
-        "en": "The amounts raised are facts; a slowdown next year is bankers' view. Inference: if stocks stay weak, external funding costs for AI supply-chain expansion may rise and issuance may be delayed, adding uncertainty to capex plans."
+        "zh-TW": "價格數據為已公布事實；明年需求看法屬業者預期。推論：消費性NAND走弱可能壓抑模組廠庫存評價與毛利，但企業級SSD需求能否延續將決定後續價格方向。",
+        "en": "The price data are published facts; next year's demand views are company expectations. Inference: weak consumer NAND may pressure module makers' inventory values and margins, while enterprise SSD demand will shape the price direction."
       },
       "sources": [
         {
           "publisher": "經濟日報（聯合新聞網）",
-          "url": "https://money.udn.com/money/story/5612/9950762"
+          "url": "https://money.udn.com/money/story/5612/9952114"
+        }
+      ]
+    },
+    {
+      "id": "taiwan-export-orders-nov-preview",
+      "category": "economy",
+      "published_date": "2026-12-20",
+      "published_at": "2026-12-20T00:35:00+08:00",
+      "title": {
+        "zh-TW": "經濟部22日公布11月外銷訂單，預估年增約六成、全年將破1.1兆美元",
+        "en": "MOEA to release November export orders Dec 22; forecasts ~60% growth and a record $1.1tn year"
+      },
+      "summary": {
+        "zh-TW": "經濟日報報導，經濟部預估11月外銷訂單1,150億至1,187億美元，年增57.6%至62.7%，可望連22個月成長、連四個月逾千億美元；全年可望突破1.1兆美元創新高，但要達1.2兆美元有難度。10月接單1,238.2億美元創單月新高。廠商動向指數49.3、資通訊47.8，顯示11月可能較10月下滑；經濟部稱美國晶片管制影響有限。",
+        "en": "Economic Daily News said the MOEA forecasts November export orders of $115.0-118.7bn, up 57.6-62.7% y/y, which would be a 22nd straight month of growth and a fourth month above $100bn; full-year orders should top a record $1.1tn, though $1.2tn looks hard. October hit a record $123.82bn. A survey index of 49.3 (ICT 47.8) points to a dip from October; the MOEA sees limited impact from US chip curbs."
+      },
+      "impact": {
+        "zh-TW": "數據為官方預估，實際結果待22日公布。推論：AI相關接單仍是主要動能，若月減幅度擴大或手機訂單轉弱，市場可能重新檢視明年出口成長的延續性。",
+        "en": "These are official forecasts; actual data come Dec 22. Inference: AI-related orders remain the main driver; a larger monthly dip or weaker phone orders could prompt markets to reassess export momentum into next year."
+      },
+      "sources": [
+        {
+          "publisher": "經濟日報（聯合新聞網）",
+          "url": "https://money.udn.com/money/story/10869/9950783"
         }
       ]
     }
   ],
   "watchlist": [
     {
-      "symbol": "2454.TW",
+      "symbol": "2330.TW",
       "name": {
-        "zh-TW": "聯發科",
-        "en": "MediaTek"
+        "zh-TW": "台積電",
+        "en": "TSMC"
       },
       "sector": {
-        "zh-TW": "IC設計",
-        "en": "IC design"
+        "zh-TW": "晶圓代工",
+        "en": "Foundry"
       },
       "reason": {
-        "zh-TW": "報導指聯發科今年發行39億美元可轉債、其中35億美元由輝達認購，為台廠海外籌資熱潮代表案例；可觀察明年籌資環境轉變與市場評價。",
-        "en": "The report says MediaTek issued a $3.9bn convertible bond, $3.5bn of it taken by Nvidia, a flagship of Taiwan's overseas fundraising boom; watch how tighter funding conditions and sentiment evolve."
+        "zh-TW": "報導指市場傳英特爾擴大以N2P生產Nova Lake運算模組（台積電未證實）；參院法案若限制對中設備與維修，報導認為中國晶圓廠追趕先進製程難度增加。",
+        "en": "Reports cite market talk that Intel will move more Nova Lake dies to N2P (unconfirmed by TSMC); the Senate bills, if enacted, may make it harder for Chinese foundries to catch up at advanced nodes, per the report."
       },
       "risk": {
-        "zh-TW": "台股自高點回落逾二成、AI投資情緒反覆；可轉債轉換與股本稀釋效果仍取決於股價走勢。",
-        "en": "Taiwan stocks are down over 20% from highs and AI sentiment is volatile; conversion and dilution effects depend on share prices."
+        "zh-TW": "英特爾轉單屬傳聞、可能變動；出口管制擴大與客戶集中度仍為不確定因素。",
+        "en": "The Intel orders are rumors and may change; widening export controls and customer concentration remain uncertainties."
       },
       "article_ids": [
-        "taiwan-overseas-funding-cooling"
-      ],
-      "relationship": "direct"
-    },
-    {
-      "symbol": "2382.TW",
-      "name": {
-        "zh-TW": "廣達",
-        "en": "Quanta Computer"
-      },
-      "sector": {
-        "zh-TW": "AI伺服器",
-        "en": "AI servers"
-      },
-      "reason": {
-        "zh-TW": "報導指廣達7月發行22億美元GDR，為台灣史上最大GDR案。另作為AI伺服器代工廠，輝達要求下游審查可能影響交付流程，屬產業推論。",
-        "en": "The report says Quanta's $2.2bn GDR in July was Taiwan's largest ever. Separately, as an AI server maker, Nvidia's downstream vetting may affect delivery processes; this part is an industry inference."
-      },
-      "risk": {
-        "zh-TW": "輝達法遵要求屬未證實報導，不代表訂單增減；出口管制趨嚴與籌資環境轉弱可能影響出貨節奏。",
-        "en": "The Nvidia compliance report is unconfirmed and implies no order change; tighter export controls and weaker funding conditions may affect shipment timing."
-      },
-      "article_ids": [
-        "taiwan-overseas-funding-cooling",
-        "nvidia-vets-downstream-users"
+        "intel-tsmc-n2p-nova-lake",
+        "us-senate-chip-export-bills"
       ],
       "relationship": "direct"
     },
@@ -188,63 +161,85 @@
         "en": "EMS / AI servers"
       },
       "reason": {
-        "zh-TW": "報導指鴻海11月發行12.5億美元可轉債；其AI伺服器業務可能受輝達下游客戶審查要求影響交付與合規流程，後者屬產業推論。",
-        "en": "The report says Hon Hai issued a $1.25bn convertible bond in November; its AI server business may see delivery and compliance processes affected by Nvidia's downstream vetting, which is an industry inference."
+        "zh-TW": "報導點名鴻海等AI伺服器廠，若晶片安全相關法案成法，可能須協助客戶追蹤晶片流向或監控庫存；可觀察眾院表決與施行細則。",
+        "en": "The report names Hon Hai among AI server makers that may need to help customers track chips or monitor inventory if the chip-security bills become law; watch the House vote and implementing rules."
       },
       "risk": {
-        "zh-TW": "輝達要求細節未經證實；出口管制與合規成本上升、籌資條件轉嚴皆為不確定因素。",
-        "en": "Details of Nvidia's requirements are unverified; export controls, rising compliance costs and tighter funding terms are all uncertainties."
+        "zh-TW": "法案尚未成法、細節未定；合規成本上升與出貨流程拉長可能影響營運節奏。",
+        "en": "The bills are not law and details are unsettled; higher compliance costs and longer shipment processes could affect operations."
       },
       "article_ids": [
-        "taiwan-overseas-funding-cooling",
-        "nvidia-vets-downstream-users"
+        "us-senate-chip-export-bills"
       ],
       "relationship": "direct"
     },
     {
-      "symbol": "2886.TW",
+      "symbol": "2382.TW",
       "name": {
-        "zh-TW": "兆豐金",
-        "en": "Mega Financial"
+        "zh-TW": "廣達",
+        "en": "Quanta Computer"
       },
       "sector": {
-        "zh-TW": "金融／銀行",
-        "en": "Financials / banking"
+        "zh-TW": "AI伺服器",
+        "en": "AI servers"
       },
       "reason": {
-        "zh-TW": "報導指兆豐金股利目標配發率70%，金控前11月獲利創新高；央行升息半碼對銀行利差的影響可持續觀察（後者屬推論）。",
-        "en": "The report says Mega targets a 70% payout as FHC profits hit records; the effect of the 12.5bp rate hike on bank margins is worth watching (an inference)."
+        "zh-TW": "報導點名廣達可能須配合晶片追蹤或庫存監控。另輝達研議持有伺服器並分潤租金，若實施可能改變伺服器採購與融資結構，此部分屬產業推論。",
+        "en": "The report names Quanta as possibly needing to support chip tracking or inventory monitoring. Separately, Nvidia's reported server-ownership rental model could change server procurement and financing if adopted; that part is an industry inference."
       },
       "risk": {
-        "zh-TW": "配發率為公司目標而非確定配息；年底增提呆帳、升息對放款需求的影響可能壓抑獲利。",
-        "en": "The payout is a target, not a declared dividend; year-end provisions and the impact of hikes on loan demand may weigh on profits."
+        "zh-TW": "輝達新模式未經證實、條款未定，不代表訂單變化；出口管制趨嚴可能影響交付時程。",
+        "en": "Nvidia's model is unconfirmed with unsettled terms and implies no order change; tighter export controls may affect delivery timing."
       },
       "article_ids": [
-        "taiwan-fhc-record-profit",
-        "taiwan-cbc-hike-jpm-outlook"
+        "us-senate-chip-export-bills",
+        "nvidia-gpu-rental-model"
       ],
       "relationship": "direct"
     },
     {
-      "symbol": "2891.TW",
+      "symbol": "2451.TW",
       "name": {
-        "zh-TW": "中信金",
-        "en": "CTBC Financial"
+        "zh-TW": "創見",
+        "en": "Transcend"
       },
       "sector": {
-        "zh-TW": "金融／銀行與壽險",
-        "en": "Financials / banking & insurance"
+        "zh-TW": "記憶體模組",
+        "en": "Memory modules"
       },
       "reason": {
-        "zh-TW": "報導指中信金是13家金控中唯一前11月獲利未超過去年全年者，但加計壽險子公司OCI股票處分利益則已超過；可觀察OCI利得能否作為股利來源的審核結果。",
-        "en": "The report says CTBC is the only one of 13 FHCs not yet above last year's profit, though it is when its life unit's OCI stock disposal gains are included; watch the regulatory decision on using OCI gains for dividends."
+        "zh-TW": "報導引述創見董事長表示，約一年低價庫存已在第二、三季消化，第三季毛利率季減；NAND現貨與合約價轉跌，可觀察庫存評價與毛利變化。",
+        "en": "The report quotes Transcend's chairman saying about a year of low-cost inventory was used up in Q2-Q3 and Q3 gross margin fell q/q; with NAND spot and contract prices falling, watch inventory valuation and margins."
       },
       "risk": {
-        "zh-TW": "OCI利得計入股利需主管機關審核，結果不確定；股市波動可能影響壽險未實現損益與獲利。",
-        "en": "Using OCI gains for dividends needs regulatory approval with an uncertain outcome; market swings may affect insurers' unrealized gains and profits."
+        "zh-TW": "消費性NAND需求疲弱、價格續跌可能壓縮毛利並帶來存貨跌價損失。",
+        "en": "Weak consumer NAND demand and further price declines could squeeze margins and bring inventory write-downs."
       },
       "article_ids": [
-        "taiwan-fhc-record-profit"
+        "nand-flash-price-slump"
+      ],
+      "relationship": "direct"
+    },
+    {
+      "symbol": "2337.TW",
+      "name": {
+        "zh-TW": "旺宏",
+        "en": "Macronix"
+      },
+      "sector": {
+        "zh-TW": "記憶體（NOR／NAND）",
+        "en": "Memory (NOR/NAND)"
+      },
+      "reason": {
+        "zh-TW": "報導將旺宏列為快閃記憶體價格回落可能受不利影響的台廠之一，文中並以NOR Flash現貨價大幅回落為例；可觀察報價與庫存變化。",
+        "en": "The report lists Macronix among Taiwan firms that could be hurt by falling flash prices, citing a sharp drop in a NOR Flash spot price as an example; watch pricing and inventory trends."
+      },
+      "risk": {
+        "zh-TW": "報導未引述旺宏說法；現貨價波動大，若跌勢延續至合約價，營收與獲利可能承壓。",
+        "en": "The report has no Macronix comment; spot prices are volatile and if declines spread to contract prices, revenue and profit may come under pressure."
+      },
+      "article_ids": [
+        "nand-flash-price-slump"
       ],
       "relationship": "direct"
     }
