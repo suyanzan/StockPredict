@@ -1,126 +1,126 @@
 {
   "version": 1,
   "status": "ready",
-  "brief_date": "2026-12-21",
-  "generated_at": "2026-12-21T07:44:26+08:00",
+  "brief_date": "2026-12-22",
+  "generated_at": "2026-12-22T07:44:42+08:00",
   "articles": [
     {
-      "id": "us-senate-chip-export-bills",
+      "id": "us-house-passes-chip-export-act",
       "category": "ai",
-      "published_date": "2026-12-21",
-      "published_at": "2026-12-21T07:30:00+08:00",
+      "published_date": "2026-12-22",
+      "published_at": "2026-12-22T07:25:00+08:00",
       "title": {
-        "zh-TW": "美參院無異議通過三項晶片出口管制法案，待眾院表決",
-        "en": "US Senate passes three chip export-control bills unopposed; House vote pending"
+        "zh-TW": "美眾院331比0通過晶片出口管制法案，送交總統簽署",
+        "en": "US House passes chip export-control act 331-0, sending it to the president"
       },
       "summary": {
-        "zh-TW": "聯合報編譯外電指出，美參院20日凌晨無異議通過出口管制法案包：《AI監督法》擴大國會監督先進AI晶片出口；《晶片安全法》要求商務部對出口先進AI晶片實施位置追蹤或庫存監控；《MATCH法》要求盟友進一步限制對中國銷售含浸潤式DUV在內的製程設備及維修。眾院預計21日以須三分之二多數的快速程序審議，尚未成為法律。",
-        "en": "UDN, citing wires, said the US Senate passed an export-control package unopposed on Dec 20: the AI Overwatch Act widens congressional oversight of AI chip exports; the Chip Security Act requires tracking or inventory monitoring of exported AI chips; the MATCH Act urges allies to curb chip-tool sales and servicing to China. The House may vote Dec 21 under a two-thirds rule; it is not yet law."
+        "zh-TW": "經濟日報編譯外電報導，美眾院21日以331票對0票通過出口管制現代化法案，參院20日已無異議通過，下一步送川普簽署。依報導，法案禁止最先進AI晶片銷往中國，可出口晶片對中國與澳門銷量不得超過美國市場供應量的50%，並限制陸企透過海外雲端取得先進算力；申請許可須證明不會排擠美國客戶訂單與代工產能。ASML等設備股21日下跌，中國外交部表示將採取堅決措施。",
+        "en": "EDN, citing the FT, said the US House passed the Export Controls Modernization Act 331-0 on Dec 21 after Senate approval; it goes to President Trump. It bans top AI chips for China, caps China and Macau sales of exportable chips at 50% of US supply, curbs access via overseas clouds, and requires licensees not to displace US orders or foundry capacity. Tool stocks fell."
       },
       "impact": {
-        "zh-TW": "參院通過為事實，眾院結果與施行細則未定。推論：若成法，AI伺服器廠可能須協助追蹤晶片流向，合規成本與交付流程受影響；限制設備對中供應與維修，可能拉大中國晶圓廠與先進製程差距。",
-        "en": "Senate passage is fact; the House outcome and rules are pending. Inference: if enacted, AI server makers may need to help track chip flows, adding compliance cost and delivery friction, while curbs on tool sales and servicing could widen China's gap in advanced nodes."
+        "zh-TW": "兩院通過為事實，總統簽署與施行細則尚待確認。推論：若成法，輝達對中出貨彈性降低，晶圓代工先進製程須優先保障美國客戶；設備商對中營收與美中1月10日到期的釜山協議延續與否，是後續觀察重點。",
+        "en": "Passage by both chambers is fact; signature and rules are pending. Inference: if enacted, Nvidia's China flexibility shrinks and advanced foundry capacity must put US customers first; tool makers' China revenue and whether the US-China Busan deal expiring Jan 10 is extended are key watch points."
       },
       "sources": [
         {
-          "publisher": "聯合新聞網 UDN",
-          "url": "https://udn.com/news/story/6811/9952288"
+          "publisher": "聯合新聞網 UDN（經濟日報）",
+          "url": "https://udn.com/news/story/6811/9954482"
         }
       ]
     },
     {
-      "id": "nvidia-gpu-rental-model",
+      "id": "jensen-huang-yearend-letter",
       "category": "ai",
-      "published_date": "2026-12-18",
-      "published_at": "2026-12-18T13:13:00+08:00",
+      "published_date": "2026-12-22",
+      "published_at": "2026-12-22T04:43:00+08:00",
       "title": {
-        "zh-TW": "知情人士：輝達研議保留AI伺服器所有權、與雲端商分潤GPU租金",
-        "en": "Sources: Nvidia weighs keeping AI server ownership and sharing GPU rental revenue with clouds"
+        "zh-TW": "黃仁勳年終信向員工致歉，輝達增設法遵長與國安委員會",
+        "en": "Jensen Huang apologizes in year-end letter; Nvidia adds compliance chief and security committee"
       },
       "summary": {
-        "zh-TW": "中央社引述知情人士報導，輝達計劃新模式：保留AI伺服器所有權，與雲端業者分享GPU租用收入，初期針對美國以外資料中心的Vera Rubin晶片，雲端商須簽多年承諾。據稱每GPU小時前約5美元歸輝達、5至8美元歸雲端商、逾8美元雙方分享。條款尚未定案，輝達總部未回應。",
-        "en": "CNA, citing people familiar, reported Nvidia plans a model in which it keeps ownership of AI servers and shares GPU rental revenue with cloud providers, initially for Vera Rubin chips in data centers outside the US under multi-year commitments. Reportedly Nvidia takes roughly the first $5 per GPU-hour, clouds get $5-8 and revenue above $8 is shared. Terms are not final; Nvidia did not respond."
+        "zh-TW": "中央社引述紐約時報取得的信件報導，輝達執行長黃仁勳在年終信中為個人行為對員工造成的傷害致歉，承諾成為更好的領導者。輝達將強化內控以保護技術，正招聘新任法遵長，董事會近期成立法遵與國家安全委員會。此前美國議員質疑其私人關係構成國安風險。信中也敦促員工在AI保持領先，並提及Vera Rubin晶片與AI PC等產品。",
+        "en": "CNA, citing a letter obtained by The New York Times, said Nvidia CEO Jensen Huang apologized to staff for harm from his personal conduct and pledged to lead better. Nvidia is tightening internal controls, hiring a chief compliance officer, and its board formed a compliance and national security committee after US lawmakers called his private relationship a security risk."
       },
       "impact": {
-        "zh-TW": "此為未經證實、條款未定的消息。推論：若實施，輝達角色可能由賣晶片延伸至持有與營運算力，伺服器採購與融資結構改變，也可能強化對晶片流向的掌控，以回應走私疑慮。",
-        "en": "This is unconfirmed and terms are unsettled. Inference: if adopted, Nvidia may shift from selling chips toward owning and running compute, changing server procurement and financing, and tightening control over chip flows amid smuggling concerns."
+        "zh-TW": "致歉與治理調整為已發生事實。推論：輝達法遵與出口審查趨嚴，可能延續至供應鏈，台灣AI伺服器廠的客戶審查、出貨文件與交期管理負擔可能增加；領導層爭議對訂單的實際影響尚無證據。",
+        "en": "The apology and governance changes are fact. Inference: tighter compliance and export reviews at Nvidia may extend down the supply chain, adding customer-screening, paperwork and delivery burdens for Taiwan AI server makers; there is no evidence yet of order impact from the leadership controversy."
       },
       "sources": [
         {
           "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/aopl/202612180122.aspx"
+          "url": "https://www.cna.com.tw/news/aopl/202612220006.aspx"
         }
       ]
     },
     {
-      "id": "intel-tsmc-n2p-nova-lake",
+      "id": "asus-pauses-sea-server-shipments",
       "category": "ai",
-      "published_date": "2026-12-21",
-      "published_at": "2026-12-21T02:21:00+08:00",
-      "title": {
-        "zh-TW": "市場傳英特爾產能吃緊，擴大委由台積電N2P生產Nova Lake運算模組",
-        "en": "Market talk: capacity-tight Intel to shift more Nova Lake compute dies to TSMC N2P"
-      },
-      "summary": {
-        "zh-TW": "經濟日報報導，市場傳出英特爾因自家產能不足，Nova Lake主流與高階運算模組將採台積電2奈米家族N2P製程，入門款仍留在自家18A-P；先前外資估計八至九成運算晶粒由英特爾自製。業界估英特爾2027、2028年仍可望為台積電前七大客戶。台積電表示不評論單一客戶與市場傳聞，英特爾亦未置評。",
-        "en": "Economic Daily News reported market talk that Intel, short of capacity, will put mainstream and high-end Nova Lake compute dies on TSMC's 2nm-family N2P, keeping entry-level dies on its own 18A-P; foreign investors had estimated 80-90% would be made in-house. Industry estimates see Intel remaining a top-seven TSMC customer in 2027-28. TSMC does not comment on rumors; Intel declined comment."
-      },
-      "impact": {
-        "zh-TW": "屬市場傳聞，雙方均未證實。推論：若屬實，台積電先進製程需求與客戶組合可能更集中於2奈米家族，同時反映英特爾自家晶圓代工進度仍有挑戰。",
-        "en": "This is unconfirmed market talk. Inference: if accurate, demand for TSMC's 2nm family could rise further, while it would also signal continuing challenges in Intel's in-house foundry ramp."
-      },
-      "sources": [
-        {
-          "publisher": "經濟日報（聯合新聞網）",
-          "url": "https://money.udn.com/money/story/5612/9952089"
-        }
-      ]
-    },
-    {
-      "id": "nand-flash-price-slump",
-      "category": "economy",
-      "published_date": "2026-12-21",
-      "published_at": "2026-12-21T02:03:00+08:00",
-      "title": {
-        "zh-TW": "快閃記憶體現貨價急跌，NAND晶圓兩週跌近26%、合約價23個月來首降",
-        "en": "Flash spot prices slump: NAND wafers down ~26% in two weeks, contract prices fall for first time in 23 months"
-      },
-      "summary": {
-        "zh-TW": "經濟日報引集邦科技數據，512Gb TLC NAND晶圓現貨均價由11月底12.659美元跌至12月14日9.375美元、跌25.9%；128Gb MLC合約價11月月減8%，為2024年12月以來首跌。深圳華強北部分晶片現貨價跌回一年多前水準。群聯稱逢低加碼備貨、看好明年企業級SSD；威剛稱AI伺服器缺料延緩部分企業SSD拉貨。",
-        "en": "Economic Daily News, citing TrendForce, said 512Gb TLC NAND wafer spot prices fell 25.9% from $12.659 at end-November to $9.375 on Dec 14, and 128Gb MLC contract prices fell 8% m/m in November, the first drop since Dec 2024. Some Huaqiangbei spot prices are back to year-ago levels. Phison plans to stock up on dips; ADATA said AI server part shortages delayed some enterprise SSD orders."
-      },
-      "impact": {
-        "zh-TW": "價格數據為已公布事實；明年需求看法屬業者預期。推論：消費性NAND走弱可能壓抑模組廠庫存評價與毛利，但企業級SSD需求能否延續將決定後續價格方向。",
-        "en": "The price data are published facts; next year's demand views are company expectations. Inference: weak consumer NAND may pressure module makers' inventory values and margins, while enterprise SSD demand will shape the price direction."
-      },
-      "sources": [
-        {
-          "publisher": "經濟日報（聯合新聞網）",
-          "url": "https://money.udn.com/money/story/5612/9952114"
-        }
-      ]
-    },
-    {
-      "id": "taiwan-export-orders-nov-preview",
-      "category": "economy",
       "published_date": "2026-12-20",
-      "published_at": "2026-12-20T00:35:00+08:00",
+      "published_at": "2026-12-20T17:48:00+08:00",
       "title": {
-        "zh-TW": "經濟部22日公布11月外銷訂單，預估年增約六成、全年將破1.1兆美元",
-        "en": "MOEA to release November export orders Dec 22; forecasts ~60% growth and a record $1.1tn year"
+        "zh-TW": "華碩施崇棠：主動暫停部分東南亞AI伺服器出貨並申請出口許可",
+        "en": "ASUS chairman: some Southeast Asia AI server shipments paused voluntarily pending export approvals"
       },
       "summary": {
-        "zh-TW": "經濟日報報導，經濟部預估11月外銷訂單1,150億至1,187億美元，年增57.6%至62.7%，可望連22個月成長、連四個月逾千億美元；全年可望突破1.1兆美元創新高，但要達1.2兆美元有難度。10月接單1,238.2億美元創單月新高。廠商動向指數49.3、資通訊47.8，顯示11月可能較10月下滑；經濟部稱美國晶片管制影響有限。",
-        "en": "Economic Daily News said the MOEA forecasts November export orders of $115.0-118.7bn, up 57.6-62.7% y/y, which would be a 22nd straight month of growth and a fourth month above $100bn; full-year orders should top a record $1.1tn, though $1.2tn looks hard. October hit a record $123.82bn. A survey index of 49.3 (ICT 47.8) points to a dip from October; the MOEA sees limited impact from US chip curbs."
+        "zh-TW": "科技新報報導，華碩董事長施崇棠尾牙前受訪表示，公司主動暫停部分東南亞專案出貨並申請出口許可，供貨優先轉向需求強勁的歐美雲端客戶；他否認輝達要求華碩停止出貨，稱伺服器在法規下正常出貨，內部設有出口合規審查與客戶盡職調查。他表示AI伺服器訂單與客戶數快速成長，主要新雲客戶已達與CoreWeave同級，但未具名。",
+        "en": "TechNews said ASUS chairman Jonney Shih told reporters the firm voluntarily paused some Southeast Asian projects to seek export approvals, shifting supply to strong US and European cloud demand. He denied Nvidia ordered a halt, saying shipments continue under the rules with internal compliance checks. He said AI server orders and customer count are growing fast."
       },
       "impact": {
-        "zh-TW": "數據為官方預估，實際結果待22日公布。推論：AI相關接單仍是主要動能，若月減幅度擴大或手機訂單轉弱，市場可能重新檢視明年出口成長的延續性。",
-        "en": "These are official forecasts; actual data come Dec 22. Inference: AI-related orders remain the main driver; a larger monthly dip or weaker phone orders could prompt markets to reassess export momentum into next year."
+        "zh-TW": "暫停部分出貨與否認被要求停貨均為公司說法。推論：東南亞轉運疑慮使出口合規成為AI伺服器廠的新變數，短期出貨節奏與地區組合可能調整；訂單成長為經營層描述，尚未以財報數字驗證。",
+        "en": "The partial pause and the denial are company statements. Inference: transshipment concerns make export compliance a new variable for AI server makers, possibly shifting near-term shipment timing and regional mix; order growth is management's description, not yet shown in reported results."
       },
       "sources": [
         {
-          "publisher": "經濟日報（聯合新聞網）",
-          "url": "https://money.udn.com/money/story/10869/9950783"
+          "publisher": "科技新報 TechNews",
+          "url": "https://cdnfinance.technews.tw/2026/12/20/asus-jonney-shih/"
+        }
+      ]
+    },
+    {
+      "id": "wistron-ai-capex-22b",
+      "category": "ai",
+      "published_date": "2026-12-19",
+      "published_at": "2026-12-19T13:00:00+08:00",
+      "title": {
+        "zh-TW": "緯創董事會通過約223億元投資，擴充台美墨越AI與網通產能",
+        "en": "Wistron board approves about NT$22.3 billion to expand AI and networking capacity"
+      },
+      "summary": {
+        "zh-TW": "科技新報報導，緯創18日董事會通過國內外投資與資本支出合計約223.45億元，包括新竹縣次世代AI產品資本支出107億元、購置台南廠房上限5.9億元、增資美國加州子公司1.67億美元、德州資本支出1.08億美元、墨西哥增資1800萬美元，以及越南網通產能約4063萬美元，目標強化AI伺服器研發製造與北美在地生產。",
+        "en": "TechNews said Wistron's board on Dec 18 approved about NT$22.35 billion in investment: NT$10.7 billion in Hsinchu for next-gen AI products, a Tainan plant up to NT$590 million, US$167 million for a California unit, US$108 million capex in Texas, US$18 million for Mexico and about US$40.6 million for Vietnam networking capacity, to expand AI server and North American output."
+      },
+      "impact": {
+        "zh-TW": "董事會決議為事實；訂單能見度至2028年屬市場預期，非公司保證。推論：AI伺服器代工廠持續擴大北美與台灣產能，反映雲端客戶在地化需求，但資本支出上升也提高折舊與需求放緩時的稼動風險。",
+        "en": "The board approval is fact; order visibility to 2028 is a market expectation, not a company guarantee. Inference: AI server makers keep expanding North American and Taiwan capacity for cloud localization, but rising capex also raises depreciation and utilization risk if demand slows."
+      },
+      "sources": [
+        {
+          "publisher": "科技新報 TechNews",
+          "url": "https://finance.technews.tw/2026/12/19/wistron-splashes-nt22-3-billion-to-expand-global-ai-footprint"
+        }
+      ]
+    },
+    {
+      "id": "cathay-optimism-index-dec",
+      "category": "economy",
+      "published_date": "2026-12-21",
+      "published_at": "2026-12-21T14:31:00+08:00",
+      "title": {
+        "zh-TW": "國泰金調查：12月景氣現況樂觀指數降至-20.1，創4月來最低",
+        "en": "Cathay poll: December current-economy optimism index falls to -20.1, lowest since April"
+      },
+      "summary": {
+        "zh-TW": "Focus Taiwan報導，國泰金控12月1至7日調查（有效樣本12,163份）顯示，景氣現況樂觀指數由-6.3降至-20.1，景氣展望指數則由-1.0回升至4.8。受訪者預估2027年通膨2.29%、高於政府1.96%，經濟成長5.86%、低於主計總處6.51%。54%預期明年經常性薪資上升，57%預期年終獎金1至3個月。國泰歸因AI發展放緩疑慮及美伊戰爭推升聯準會升息壓力。",
+        "en": "Focus Taiwan reported a Cathay Financial survey (Dec 1-7, 12,163 responses): the current-economy optimism index fell to -20.1 from -6.3, while the outlook index rose to 4.8 from -1.0. Respondents see 2027 inflation at 2.29%, above the official 1.96%, and growth at 5.86%, below DGBAS's 6.51%. Cathay cited AI slowdown worries and the US-Iran war adding Fed hike pressure."
+      },
+      "impact": {
+        "zh-TW": "調查數據為事實，屬民眾感受而非官方統計。推論：現況悲觀但展望回升，反映對AI循環與通膨的分歧；若通膨預期高於官方，可能強化市場對央行升息的關注，內需消費與耐久財支出值得追蹤。",
+        "en": "The survey figures are fact but reflect sentiment, not official data. Inference: gloomy current views alongside a better outlook show split views on the AI cycle and inflation; above-official inflation expectations may sharpen focus on central bank hikes, with durable-goods spending worth watching."
+      },
+      "sources": [
+        {
+          "publisher": "Focus Taiwan (CNA)",
+          "url": "https://focustaiwan.tw/business/202612210010"
         }
       ]
     }
@@ -133,43 +133,66 @@
         "en": "TSMC"
       },
       "sector": {
-        "zh-TW": "晶圓代工",
-        "en": "Foundry"
+        "zh-TW": "半導體／晶圓代工",
+        "en": "Semiconductors / Foundry"
       },
       "reason": {
-        "zh-TW": "報導指市場傳英特爾擴大以N2P生產Nova Lake運算模組（台積電未證實）；參院法案若限制對中設備與維修，報導認為中國晶圓廠追趕先進製程難度增加。",
-        "en": "Reports cite market talk that Intel will move more Nova Lake dies to N2P (unconfirmed by TSMC); the Senate bills, if enacted, may make it harder for Chinese foundries to catch up at advanced nodes, per the report."
+        "zh-TW": "報導直接提及法案要求出口許可不得排擠美國客戶的代工產能，觀察先進製程產能分配規則與客戶組合是否需要調整。",
+        "en": "The report directly cites the bill's requirement that export licenses not displace foundry capacity reserved for US customers; watch whether advanced-node allocation and customer mix need adjusting."
       },
       "risk": {
-        "zh-TW": "英特爾轉單屬傳聞、可能變動；出口管制擴大與客戶集中度仍為不確定因素。",
-        "en": "The Intel orders are rumors and may change; widening export controls and customer concentration remain uncertainties."
+        "zh-TW": "法案尚待簽署與細則，實際約束程度未知；美中報復性措施或協議到期可能增加營運與合規不確定性。",
+        "en": "The bill awaits signature and rules, so its real bite is unknown; US-China retaliation or an expiring trade deal could add operating and compliance uncertainty."
       },
       "article_ids": [
-        "intel-tsmc-n2p-nova-lake",
-        "us-senate-chip-export-bills"
+        "us-house-passes-chip-export-act"
       ],
       "relationship": "direct"
     },
     {
-      "symbol": "2317.TW",
+      "symbol": "2357.TW",
       "name": {
-        "zh-TW": "鴻海",
-        "en": "Hon Hai"
+        "zh-TW": "華碩",
+        "en": "ASUS"
       },
       "sector": {
-        "zh-TW": "電子代工／AI伺服器",
-        "en": "EMS / AI servers"
+        "zh-TW": "電腦及週邊／AI伺服器",
+        "en": "Computers / AI servers"
       },
       "reason": {
-        "zh-TW": "報導點名鴻海等AI伺服器廠，若晶片安全相關法案成法，可能須協助客戶追蹤晶片流向或監控庫存；可觀察眾院表決與施行細則。",
-        "en": "The report names Hon Hai among AI server makers that may need to help customers track chips or monitor inventory if the chip-security bills become law; watch the House vote and implementing rules."
+        "zh-TW": "董事長證實主動暫停部分東南亞AI伺服器出貨並申請許可，供貨轉向歐美雲端客戶，觀察出貨節奏與地區組合變化。",
+        "en": "The chairman confirmed a voluntary pause of some Southeast Asian AI server shipments pending approvals, with supply shifting to US and European clouds; watch shipment timing and regional mix."
       },
       "risk": {
-        "zh-TW": "法案尚未成法、細節未定；合規成本上升與出貨流程拉長可能影響營運節奏。",
-        "en": "The bills are not law and details are unsettled; higher compliance costs and longer shipment processes could affect operations."
+        "zh-TW": "出口許可結果與時程未定，轉運疑慮若擴大可能影響客戶關係；新雲客戶未具名，需求可見度有限。",
+        "en": "License outcomes and timing are uncertain; wider transshipment concerns could strain customer ties, and unnamed neocloud clients limit demand visibility."
       },
       "article_ids": [
-        "us-senate-chip-export-bills"
+        "asus-pauses-sea-server-shipments",
+        "jensen-huang-yearend-letter"
+      ],
+      "relationship": "direct"
+    },
+    {
+      "symbol": "3231.TW",
+      "name": {
+        "zh-TW": "緯創",
+        "en": "Wistron"
+      },
+      "sector": {
+        "zh-TW": "電腦及週邊／AI伺服器代工",
+        "en": "Computers / AI server manufacturing"
+      },
+      "reason": {
+        "zh-TW": "董事會通過約223億元投資，擴充新竹、美國、墨西哥與越南產能，觀察AI伺服器與網通產能落地進度。",
+        "en": "Its board approved about NT$22.3 billion to expand capacity in Hsinchu, the US, Mexico and Vietnam; watch progress of AI server and networking capacity."
+      },
+      "risk": {
+        "zh-TW": "資本支出上升帶來折舊壓力；訂單能見度屬市場預期，若雲端客戶放緩投資，新產能稼動率可能不如預期。",
+        "en": "Higher capex adds depreciation pressure; order visibility is a market expectation, and slower cloud spending could leave new capacity underused."
+      },
+      "article_ids": [
+        "wistron-ai-capex-22b"
       ],
       "relationship": "direct"
     },
@@ -180,68 +203,46 @@
         "en": "Quanta Computer"
       },
       "sector": {
-        "zh-TW": "AI伺服器",
-        "en": "AI servers"
+        "zh-TW": "電腦及週邊／AI伺服器代工",
+        "en": "Computers / AI server manufacturing"
       },
       "reason": {
-        "zh-TW": "報導點名廣達可能須配合晶片追蹤或庫存監控。另輝達研議持有伺服器並分潤租金，若實施可能改變伺服器採購與融資結構，此部分屬產業推論。",
-        "en": "The report names Quanta as possibly needing to support chip tracking or inventory monitoring. Separately, Nvidia's reported server-ownership rental model could change server procurement and financing if adopted; that part is an industry inference."
+        "zh-TW": "產業推論：作為輝達平台AI伺服器組裝廠，晶片出口法案與輝達強化法遵可能影響客戶審查與出貨流程，觀察合規要求變化。",
+        "en": "Industry inference: as an AI server assembler on Nvidia platforms, the export bill and Nvidia's tighter compliance may affect customer screening and shipping; watch compliance changes."
       },
       "risk": {
-        "zh-TW": "輝達新模式未經證實、條款未定，不代表訂單變化；出口管制趨嚴可能影響交付時程。",
-        "en": "Nvidia's model is unconfirmed with unsettled terms and implies no order change; tighter export controls may affect delivery timing."
+        "zh-TW": "報導未直接提及廣達，影響程度為推論；法規細則、客戶拉貨節奏與AI投資循環變化都可能使實際情況不同。",
+        "en": "Quanta is not named in the reports, so the effect is inferred; rule details, customer pull-ins and the AI capex cycle could make outcomes differ."
       },
       "article_ids": [
-        "us-senate-chip-export-bills",
-        "nvidia-gpu-rental-model"
+        "us-house-passes-chip-export-act",
+        "jensen-huang-yearend-letter"
       ],
-      "relationship": "direct"
+      "relationship": "industry_inference"
     },
     {
-      "symbol": "2451.TW",
+      "symbol": "2317.TW",
       "name": {
-        "zh-TW": "創見",
-        "en": "Transcend"
+        "zh-TW": "鴻海",
+        "en": "Hon Hai (Foxconn)"
       },
       "sector": {
-        "zh-TW": "記憶體模組",
-        "en": "Memory modules"
+        "zh-TW": "其他電子／AI伺服器",
+        "en": "Electronics / AI servers"
       },
       "reason": {
-        "zh-TW": "報導引述創見董事長表示，約一年低價庫存已在第二、三季消化，第三季毛利率季減；NAND現貨與合約價轉跌，可觀察庫存評價與毛利變化。",
-        "en": "The report quotes Transcend's chairman saying about a year of low-cost inventory was used up in Q2-Q3 and Q3 gross margin fell q/q; with NAND spot and contract prices falling, watch inventory valuation and margins."
+        "zh-TW": "產業推論：鴻海為大型AI伺服器供應商，同業擴產與出口合規趨嚴並行，觀察其北美產能與出貨文件管理是否受影響。",
+        "en": "Industry inference: Hon Hai is a major AI server supplier; with peers expanding capacity and export compliance tightening, watch its North American capacity and shipping controls."
       },
       "risk": {
-        "zh-TW": "消費性NAND需求疲弱、價格續跌可能壓縮毛利並帶來存貨跌價損失。",
-        "en": "Weak consumer NAND demand and further price declines could squeeze margins and bring inventory write-downs."
+        "zh-TW": "報導未直接提及鴻海，關聯為推論；同業擴產可能加劇競爭，美中貿易措施與匯率也可能影響獲利。",
+        "en": "Hon Hai is not named in the reports, so the link is inferred; peer expansion may intensify competition, and US-China trade measures and FX could weigh on margins."
       },
       "article_ids": [
-        "nand-flash-price-slump"
+        "wistron-ai-capex-22b",
+        "us-house-passes-chip-export-act"
       ],
-      "relationship": "direct"
-    },
-    {
-      "symbol": "2337.TW",
-      "name": {
-        "zh-TW": "旺宏",
-        "en": "Macronix"
-      },
-      "sector": {
-        "zh-TW": "記憶體（NOR／NAND）",
-        "en": "Memory (NOR/NAND)"
-      },
-      "reason": {
-        "zh-TW": "報導將旺宏列為快閃記憶體價格回落可能受不利影響的台廠之一，文中並以NOR Flash現貨價大幅回落為例；可觀察報價與庫存變化。",
-        "en": "The report lists Macronix among Taiwan firms that could be hurt by falling flash prices, citing a sharp drop in a NOR Flash spot price as an example; watch pricing and inventory trends."
-      },
-      "risk": {
-        "zh-TW": "報導未引述旺宏說法；現貨價波動大，若跌勢延續至合約價，營收與獲利可能承壓。",
-        "en": "The report has no Macronix comment; spot prices are volatile and if declines spread to contract prices, revenue and profit may come under pressure."
-      },
-      "article_ids": [
-        "nand-flash-price-slump"
-      ],
-      "relationship": "direct"
+      "relationship": "industry_inference"
     }
   ]
 }
