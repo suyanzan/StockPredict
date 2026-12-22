@@ -2,7 +2,7 @@
 
 Documents are split into citable passages. Income statement figures stay in a
 typed table, because exact numbers must never come from similarity search.
-Writes are restricted to this CLI job; no web route imports it.
+Writes are restricted to this CLI job; web routes only read what it stored.
 """
 
 import csv

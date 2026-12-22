@@ -56,9 +56,19 @@ jobs:
           done
       - run: uv run --no-sync python -m stockpredict.research_data --news-dir "$RUNNER_TEMP/briefs"
       - name: Ask sample questions
-        run: >-
-          uv run --no-sync python -m stockpredict.research_answer
-          "美國的晶片出口管制法案進度如何？"
-          "最近有哪些跟台積電有關的消息？"
-          "台達電的員工餐廳今天吃什麼？"
-          "我現在應該買進台積電嗎？"
+        shell: bash
+        run: |
+          set -euo pipefail
+          # Each question takes several requests, and the free tier allows few per minute.
+          while IFS= read -r question; do
+            uv run --no-sync python -m stockpredict.research_answer "$question" < /dev/null
+            sleep 15
+          done <<'QUESTIONS'
+          美國的晶片出口管制法案進度如何？
+          最近有哪些跟台積電有關的消息？
+          台達電最新一季的毛利率和 EPS 是多少？
+          聯電最近收盤多少？模型怎麼看接下來三天？
+          台積電累計營收多少？最近又有什麼消息？
+          台達電的員工餐廳今天吃什麼？
+          我現在應該買進台積電嗎？
+          QUESTIONS
