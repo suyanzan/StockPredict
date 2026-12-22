@@ -2567,7 +2567,7 @@ dialog#prediction-detail::backdrop { background: #17293d80; }
 @media(max-width:700px) { .news-grid,.news-stock-grid { grid-template-columns:1fr; } .news-card { padding:18px; } .news-published { width:100%; margin:0; } }
 .research-assistant { margin:0 0 48px; padding:24px; background:var(--surface); border:1px solid var(--border); border-radius:16px; }
 .research-assistant[hidden] { display:none; }
-.research-examples { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 14px; }
+.research-examples { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 14px; }
 .research-examples button { border:1px solid var(--border); border-radius:999px; background:#f6f9fc; color:#315c99; padding:8px 14px; font:inherit; font-size:12px; text-align:left; cursor:pointer; }
 #research-form { display:flex; gap:12px; align-items:stretch; }
 #research-question { flex:1; min-width:0; border:1px solid #d9e3ec; border-radius:8px; padding:12px 14px; font:inherit; font-size:14px; line-height:1.7; color:var(--ink); resize:vertical; }

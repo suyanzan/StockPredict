@@ -17,7 +17,7 @@
       "research.loading": "查資料中，通常需要數秒到一分鐘…",
       "research.example1": "最近有哪些跟台積電有關的消息？",
       "research.example2": "台達電最新一季的毛利率和 EPS 是多少？",
-      "research.example3": "聯電昨天收盤多少？模型怎麼看接下來五天？",
+      "research.example3": "聯電最近收盤多少？模型怎麼看接下來五天？",
       "research.no_answer": "目前收集的公開資料無法回答這個問題。買賣建議也不在回答範圍內。",
       "research.unavailable": "資料來源暫時無法使用，這題沒有查到足夠資料，請稍後再試。",
       "research.incomplete": "部分資料來源暫時無法使用，這個回答可能不完整。",
