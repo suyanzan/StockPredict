@@ -3,7 +3,7 @@ from datetime import date, datetime, timezone
 
 import pytest
 
-from stockpredict import gemini
+from stockpredict import gemini, research_filings
 from stockpredict import research_data as research
 
 NOW = datetime(2026, 12, 22, 15, tzinfo=timezone.utc)
@@ -174,6 +174,8 @@ def test_one_failed_source_keeps_the_others(research_database, monkeypatch, tmp_
     def download(url):
         if url == research.ANNOUNCEMENTS_URL:
             raise OSError("secret detail")
+        if url == research_filings.DELTA_PAGE:
+            return b"<html>redesigned page</html>"
         return income_csv()
 
     def embed(documents):
@@ -184,5 +186,6 @@ def test_one_failed_source_keeps_the_others(research_database, monkeypatch, tmp_
     report = research.run(tmp_path, NOW)
     assert report["announcements"] == {"status": "failed", "error": "OSError"}
     assert report["news"] == {"status": "ok", "found": 1, "changed": 1}
+    assert report["delta_calls"] == {"status": "failed", "error": "ValueError"}
     assert report["financials"] == {"status": "ok", "found": 3, "changed": 3}
     assert report["index"] == {"status": "failed", "error": "rate_limited"}

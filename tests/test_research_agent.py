@@ -1,6 +1,7 @@
 import io
 import json
 from datetime import date, datetime, timedelta, timezone
+from urllib.error import HTTPError
 
 import pytest
 from fastapi.testclient import TestClient
@@ -116,6 +117,11 @@ def test_answer_without_looking_anything_up_is_not_shown(model):
     assert research_answer.answer("毛利率？")["status"] == "no_answer"
 
 
+def test_source_marks_typed_by_the_model_are_removed():
+    reply = {"answerable": True, "statements": [{"text": "漲 1% [3, 4]。[1]", "sources": [1]}]}
+    assert research_answer.cited_statements(reply, 1) == [{"text": "漲 1%。", "sources": [1]}]
+
+
 def test_unanswerable_reply_drops_its_statements(model):
     model([submit(("應該買。", [1]), answerable=False)])
     result = research_answer.answer("該買嗎？")
@@ -187,6 +193,25 @@ def test_truncated_or_empty_turns_are_errors(monkeypatch):
         monkeypatch.setattr(gemini, "_post", lambda *a, c=candidate, **k: {"candidates": [c]})
         with pytest.raises(gemini.GeminiError, match=code):
             gemini.generate_calls("s", [], [])
+
+
+def test_short_overloads_are_retried(monkeypatch):
+    waits = []
+    turn = {"parts": [submit()]}
+    good = json.dumps({"candidates": [{"finishReason": "STOP", "content": turn}]}).encode()
+    outcomes = [503, 503, 503, good]
+
+    def urlopen(request, timeout):
+        outcome = outcomes.pop(0)
+        if outcome == 503:
+            raise HTTPError(request.full_url, 503, "overloaded", {}, io.BytesIO())
+        return io.BytesIO(outcome)
+
+    monkeypatch.setenv("GEMINI_API_KEY", "test-key")
+    monkeypatch.setattr(gemini, "urlopen", urlopen)
+    monkeypatch.setattr(gemini, "_sleep", waits.append)
+    assert gemini.generate_calls("s", [], [])[0] == turn
+    assert waits == [2, 5, 10]
 
 
 def test_the_same_item_keeps_its_number(tool):
@@ -313,9 +338,10 @@ def test_limits_reset_at_taipei_midnight(database):
         assert research_api.claim(connection, "a", after) == (None, 4)
 
 
-def test_failed_first_question_keeps_the_browser_identity(client, monkeypatch):
+@pytest.mark.parametrize("code", ["rate_limited", "http_503"])
+def test_failed_first_question_keeps_the_browser_identity(client, monkeypatch, code):
     def fail(question):
-        raise gemini.GeminiError("rate_limited")
+        raise gemini.GeminiError(code)
 
     monkeypatch.setattr(research_answer, "answer", fail)
     response = post(client)

@@ -18,7 +18,7 @@ from urllib.request import Request, urlopen
 import psycopg
 from psycopg.types.json import Jsonb
 
-from stockpredict import gemini, research_search, scoreboard
+from stockpredict import gemini, research_filings, research_search, scoreboard
 from stockpredict.daily_news import validate_brief
 
 COMPANIES = {"2303": "聯電", "2330": "台積電", "2308": "台達電"}
@@ -190,7 +190,7 @@ def save_documents(connection, documents, now):
     """Insert new documents and replace changed ones; unchanged passages stay untouched."""
     changed = 0
     for item in documents:
-        passages = split_passages(item["text"])
+        passages = split_passages(item["text"], item.get("passage_chars", PASSAGE_CHARS))
         if not passages:
             raise ValueError("Document without text")
         content = json.dumps([item["title"], item["symbols"], item["url"], passages])
@@ -271,6 +271,7 @@ def run(news_dir, now=None):
             lambda: parse_briefs([path.read_bytes() for path in Path(news_dir).glob("*.json")]),
             save_documents,
         ),
+        "delta_calls": (lambda: research_filings.delta_transcripts(download), save_documents),
         "financials": (lambda: parse_financials(download(FINANCIALS_URL)), save_financials),
     }
     with scoreboard.connect() as connection:

@@ -8,7 +8,7 @@
 
 | 工具 | 內容 |
 |---|---|
-| `search_documents` | 搜尋新聞整理與重大訊息（[RAG](RESEARCH_RAG.md)） |
+| `search_documents` | 搜尋新聞整理、重大訊息與法說會紀要（[RAG](RESEARCH_RAG.md)） |
 | `income_statement` | 最新一季損益表，累計與單季分開寫 |
 | `closing_price` | 證交所最近一個交易日的收盤價 |
 | `price_forecast` | Ridge AR(5) 預測，一定附上回測有沒有優於簡單基準 |
@@ -36,4 +36,4 @@
 
 ## 驗證
 
-`tests/test_research_agent.py` 用假的 Gemini 回應，不花額度。GitHub Actions 的 **Check research answers with Gemini** 用真實 Gemini、真實股價和拋棄式資料庫回答七題，包含兩題應該拒答的問題。
+`tests/test_research_agent.py` 用假的 Gemini 回應，不花額度。GitHub Actions 的 **Check research answers with Gemini** 用真實 Gemini、真實股價和拋棄式資料庫回答九題，包含兩題應該拒答的問題。

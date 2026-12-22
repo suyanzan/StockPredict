@@ -29,11 +29,17 @@ _SYMBOL = {
 DECLARATIONS = [
     {
         "name": "search_documents",
-        "description": "搜尋新聞整理與公司重大訊息的段落。問事件、原因、產品或產業動態時使用。",
+        "description": (
+            "搜尋新聞整理、公司重大訊息與法說會紀要（英文）的段落。"
+            "問事件、原因、產品、展望或管理層說法時使用。"
+        ),
         "parameters": {
             "type": "object",
             "properties": {
-                "query": {"type": "string", "description": "完整的中文搜尋句，不要只給代碼"},
+                "query": {
+                    "type": "string",
+                    "description": "完整的搜尋句，不要只給代碼。找法說會內容時中英文並列",
+                },
                 "symbol": {**_SYMBOL, "description": "只看單一公司時才填。產業消息不要填"},
             },
             "required": ["query"],
