@@ -1,126 +1,134 @@
 {
   "version": 1,
   "status": "ready",
-  "brief_date": "2026-12-22",
-  "generated_at": "2026-12-22T07:44:42+08:00",
+  "brief_date": "2026-12-23",
+  "generated_at": "2026-12-23T07:50:05+08:00",
   "articles": [
     {
-      "id": "us-house-passes-chip-export-act",
-      "category": "ai",
-      "published_date": "2026-12-22",
-      "published_at": "2026-12-22T07:25:00+08:00",
+      "id": "us-chip-stocks-sox-slump",
+      "category": "economy",
+      "published_date": "2026-12-23",
+      "published_at": "2026-12-23T07:10:00+08:00",
       "title": {
-        "zh-TW": "美眾院331比0通過晶片出口管制法案，送交總統簽署",
-        "en": "US House passes chip export-control act 331-0, sending it to the president"
+        "zh-TW": "美股晶片股重挫，費半跌4.57%，台積電ADR跌約3%",
+        "en": "US chip stocks slump as SOX falls 4.57%; TSMC ADR drops about 3%"
       },
       "summary": {
-        "zh-TW": "經濟日報編譯外電報導，美眾院21日以331票對0票通過出口管制現代化法案，參院20日已無異議通過，下一步送川普簽署。依報導，法案禁止最先進AI晶片銷往中國，可出口晶片對中國與澳門銷量不得超過美國市場供應量的50%，並限制陸企透過海外雲端取得先進算力；申請許可須證明不會排擠美國客戶訂單與代工產能。ASML等設備股21日下跌，中國外交部表示將採取堅決措施。",
-        "en": "EDN, citing the FT, said the US House passed the Export Controls Modernization Act 331-0 on Dec 21 after Senate approval; it goes to President Trump. It bans top AI chips for China, caps China and Macau sales of exportable chips at 50% of US supply, curbs access via overseas clouds, and requires licensees not to displace US orders or foundry capacity. Tool stocks fell."
+        "zh-TW": "經濟日報綜合外電，美股22日四大指數收黑，費城半導體指數跌462.98點（4.57%）至9,662.64，那斯達克跌1.08%、標普500跌0.42%並終止四連漲。輝達跌4.6%、超微跌5.8%、美光跌3.3%。報導指主因為眾院通過晶片出口管制法案、北京暗示可能以稀土反制，以及標普調降輝達信評；同日公布的12月消費者信心亦下滑。台積電ADR跌約3.06%，日月光ADR跌4.58%，台指期夜盤跌334點至38,592。",
+        "en": "EDN: US indexes fell Dec 22; the SOX lost 4.57% to 9,662.64, the Nasdaq 1.08% and the S&P 500 0.42%, ending a four-day streak. Nvidia fell 4.6%, AMD 5.8%. Reports cited the House-passed chip export bill, hints of Chinese rare-earth retaliation and S&P's Nvidia downgrade; December consumer confidence also fell. TSMC's ADR lost about 3.06%, ASE's 4.58%; Taiwan night futures lost 334 points."
       },
       "impact": {
-        "zh-TW": "兩院通過為事實，總統簽署與施行細則尚待確認。推論：若成法，輝達對中出貨彈性降低，晶圓代工先進製程須優先保障美國客戶；設備商對中營收與美中1月10日到期的釜山協議延續與否，是後續觀察重點。",
-        "en": "Passage by both chambers is fact; signature and rules are pending. Inference: if enacted, Nvidia's China flexibility shrinks and advanced foundry capacity must put US customers first; tool makers' China revenue and whether the US-China Busan deal expiring Jan 10 is extended are key watch points."
+        "zh-TW": "跌幅與ADR收盤為已發生事實。推論：台股23日開盤可能受電子權值股與ADR折溢價牽動；法案尚待總統簽署、中方反制措施仍未確認，後續政策細節與北京實際行動是波動來源。",
+        "en": "Closing moves are fact. Inference: Taiwan's Dec 23 open may track the ADR slide in heavyweight tech names. The bill still awaits signature and China's countermeasures are unconfirmed, so policy details and Beijing's actual response remain sources of volatility."
       },
       "sources": [
         {
           "publisher": "聯合新聞網 UDN（經濟日報）",
-          "url": "https://udn.com/news/story/6811/9954482"
+          "url": "https://udn.com/news/story/6811/9956793"
+        },
+        {
+          "publisher": "聯合新聞網 UDN（經濟日報）",
+          "url": "https://udn.com/news/story/6811/9956801"
         }
       ]
     },
     {
-      "id": "jensen-huang-yearend-letter",
+      "id": "sp-cuts-nvidia-rating",
       "category": "ai",
-      "published_date": "2026-12-22",
-      "published_at": "2026-12-22T04:43:00+08:00",
+      "published_date": "2026-12-23",
+      "published_at": "2026-12-23T03:31:00+08:00",
       "title": {
-        "zh-TW": "黃仁勳年終信向員工致歉，輝達增設法遵長與國安委員會",
-        "en": "Jensen Huang apologizes in year-end letter; Nvidia adds compliance chief and security committee"
+        "zh-TW": "標普將輝達長期信評降至AA-，展望負面",
+        "en": "S&P cuts Nvidia's long-term rating to AA- with a negative outlook"
       },
       "summary": {
-        "zh-TW": "中央社引述紐約時報取得的信件報導，輝達執行長黃仁勳在年終信中為個人行為對員工造成的傷害致歉，承諾成為更好的領導者。輝達將強化內控以保護技術，正招聘新任法遵長，董事會近期成立法遵與國家安全委員會。此前美國議員質疑其私人關係構成國安風險。信中也敦促員工在AI保持領先，並提及Vera Rubin晶片與AI PC等產品。",
-        "en": "CNA, citing a letter obtained by The New York Times, said Nvidia CEO Jensen Huang apologized to staff for harm from his personal conduct and pledged to lead better. Nvidia is tightening internal controls, hiring a chief compliance officer, and its board formed a compliance and national security committee after US lawmakers called his private relationship a security risk."
+        "zh-TW": "中央社綜合法新社與CNBC報導，標普全球評級將輝達長期信用評等由AA調降一級至AA-，展望負面。標普11月下旬已將輝達列入負向觀察名單，此次點名與執行長黃仁勳相關的高層監督與治理缺失；並表示輝達業務與財務基本面仍強，但可能違反美國出口管制及進行中的調查，構成進一步降評風險。報導未載輝達回應。",
+        "en": "CNA, citing AFP and CNBC, reported that S&P Global Ratings cut Nvidia's long-term rating one notch from AA to AA- with a negative outlook. S&P, which put Nvidia on negative watch in late November, cited senior oversight and governance lapses tied to CEO Jensen Huang. It said fundamentals stay strong, but possible export-control violations and ongoing probes pose further downgrade risk."
       },
       "impact": {
-        "zh-TW": "致歉與治理調整為已發生事實。推論：輝達法遵與出口審查趨嚴，可能延續至供應鏈，台灣AI伺服器廠的客戶審查、出貨文件與交期管理負擔可能增加；領導層爭議對訂單的實際影響尚無證據。",
-        "en": "The apology and governance changes are fact. Inference: tighter compliance and export reviews at Nvidia may extend down the supply chain, adding customer-screening, paperwork and delivery burdens for Taiwan AI server makers; there is no evidence yet of order impact from the leadership controversy."
+        "zh-TW": "降評為事實；是否再降評取決於調查與公司揭露，尚未確定。推論：AA-仍屬高投資等級，短期融資影響有限，但治理疑慮可能放大AI供應鏈評價波動；輝達與相關台廠訂單本身並未因此改變。",
+        "en": "The downgrade is fact; any further cut depends on probes and disclosures. Inference: AA- is still high grade, so near-term funding impact looks limited, but governance worries may amplify valuation swings across the AI supply chain. Nothing reported changes orders at Nvidia or its Taiwan suppliers."
       },
       "sources": [
         {
           "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/aopl/202612220006.aspx"
+          "url": "https://www.cna.com.tw/news/aopl/202612230005.aspx"
         }
       ]
     },
     {
-      "id": "asus-pauses-sea-server-shipments",
-      "category": "ai",
-      "published_date": "2026-12-20",
-      "published_at": "2026-12-20T17:48:00+08:00",
-      "title": {
-        "zh-TW": "華碩施崇棠：主動暫停部分東南亞AI伺服器出貨並申請出口許可",
-        "en": "ASUS chairman: some Southeast Asia AI server shipments paused voluntarily pending export approvals"
-      },
-      "summary": {
-        "zh-TW": "科技新報報導，華碩董事長施崇棠尾牙前受訪表示，公司主動暫停部分東南亞專案出貨並申請出口許可，供貨優先轉向需求強勁的歐美雲端客戶；他否認輝達要求華碩停止出貨，稱伺服器在法規下正常出貨，內部設有出口合規審查與客戶盡職調查。他表示AI伺服器訂單與客戶數快速成長，主要新雲客戶已達與CoreWeave同級，但未具名。",
-        "en": "TechNews said ASUS chairman Jonney Shih told reporters the firm voluntarily paused some Southeast Asian projects to seek export approvals, shifting supply to strong US and European cloud demand. He denied Nvidia ordered a halt, saying shipments continue under the rules with internal compliance checks. He said AI server orders and customer count are growing fast."
-      },
-      "impact": {
-        "zh-TW": "暫停部分出貨與否認被要求停貨均為公司說法。推論：東南亞轉運疑慮使出口合規成為AI伺服器廠的新變數，短期出貨節奏與地區組合可能調整；訂單成長為經營層描述，尚未以財報數字驗證。",
-        "en": "The partial pause and the denial are company statements. Inference: transshipment concerns make export compliance a new variable for AI server makers, possibly shifting near-term shipment timing and regional mix; order growth is management's description, not yet shown in reported results."
-      },
-      "sources": [
-        {
-          "publisher": "科技新報 TechNews",
-          "url": "https://cdnfinance.technews.tw/2026/12/20/asus-jonney-shih/"
-        }
-      ]
-    },
-    {
-      "id": "wistron-ai-capex-22b",
-      "category": "ai",
-      "published_date": "2026-12-19",
-      "published_at": "2026-12-19T13:00:00+08:00",
-      "title": {
-        "zh-TW": "緯創董事會通過約223億元投資，擴充台美墨越AI與網通產能",
-        "en": "Wistron board approves about NT$22.3 billion to expand AI and networking capacity"
-      },
-      "summary": {
-        "zh-TW": "科技新報報導，緯創18日董事會通過國內外投資與資本支出合計約223.45億元，包括新竹縣次世代AI產品資本支出107億元、購置台南廠房上限5.9億元、增資美國加州子公司1.67億美元、德州資本支出1.08億美元、墨西哥增資1800萬美元，以及越南網通產能約4063萬美元，目標強化AI伺服器研發製造與北美在地生產。",
-        "en": "TechNews said Wistron's board on Dec 18 approved about NT$22.35 billion in investment: NT$10.7 billion in Hsinchu for next-gen AI products, a Tainan plant up to NT$590 million, US$167 million for a California unit, US$108 million capex in Texas, US$18 million for Mexico and about US$40.6 million for Vietnam networking capacity, to expand AI server and North American output."
-      },
-      "impact": {
-        "zh-TW": "董事會決議為事實；訂單能見度至2028年屬市場預期，非公司保證。推論：AI伺服器代工廠持續擴大北美與台灣產能，反映雲端客戶在地化需求，但資本支出上升也提高折舊與需求放緩時的稼動風險。",
-        "en": "The board approval is fact; order visibility to 2028 is a market expectation, not a company guarantee. Inference: AI server makers keep expanding North American and Taiwan capacity for cloud localization, but rising capex also raises depreciation and utilization risk if demand slows."
-      },
-      "sources": [
-        {
-          "publisher": "科技新報 TechNews",
-          "url": "https://finance.technews.tw/2026/12/19/wistron-splashes-nt22-3-billion-to-expand-global-ai-footprint"
-        }
-      ]
-    },
-    {
-      "id": "cathay-optimism-index-dec",
+      "id": "taiwan-export-orders-nov-record",
       "category": "economy",
-      "published_date": "2026-12-21",
-      "published_at": "2026-12-21T14:31:00+08:00",
+      "published_date": "2026-12-22",
+      "published_at": "2026-12-22T16:13:00+08:00",
       "title": {
-        "zh-TW": "國泰金調查：12月景氣現況樂觀指數降至-20.1，創4月來最低",
-        "en": "Cathay poll: December current-economy optimism index falls to -20.1, lowest since April"
+        "zh-TW": "11月外銷訂單1,309.8億美元創單月新高，年增79.4%",
+        "en": "Taiwan's November export orders hit a record US$130.98bn, up 79.4%"
       },
       "summary": {
-        "zh-TW": "Focus Taiwan報導，國泰金控12月1至7日調查（有效樣本12,163份）顯示，景氣現況樂觀指數由-6.3降至-20.1，景氣展望指數則由-1.0回升至4.8。受訪者預估2027年通膨2.29%、高於政府1.96%，經濟成長5.86%、低於主計總處6.51%。54%預期明年經常性薪資上升，57%預期年終獎金1至3個月。國泰歸因AI發展放緩疑慮及美伊戰爭推升聯準會升息壓力。",
-        "en": "Focus Taiwan reported a Cathay Financial survey (Dec 1-7, 12,163 responses): the current-economy optimism index fell to -20.1 from -6.3, while the outlook index rose to 4.8 from -1.0. Respondents see 2027 inflation at 2.29%, above the official 1.96%, and growth at 5.86%, below DGBAS's 6.51%. Cathay cited AI slowdown worries and the US-Iran war adding Fed hike pressure."
+        "zh-TW": "經濟部22日公布，11月外銷訂單1,309.8億美元，年增79.4%、連續22個月成長；前11月累計1兆740億美元，年增60.9%。主因AI需求強勁帶動資通與電子產品接單；來自美國訂單560.1億美元、年增96.9%，中國大陸及香港157.5億美元、年增26.4%。經部預估12月訂單1,231至1,270億美元，全年有望首破1.2兆美元；並稱部分東協伺服器訂單受美方出口許可影響月減，屬短期現象。",
+        "en": "The economy ministry said Nov export orders reached US$130.98bn, up 79.4% y/y and a 22nd monthly gain; Jan-Nov totaled US$1.074tn, up 60.9%, driven by AI demand for ICT and electronics. US orders rose 96.9% to US$56.01bn. It forecast Dec orders of US$123.1-127.0bn, putting the year near US$1.2tn, and called license-related dips in some ASEAN server orders short-term."
       },
       "impact": {
-        "zh-TW": "調查數據為事實，屬民眾感受而非官方統計。推論：現況悲觀但展望回升，反映對AI循環與通膨的分歧；若通膨預期高於官方，可能強化市場對央行升息的關注，內需消費與耐久財支出值得追蹤。",
-        "en": "The survey figures are fact but reflect sentiment, not official data. Inference: gloomy current views alongside a better outlook show split views on the AI cycle and inflation; above-official inflation expectations may sharpen focus on central bank hikes, with durable-goods spending worth watching."
+        "zh-TW": "11月數字為官方已公布事實；12月與全年為經部預估，尚未實現。推論：美國訂單占比高，顯示AI伺服器拉貨仍強，但東協轉運受出口許可限制，後續需觀察許可核發速度及2027年高基期下的成長放緩。",
+        "en": "November data are official; December and full-year figures are ministry forecasts. Inference: the heavy US share points to strong AI server pull-in, but ASEAN routing now needs licenses, so watch approval speed and slower growth off a high 2027 base."
       },
       "sources": [
         {
-          "publisher": "Focus Taiwan (CNA)",
-          "url": "https://focustaiwan.tw/business/202612210010"
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/afe/202612220183.aspx"
+        },
+        {
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/afe/202612220248.aspx"
+        }
+      ]
+    },
+    {
+      "id": "foxconn-kawasaki-robot-jv",
+      "category": "ai",
+      "published_date": "2026-12-22",
+      "published_at": "2026-12-22T16:00:00+08:00",
+      "title": {
+        "zh-TW": "鴻海旗下廣宇攜手川崎重工，在台成立AI機器人合資公司",
+        "en": "Foxconn unit Gwang Yu and Kawasaki Heavy form AI robotics joint venture in Taiwan"
+      },
+      "summary": {
+        "zh-TW": "經濟日報報導，鴻海集團創投基金與旗下廣宇合計持股51%，與川崎重工在台成立AI機器人合資公司。新公司以川崎的工業與人形機器人技術為基礎，先發展標準化半人形機器人，首波應用於智慧工廠與智慧醫院，未來可能延伸至資料中心與半導體。初期營收來自機器人銷售與租賃、自動化整合、維運及AI Agent訂閱；投資金額未揭露。",
+        "en": "EDN reported that Foxconn's group venture fund and its unit Gwang Yu will together hold 51% of an AI robotics joint venture set up in Taiwan with Kawasaki Heavy Industries. Building on Kawasaki's industrial and humanoid robot technology, it will start with standard semi-humanoid robots for smart factories and hospitals, possibly later data centers and chip fabs. Investment size was not disclosed."
+      },
+      "impact": {
+        "zh-TW": "合資成立為已宣布事實；產品量產、營收規模與時程皆未揭露。推論：鴻海在AI伺服器外延伸實體AI布局，廣宇角色由零組件轉向系統整合，但機器人商業化仍處早期，短期財務貢獻難以評估。",
+        "en": "The JV announcement is fact; production, revenue scale and timing are undisclosed. Inference: Foxconn extends beyond AI servers into physical AI and Gwang Yu shifts toward system integration, but robot commercialization is early and near-term financial contribution is hard to gauge."
+      },
+      "sources": [
+        {
+          "publisher": "聯合新聞網 UDN（經濟日報）",
+          "url": "https://udn.com/news/story/7251/9955754"
+        }
+      ]
+    },
+    {
+      "id": "citadel-enterprise-ai-spend",
+      "category": "ai",
+      "published_date": "2026-12-22",
+      "published_at": "2026-12-22T08:02:00+08:00",
+      "title": {
+        "zh-TW": "城堡證券轉看多AI：估12月企業AI支出月增12%，B200租金年增75%",
+        "en": "Citadel Securities turns more upbeat on AI, sees December enterprise AI spend up 12% m/m"
+      },
+      "summary": {
+        "zh-TW": "聯合新聞網綜合報導，城堡證券分析師Frank Flight於12月17日報告中，為入夏以來首度對AI轉趨正面。報告依token用量與價格估算，企業AI支出在持平四個月後，12月可能月增約12%；token加權價格較11月低點上升約60%，主要來自改用更高階模型。輝達B200現貨租金達每小時7.5美元、年初至今漲約75%；AI基礎設施預估本益比由6月高點39.6倍降至18.3倍。",
+        "en": "Per UDN, Citadel Securities' Frank Flight, in a Dec 17 note, turned more positive on AI for the first time since summer. Based on token usage and pricing, he estimated December enterprise AI spending could rise about 12% m/m after four flat months. Token-weighted prices are up about 60% from a November low, mostly from pricier models; Nvidia B200 spot rent hit US$7.50/hour, up about 75% this year."
+      },
+      "impact": {
+        "zh-TW": "內容為券商估算與觀點，並非官方統計或已實現營收。推論：若企業AI支出回升屬實，有助支撐算力需求；但GPU租金上升不保證算力業者獲利，報告與出口管制造成的市場賣壓方向相反，需以後續財報驗證。",
+        "en": "These are broker estimates and views, not official data or realized revenue. Inference: a real pickup in enterprise AI spend would support compute demand, but higher GPU rents do not guarantee provider profits, and the note runs against export-control selling; later earnings must confirm it."
+      },
+      "sources": [
+        {
+          "publisher": "聯合新聞網 UDN",
+          "url": "https://udn.com/news/story/12806/9953454"
         }
       ]
     }
@@ -134,65 +142,87 @@
       },
       "sector": {
         "zh-TW": "半導體／晶圓代工",
-        "en": "Semiconductors / Foundry"
+        "en": "Semiconductors / foundry"
       },
       "reason": {
-        "zh-TW": "報導直接提及法案要求出口許可不得排擠美國客戶的代工產能，觀察先進製程產能分配規則與客戶組合是否需要調整。",
-        "en": "The report directly cites the bill's requirement that export licenses not displace foundry capacity reserved for US customers; watch whether advanced-node allocation and customer mix need adjusting."
+        "zh-TW": "報導直接提及其ADR於22日跌約3.06%，換算溢價約7.22%；觀察台股現貨對ADR跌幅與出口管制消息的反應。",
+        "en": "Coverage directly cites its ADR falling about 3.06% on Dec 22, at a roughly 7.22% premium; watch how Taipei shares absorb the ADR drop and export-control news."
       },
       "risk": {
-        "zh-TW": "法案尚待簽署與細則，實際約束程度未知；美中報復性措施或協議到期可能增加營運與合規不確定性。",
-        "en": "The bill awaits signature and rules, so its real bite is unknown; US-China retaliation or an expiring trade deal could add operating and compliance uncertainty."
+        "zh-TW": "法案細節與總統簽署進度未定、中方反制措施、外資賣超與匯率波動。",
+        "en": "Uncertain bill details and signing, possible Chinese countermeasures, foreign selling and currency swings."
       },
       "article_ids": [
-        "us-house-passes-chip-export-act"
+        "us-chip-stocks-sox-slump"
       ],
       "relationship": "direct"
     },
     {
-      "symbol": "2357.TW",
+      "symbol": "3711.TW",
       "name": {
-        "zh-TW": "華碩",
-        "en": "ASUS"
+        "zh-TW": "日月光投控",
+        "en": "ASE Technology Holding"
       },
       "sector": {
-        "zh-TW": "電腦及週邊／AI伺服器",
-        "en": "Computers / AI servers"
+        "zh-TW": "半導體／封裝測試",
+        "en": "Semiconductors / packaging and testing"
       },
       "reason": {
-        "zh-TW": "董事長證實主動暫停部分東南亞AI伺服器出貨並申請許可，供貨轉向歐美雲端客戶，觀察出貨節奏與地區組合變化。",
-        "en": "The chairman confirmed a voluntary pause of some Southeast Asian AI server shipments pending approvals, with supply shifting to US and European clouds; watch shipment timing and regional mix."
+        "zh-TW": "報導直接提及日月光ADR於22日跌4.58%，換算價略低於台股收盤；觀察封測族群對美股晶片股回檔的連動。",
+        "en": "Coverage directly cites ASE's ADR falling 4.58% on Dec 22, converting slightly below its Taipei close; watch packaging names' link to the US chip pullback."
       },
       "risk": {
-        "zh-TW": "出口許可結果與時程未定，轉運疑慮若擴大可能影響客戶關係；新雲客戶未具名，需求可見度有限。",
-        "en": "License outcomes and timing are uncertain; wider transshipment concerns could strain customer ties, and unnamed neocloud clients limit demand visibility."
+        "zh-TW": "晶片股情緒轉弱、出口管制擴大至供應鏈、先進封裝需求不如預期。",
+        "en": "Weaker chip sentiment, controls widening across the supply chain, softer-than-expected advanced packaging demand."
       },
       "article_ids": [
-        "asus-pauses-sea-server-shipments",
-        "jensen-huang-yearend-letter"
+        "us-chip-stocks-sox-slump"
       ],
       "relationship": "direct"
     },
     {
-      "symbol": "3231.TW",
+      "symbol": "2317.TW",
       "name": {
-        "zh-TW": "緯創",
-        "en": "Wistron"
+        "zh-TW": "鴻海",
+        "en": "Hon Hai (Foxconn)"
       },
       "sector": {
-        "zh-TW": "電腦及週邊／AI伺服器代工",
-        "en": "Computers / AI server manufacturing"
+        "zh-TW": "電子代工／AI伺服器",
+        "en": "EMS / AI servers"
       },
       "reason": {
-        "zh-TW": "董事會通過約223億元投資，擴充新竹、美國、墨西哥與越南產能，觀察AI伺服器與網通產能落地進度。",
-        "en": "Its board approved about NT$22.3 billion to expand capacity in Hsinchu, the US, Mexico and Vietnam; watch progress of AI server and networking capacity."
+        "zh-TW": "報導直接提及鴻海集團創投基金與廣宇合計持股51%，與川崎重工成立AI機器人合資公司，觀察實體AI布局進展。",
+        "en": "Coverage directly names Foxconn's group venture fund, with Gwang Yu, holding 51% of an AI robotics JV with Kawasaki; watch progress in its physical AI push."
       },
       "risk": {
-        "zh-TW": "資本支出上升帶來折舊壓力；訂單能見度屬市場預期，若雲端客戶放緩投資，新產能稼動率可能不如預期。",
-        "en": "Higher capex adds depreciation pressure; order visibility is a market expectation, and slower cloud spending could leave new capacity underused."
+        "zh-TW": "合資金額與營收時程未揭露、機器人商業化早期、AI伺服器出口許可與東協轉運限制。",
+        "en": "Undisclosed JV size and revenue timing, early-stage robot commercialization, AI server export licensing and ASEAN routing limits."
       },
       "article_ids": [
-        "wistron-ai-capex-22b"
+        "foxconn-kawasaki-robot-jv"
+      ],
+      "relationship": "direct"
+    },
+    {
+      "symbol": "2328.TW",
+      "name": {
+        "zh-TW": "廣宇",
+        "en": "Gwang Yu (Pan-International)"
+      },
+      "sector": {
+        "zh-TW": "電子零組件",
+        "en": "Electronic components"
+      },
+      "reason": {
+        "zh-TW": "報導直接提及廣宇為合資公司股東，負責全球供應鏈製造與系統整合，觀察其業務由零組件延伸至機器人整合。",
+        "en": "Coverage directly names Gwang Yu as a JV shareholder handling supply-chain manufacturing and system integration; watch its shift from components to robot integration."
+      },
+      "risk": {
+        "zh-TW": "合資規模小或貢獻遞延、題材性股價波動、機器人市場需求與定價不確定。",
+        "en": "Small or delayed JV contribution, theme-driven price swings, uncertain robot demand and pricing."
+      },
+      "article_ids": [
+        "foxconn-kawasaki-robot-jv"
       ],
       "relationship": "direct"
     },
@@ -203,44 +233,21 @@
         "en": "Quanta Computer"
       },
       "sector": {
-        "zh-TW": "電腦及週邊／AI伺服器代工",
-        "en": "Computers / AI server manufacturing"
+        "zh-TW": "電腦及週邊／AI伺服器",
+        "en": "Computers / AI servers"
       },
       "reason": {
-        "zh-TW": "產業推論：作為輝達平台AI伺服器組裝廠，晶片出口法案與輝達強化法遵可能影響客戶審查與出貨流程，觀察合規要求變化。",
-        "en": "Industry inference: as an AI server assembler on Nvidia platforms, the export bill and Nvidia's tighter compliance may affect customer screening and shipping; watch compliance changes."
+        "zh-TW": "產業推論：外銷訂單顯示AI帶動資通訊接單創高，券商估企業AI支出回升；廣達為AI伺服器組裝廠，需求面與此相關，但報導未直接提及廣達。",
+        "en": "Industry inference: record export orders show AI-driven ICT demand and a broker sees enterprise AI spend rising; Quanta builds AI servers, but the reports do not name it."
       },
       "risk": {
-        "zh-TW": "報導未直接提及廣達，影響程度為推論；法規細則、客戶拉貨節奏與AI投資循環變化都可能使實際情況不同。",
-        "en": "Quanta is not named in the reports, so the effect is inferred; rule details, customer pull-ins and the AI capex cycle could make outcomes differ."
+        "zh-TW": "輝達治理與信評疑慮、出口許可限制東協出貨、券商估算未經財報驗證。",
+        "en": "Nvidia governance and rating worries, export licenses limiting ASEAN shipments, broker estimates unconfirmed by earnings."
       },
       "article_ids": [
-        "us-house-passes-chip-export-act",
-        "jensen-huang-yearend-letter"
-      ],
-      "relationship": "industry_inference"
-    },
-    {
-      "symbol": "2317.TW",
-      "name": {
-        "zh-TW": "鴻海",
-        "en": "Hon Hai (Foxconn)"
-      },
-      "sector": {
-        "zh-TW": "其他電子／AI伺服器",
-        "en": "Electronics / AI servers"
-      },
-      "reason": {
-        "zh-TW": "產業推論：鴻海為大型AI伺服器供應商，同業擴產與出口合規趨嚴並行，觀察其北美產能與出貨文件管理是否受影響。",
-        "en": "Industry inference: Hon Hai is a major AI server supplier; with peers expanding capacity and export compliance tightening, watch its North American capacity and shipping controls."
-      },
-      "risk": {
-        "zh-TW": "報導未直接提及鴻海，關聯為推論；同業擴產可能加劇競爭，美中貿易措施與匯率也可能影響獲利。",
-        "en": "Hon Hai is not named in the reports, so the link is inferred; peer expansion may intensify competition, and US-China trade measures and FX could weigh on margins."
-      },
-      "article_ids": [
-        "wistron-ai-capex-22b",
-        "us-house-passes-chip-export-act"
+        "taiwan-export-orders-nov-record",
+        "citadel-enterprise-ai-spend",
+        "sp-cuts-nvidia-rating"
       ],
       "relationship": "industry_inference"
     }
