@@ -129,6 +129,12 @@ def test_key_stays_out_of_the_url_and_rate_limits_are_retried(upstream):
     assert fake.requests[0].get_header("X-goog-api-key") == "test-key"
 
 
+def test_a_search_survives_a_brief_overload(upstream):
+    fake = upstream(503, 503, {"embeddings": [{"values": vector(1)}]})
+    assert gemini.embed_query("問題") == vector(1)
+    assert fake.sleeps == [1, 3]
+
+
 def test_client_errors_are_not_retried_and_hide_details(upstream):
     fake = upstream(400)
     with pytest.raises(gemini.GeminiError) as error:
