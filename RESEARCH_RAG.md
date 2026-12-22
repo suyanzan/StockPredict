@@ -15,7 +15,7 @@
 - **用名次合併（RRF）：** 兩種搜尋的分數單位不同，不能直接相加，所以每段的分數是 `1 / (60 + 名次)` 的總和。
 - **中文切成兩字一組：** 「台積電」變成「台積」「積電」，不需要另外裝斷詞字典。越少見的詞分數越高。
 - **沒有向量索引：** 目前只有幾百段，逐一比較就夠快，而且結果精確。
-- **程式檢查的限制：** 只能保證引用的段落真的存在，不能保證段落支持那句話。後者要靠之後的 30 題標準題評估。
+- **程式檢查的限制：** 只能保證引用的段落真的存在，不能保證段落支持那句話。後者要靠 [30 題標準題](RESEARCH_EVAL.md) 評估。
 
 ## 模型與金鑰
 
@@ -25,6 +25,6 @@
 
 ## 驗證
 
-`tests/test_research_rag.py` 用假的 Gemini 回應和真實 PostgreSQL，不花額度。真實 Gemini 的檢查見 [RESEARCH_AGENT.md](RESEARCH_AGENT.md)。
+`tests/test_research_rag.py` 用假的 Gemini 回應和真實 PostgreSQL，不花額度。真實 Gemini 的評估見 [RESEARCH_EVAL.md](RESEARCH_EVAL.md)。
 
 本機的 PostgreSQL 需要安裝 pgvector。

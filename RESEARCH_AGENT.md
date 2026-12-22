@@ -25,7 +25,7 @@
 - **自己寫迴圈：** 只有四個工具和一個結束條件，不需要 agent 框架，每一步都能測試。
 - **計算放在程式：** 億元換算、毛利率和單季相減都由工具算好，模型只負責抄寫和說明。
 - **預測警語由程式加上：** 只要引用了預測就會顯示，不依賴模型記得寫。
-- **限制：** 程式能保證出處存在，不能保證模型沒有抄錯數字，這要靠後續的 30 題標準題評估。
+- **限制：** 程式能保證出處存在，不能保證模型沒有抄錯數字，這要靠 [30 題標準題](RESEARCH_EVAL.md) 評估。
 
 ## 網頁與額度
 
@@ -36,4 +36,4 @@
 
 ## 驗證
 
-`tests/test_research_agent.py` 用假的 Gemini 回應，不花額度。GitHub Actions 的 **Check research answers with Gemini** 用真實 Gemini、真實股價和拋棄式資料庫回答九題，包含兩題應該拒答的問題。
+`tests/test_research_agent.py` 用假的 Gemini 回應，不花額度。真實 Gemini 的評估見 [RESEARCH_EVAL.md](RESEARCH_EVAL.md)。

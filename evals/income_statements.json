@@ -1,0 +1,5 @@
+[
+  {"symbol": "2303.TW", "fiscal_year": 2026, "quarter": 3, "year_to_date": {"revenue": "204009681", "gross_profit": "65345803", "operating_income": "44868934", "net_income_parent": "74865383", "eps": "6.00"}, "reported_on": "2026-12-22"},
+  {"symbol": "2308.TW", "fiscal_year": 2026, "quarter": 3, "year_to_date": {"revenue": "539667536", "gross_profit": "191423455", "operating_income": "91607475", "net_income_parent": "69185826", "eps": "26.64"}, "reported_on": "2026-12-22"},
+  {"symbol": "2330.TW", "fiscal_year": 2026, "quarter": 3, "year_to_date": {"revenue": "3898726974", "gross_profit": "2603984766", "operating_income": "2302013957", "net_income_parent": "2042106112", "eps": "78.75"}, "reported_on": "2026-12-22"}
+]
