@@ -116,6 +116,11 @@ def test_answer_without_looking_anything_up_is_not_shown(model):
     assert research_answer.answer("毛利率？")["status"] == "no_answer"
 
 
+def test_source_marks_typed_by_the_model_are_removed():
+    reply = {"answerable": True, "statements": [{"text": "漲 1% [3, 4]。[1]", "sources": [1]}]}
+    assert research_answer.cited_statements(reply, 1) == [{"text": "漲 1%。", "sources": [1]}]
+
+
 def test_unanswerable_reply_drops_its_statements(model):
     model([submit(("應該買。", [1]), answerable=False)])
     result = research_answer.answer("該買嗎？")
