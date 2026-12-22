@@ -1,0 +1,48 @@
+name: Collect research assistant data
+
+on:
+  schedule:
+    # Taipei 09:40, 13:40 and 21:40, every day. The announcement feed only holds
+    # the previous day, so later runs recover a delayed or dropped one.
+    - cron: "40 1,5,13 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/research-data.yml"
+      - "stockpredict/research_data.py"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: research-data
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # Past daily briefs only exist in the Git history of latest.json.
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@v7
+        with:
+          version: "0.12.23"
+          python-version: "3.12"
+          enable-cache: true
+      - run: uv sync --locked --no-dev
+      - name: Export every published daily brief
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir "$RUNNER_TEMP/briefs"
+          for commit in $(git log --format=%H -- data/daily-news/latest.json); do
+            git show "$commit:data/daily-news/latest.json" > "$RUNNER_TEMP/briefs/$commit.json"
+          done
+      - name: Collect public documents and income statements
+        run: uv run --no-sync python -m stockpredict.research_data --news-dir "$RUNNER_TEMP/briefs"
+        env:
+          SCOREBOARD_DATABASE_URL: ${{ secrets.SCOREBOARD_DATABASE_URL }}
