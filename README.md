@@ -22,7 +22,7 @@
 
 首頁另提供[每日 AI／經濟消息](DAILY_NEWS.md)：五則附來源與日期的重點整理，以及五檔附關注理由與風險的台股觀察名單。新聞為獨立編輯資料，不加入模型、正式收集或成績；每日整理檔可更新而不重新部署。過期或讀取失敗不冒充當日消息。
 
-個股研究助理開發中，資料來源與收集規則見 [RESEARCH_DATA.md](RESEARCH_DATA.md)。
+個股研究助理開發中，資料來源與收集規則見 [RESEARCH_DATA.md](RESEARCH_DATA.md)，搜尋與附出處的回答見 [RESEARCH_RAG.md](RESEARCH_RAG.md)。
 
 ## 啟動
 
