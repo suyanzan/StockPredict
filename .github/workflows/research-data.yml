@@ -11,6 +11,7 @@ on:
     paths:
       - ".github/workflows/research-data.yml"
       - "stockpredict/research_data.py"
+      - "stockpredict/research_filings.py"
       - "stockpredict/research_search.py"
       - "stockpredict/gemini.py"
 
