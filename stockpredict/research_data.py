@@ -18,7 +18,7 @@ from urllib.request import Request, urlopen
 import psycopg
 from psycopg.types.json import Jsonb
 
-from stockpredict import scoreboard
+from stockpredict import gemini, research_search, scoreboard
 from stockpredict.daily_news import validate_brief
 
 COMPANIES = {"2303": "聯電", "2330": "台積電", "2308": "台達電"}
@@ -275,6 +275,7 @@ def run(news_dir, now=None):
     }
     with scoreboard.connect() as connection:
         initialize(connection)
+        research_search.initialize(connection)
     report = {}
     for name, (collect, save) in sources.items():
         try:
@@ -285,6 +286,14 @@ def run(news_dir, now=None):
         except (OSError, KeyError, TypeError, ValueError, psycopg.Error) as exc:
             # Never print the exception text: database errors can carry connection details.
             report[name] = {"status": "failed", "error": type(exc).__name__}
+    try:
+        indexed = research_search.index_passages(scoreboard.connect)
+        report["index"] = {"status": "ok", "indexed": indexed}
+    except gemini.GeminiError as exc:
+        # Finished batches are saved; the next run continues with the rest.
+        report["index"] = {"status": "failed", "error": exc.code}
+    except psycopg.Error as exc:
+        report["index"] = {"status": "failed", "error": type(exc).__name__}
     return report
 
 

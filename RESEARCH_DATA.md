@@ -1,6 +1,6 @@
 # 個股研究助理：資料整理
 
-研究助理（開發中）的資料來源。這一步只收集資料，不呼叫任何 LLM，也不影響預測、成績或網頁。
+研究助理（開發中）的資料來源。收集後會用 Gemini 建立搜尋向量（見 [RESEARCH_RAG.md](RESEARCH_RAG.md)），不影響預測、成績或網頁。
 
 | 資料 | 來源 | 存放位置 |
 | --- | --- | --- |
@@ -20,7 +20,7 @@
 
 ## 執行
 
-GitHub Actions 的 **Collect research assistant data** 每天台北 09:40、13:40、21:40 執行，沿用 `SCOREBOARD_DATABASE_URL`。第一次執行會在該資料庫新增上述三張資料表，不更動既有資料表。
+GitHub Actions 的 **Collect research assistant data** 每天台北 09:40、13:40、21:40 執行，沿用 `SCOREBOARD_DATABASE_URL`。第一次執行會在該資料庫新增上述三張資料表，不更動既有資料表。建立向量需要 `GEMINI_API_KEY`；缺少金鑰或額度用完時，資料仍會存入，下次執行再補向量。
 
 本機執行時，先把要匯入的每日消息 JSON 放進同一個資料夾：
 
