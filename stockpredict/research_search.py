@@ -75,6 +75,7 @@ def search(connection, question, query_vector, *, symbol=None, limit=6):
     """Merge both rankings by reciprocal rank, so their unlike scores never need scaling.
 
     A passage's keyword score sums the rarity of each query token it contains.
+    Without a query vector, only the keyword ranking is used.
     """
     return connection.execute(
         """
@@ -87,7 +88,8 @@ def search(connection, question, query_vector, *, symbol=None, limit=6):
             SELECT document_id, position, row_number() OVER (ORDER BY distance) AS rank
             FROM (
                 SELECT document_id, position, embedding <=> %(vector)s::vector AS distance
-                FROM scope ORDER BY distance, document_id, position LIMIT %(candidates)s
+                FROM scope WHERE %(vector)s::vector IS NOT NULL
+                ORDER BY distance, document_id, position LIMIT %(candidates)s
             ) nearest
         ), matches AS (
             SELECT s.document_id, s.position, q.token
@@ -115,7 +117,7 @@ def search(connection, question, query_vector, *, symbol=None, limit=6):
         {
             "model": gemini.EMBEDDING_MODEL,
             "symbol": symbol,
-            "vector": _vector(query_vector),
+            "vector": None if query_vector is None else _vector(query_vector),
             "tokens": tokenize(question),
             "candidates": CANDIDATES,
             "k": RRF_K,

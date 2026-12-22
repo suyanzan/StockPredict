@@ -4,6 +4,7 @@ Every result becomes numbered evidence, so an answer cites a price or a forecast
 way it cites a news passage. Arithmetic happens here, never in the language model.
 """
 
+import logging
 from decimal import Decimal
 
 import psycopg
@@ -17,6 +18,7 @@ from stockpredict.research_data import COMPANIES
 from stockpredict.research_search import search
 from stockpredict.twse import twse_data
 
+logger = logging.getLogger(__name__)
 MAX_QUERY = 300
 MAX_DAYS = 10
 PRICE_PAGE = "https://www.twse.com.tw/zh/trading/historical/stock-day.html"
@@ -105,9 +107,17 @@ def search_documents(arguments):
     if not isinstance(query, str) or not 1 <= len(query.strip()) <= MAX_QUERY:
         raise ToolInputError("query")
     symbol = f"{_company(arguments)[0]}.TW" if arguments.get("symbol") else None
-    vector = gemini.embed_query(query.strip())
+    vector = failure = None
+    try:
+        vector = gemini.embed_query(query.strip())
+    except gemini.GeminiError as exc:
+        failure = exc
+        logger.warning("Searching by keyword only: %s", exc.code)
     with scoreboard.connect() as connection:
         rows = search(connection, query, vector, symbol=symbol)
+    if failure and not rows:
+        # Keywords alone cannot show that the data is missing.
+        raise failure
     return [
         _evidence(
             row["source_type"],
