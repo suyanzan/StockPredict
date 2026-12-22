@@ -86,8 +86,10 @@ def generate_json(system, prompt, schema, *, timeout=30, delays=(2,)):
     body = {
         "systemInstruction": {"parts": [{"text": system}]},
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        # The newer documented responseFormat field answers HTTP 400 on this endpoint.
         "generationConfig": {
-            "responseFormat": {"text": {"mimeType": "application/json", "schema": schema}}
+            "responseMimeType": "application/json",
+            "responseJsonSchema": schema,
         },
     }
     payload = _post(chat_model(), "generateContent", body, timeout=timeout, delays=delays)
