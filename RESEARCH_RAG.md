@@ -1,12 +1,12 @@
 # 個股研究助理：RAG
 
-問題進來後，先找出相關段落，再讓 Gemini 只根據這些段落回答。目前只有命令列，網頁對話框和每日次數上限會在下一步加入。
+先找出和問題相關的段落，再讓 Gemini 只根據查到的內容回答。模型何時搜尋、怎麼搭配其他工具，見 [RESEARCH_AGENT.md](RESEARCH_AGENT.md)。
 
 ## 流程
 
 1. **建立索引**（`research_search.index_passages`）：每日資料收集後，把新的或改過的段落轉成 768 維向量，存進 pgvector。沒變的段落不重算。
 2. **搜尋**（`research_search.search`）：向量和關鍵字各取前 20 段，再合併取前 6 段。
-3. **回答**（`research_answer.answer`）：模型以 JSON 回傳每句話和支持它的段落編號。
+3. **回答**（`research_answer.answer`）：模型回傳每句話和支持它的編號。
 4. **檢查出處**（`cited_statements`）：程式刪掉不存在的編號，再刪掉沒有出處的句子。一句都不剩就回覆查無資料。
 
 ## 為什麼這樣做
@@ -25,6 +25,6 @@
 
 ## 驗證
 
-`tests/test_research_rag.py` 用假的 Gemini 回應和真實 PostgreSQL，不花額度。GitHub Actions 的 **Check research answers with Gemini** 用真實 Gemini 和拋棄式資料庫回答四題，包含兩題應該拒答的問題；改到相關程式的 PR 會自動執行。
+`tests/test_research_rag.py` 用假的 Gemini 回應和真實 PostgreSQL，不花額度。真實 Gemini 的檢查見 [RESEARCH_AGENT.md](RESEARCH_AGENT.md)。
 
 本機的 PostgreSQL 需要安裝 pgvector。

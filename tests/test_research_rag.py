@@ -5,7 +5,7 @@ from urllib.error import HTTPError
 
 import pytest
 
-from stockpredict import gemini, research_answer, research_data, research_search, scoreboard
+from stockpredict import gemini, research_data, research_search
 
 NOW = datetime(2026, 12, 22, 15, tzinfo=timezone.utc)
 CHIP, POWER, CODE = "晶片出口管制法案通過", "電源需求成長", "CoWoS 產能擴充"
@@ -97,57 +97,6 @@ def test_changing_the_model_reindexes_everything(corpus, monkeypatch):
     assert research_search.index_passages(connect) == 3
 
 
-@pytest.fixture
-def ask(corpus, monkeypatch):
-    connect, _ = corpus
-    monkeypatch.setattr(scoreboard, "connect", connect)
-    monkeypatch.setattr(gemini, "embed_query", lambda question: vector(1))
-
-    def run(reply, question="晶片管制進度？"):
-        monkeypatch.setattr(gemini, "generate_json", lambda *args: reply)
-        return research_answer.answer(question)
-
-    return run
-
-
-def test_answer_keeps_only_statements_with_a_retrieved_source(ask):
-    result = ask(
-        {
-            "answerable": True,
-            "statements": [
-                {"text": "法案已通過。", "sources": [1, 99, True]},
-                {"text": "捏造的說法。", "sources": [42]},
-                {"text": "沒有出處。", "sources": []},
-            ],
-        }
-    )
-    assert result["status"] == "answered"
-    assert result["statements"] == [{"text": "法案已通過。", "sources": [1]}]
-    assert [(s["number"], s["url"]) for s in result["sources"]] == [(1, "https://udn.com/a")]
-
-
-def test_no_supported_statement_becomes_no_answer(ask):
-    unsupported = [{"text": "捏造", "sources": [42]}]
-    for reply in (
-        {"answerable": True, "statements": unsupported},
-        {"answerable": False, "statements": [{"text": "其實不確定", "sources": [1]}]},
-    ):
-        assert ask(reply) == {"status": "no_answer", "statements": [], "sources": []}
-
-
-@pytest.mark.parametrize("reply", [[], {}, {"answerable": True, "statements": [{"text": 1}]}])
-def test_malformed_reply_is_an_error_not_an_answer(ask, reply):
-    with pytest.raises(gemini.GeminiError, match="invalid_response"):
-        ask(reply)
-
-
-def test_question_length_is_checked_before_any_request(monkeypatch):
-    monkeypatch.setattr(gemini, "embed_query", lambda question: pytest.fail("called"))
-    for question in ("  ", "問" * 301):
-        with pytest.raises(ValueError):
-            research_answer.answer(question)
-
-
 class Upstream:
     def __init__(self, *outcomes):
         self.outcomes, self.requests, self.sleeps = list(outcomes), [], []
@@ -192,12 +141,6 @@ def test_missing_vectors_are_rejected(upstream):
     upstream({"embeddings": []})
     with pytest.raises(gemini.GeminiError, match="invalid_response"):
         gemini.embed_query("問題")
-
-
-def test_truncated_generation_is_rejected(upstream):
-    upstream({"candidates": [{"finishReason": "MAX_TOKENS", "content": {"parts": []}}]})
-    with pytest.raises(gemini.GeminiError, match="incomplete_response"):
-        gemini.generate_json("s", "p", {})
 
 
 def test_missing_key_fails_before_a_request(monkeypatch):

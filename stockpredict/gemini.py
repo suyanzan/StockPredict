@@ -82,26 +82,29 @@ def embed_query(question):
     return _embed([f"task: search result | query: {question}"], (), 10)[0]
 
 
-def generate_json(system, prompt, schema, *, timeout=30, delays=(2,)):
+def generate_calls(system, contents, functions, *, allowed=None, timeout=20, delays=(2,)):
+    """Make the model call at least one function. Returns its whole turn and the calls.
+
+    The turn must be sent back unchanged, because it carries signatures the API checks.
+    """
+    config = {"mode": "ANY"}
+    if allowed:
+        config["allowedFunctionNames"] = allowed
     body = {
         "systemInstruction": {"parts": [{"text": system}]},
-        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-        # The newer documented responseFormat field answers HTTP 400 on this endpoint.
-        "generationConfig": {
-            "responseMimeType": "application/json",
-            "responseJsonSchema": schema,
-        },
+        "contents": contents,
+        "tools": [{"functionDeclarations": functions}],
+        "toolConfig": {"functionCallingConfig": config},
     }
     payload = _post(chat_model(), "generateContent", body, timeout=timeout, delays=delays)
     try:
         candidate = payload["candidates"][0]
         if candidate.get("finishReason") != "STOP":
             raise GeminiError("incomplete_response")
-        text = "".join(
-            part.get("text", "")
-            for part in candidate["content"]["parts"]
-            if not part.get("thought")
-        )
-        return json.loads(text)
-    except (AttributeError, IndexError, KeyError, TypeError, ValueError) as exc:
+        turn = candidate["content"]
+        calls = [part["functionCall"] for part in turn["parts"] if "functionCall" in part]
+        if not calls or not all(isinstance(call["name"], str) for call in calls):
+            raise GeminiError("invalid_response")
+    except (AttributeError, IndexError, KeyError, TypeError) as exc:
         raise GeminiError("invalid_response") from exc
+    return turn, calls

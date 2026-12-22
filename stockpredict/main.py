@@ -35,6 +35,7 @@ from stockpredict.reference_profiles import (
     public_catalog,
 )
 from stockpredict.reliability import router as reliability_router
+from stockpredict.research_api import router as research_router
 from stockpredict.scoreboard import router as scoreboard_router
 from stockpredict.twse import normalize_twse_symbol, twse_data
 
@@ -52,6 +53,7 @@ app.include_router(onboarding_router)
 app.include_router(daily_news_router)
 app.include_router(fund_plan_router)
 app.include_router(paper_trade_router)
+app.include_router(research_router)
 
 
 @app.get("/api/reference-quotes/latest")
@@ -88,6 +90,7 @@ async def community_cache_policy(request: Request, call_next):
             "/api/collection/readiness",
             "/api/news",
             "/api/plan",
+            "/api/research",
         )
     ) or request.url.path in ("/admin", "/plan"):
         response.headers["Cache-Control"] = "no-store"
