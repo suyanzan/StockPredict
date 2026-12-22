@@ -1,6 +1,7 @@
 import io
 import json
 from datetime import date, datetime, timedelta, timezone
+from urllib.error import HTTPError
 
 import pytest
 from fastapi.testclient import TestClient
@@ -194,6 +195,25 @@ def test_truncated_or_empty_turns_are_errors(monkeypatch):
             gemini.generate_calls("s", [], [])
 
 
+def test_short_overloads_are_retried(monkeypatch):
+    waits = []
+    turn = {"parts": [submit()]}
+    good = json.dumps({"candidates": [{"finishReason": "STOP", "content": turn}]}).encode()
+    outcomes = [503, 503, 503, good]
+
+    def urlopen(request, timeout):
+        outcome = outcomes.pop(0)
+        if outcome == 503:
+            raise HTTPError(request.full_url, 503, "overloaded", {}, io.BytesIO())
+        return io.BytesIO(outcome)
+
+    monkeypatch.setenv("GEMINI_API_KEY", "test-key")
+    monkeypatch.setattr(gemini, "urlopen", urlopen)
+    monkeypatch.setattr(gemini, "_sleep", waits.append)
+    assert gemini.generate_calls("s", [], [])[0] == turn
+    assert waits == [2, 5, 10]
+
+
 def test_the_same_item_keeps_its_number(tool):
     tool("search_documents", [NEWS])
     evidence = research_tools.Evidence()
@@ -318,9 +338,10 @@ def test_limits_reset_at_taipei_midnight(database):
         assert research_api.claim(connection, "a", after) == (None, 4)
 
 
-def test_failed_first_question_keeps_the_browser_identity(client, monkeypatch):
+@pytest.mark.parametrize("code", ["rate_limited", "http_503"])
+def test_failed_first_question_keeps_the_browser_identity(client, monkeypatch, code):
     def fail(question):
-        raise gemini.GeminiError("rate_limited")
+        raise gemini.GeminiError(code)
 
     monkeypatch.setattr(research_answer, "answer", fail)
     response = post(client)

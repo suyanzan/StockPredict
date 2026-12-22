@@ -82,7 +82,7 @@ def embed_query(question):
     return _embed([f"task: search result | query: {question}"], (), 10)[0]
 
 
-def generate_calls(system, contents, functions, *, allowed=None, timeout=20, delays=(2,)):
+def generate_calls(system, contents, functions, *, allowed=None, timeout=20, delays=(2, 5, 10)):
     """Make the model call at least one function. Returns its whole turn and the calls.
 
     The turn must be sent back unchanged, because it carries signatures the API checks.

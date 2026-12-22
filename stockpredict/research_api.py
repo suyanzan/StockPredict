@@ -87,6 +87,6 @@ def ask(body: QuestionInput, request: Request, response: Response):
     try:
         result = research_answer.answer(body.question)
     except gemini.GeminiError as exc:
-        busy = exc.code == "rate_limited"
+        busy = exc.code in ("rate_limited", "http_503")
         return _failure(503, "busy" if busy else "model_unavailable", response)
     return {**result, "remaining": remaining}
