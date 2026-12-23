@@ -1,134 +1,134 @@
 {
   "version": 1,
   "status": "ready",
-  "brief_date": "2026-12-23",
-  "generated_at": "2026-12-23T07:50:05+08:00",
+  "brief_date": "2026-12-24",
+  "generated_at": "2026-12-24T07:49:54+08:00",
   "articles": [
     {
-      "id": "us-chip-stocks-sox-slump",
+      "id": "us-china-truce-extended-jul",
       "category": "economy",
-      "published_date": "2026-12-23",
-      "published_at": "2026-12-23T07:10:00+08:00",
+      "published_date": "2026-12-24",
+      "published_at": "2026-12-24T06:10:00+08:00",
       "title": {
-        "zh-TW": "美股晶片股重挫，費半跌4.57%，台積電ADR跌約3%",
-        "en": "US chip stocks slump as SOX falls 4.57%; TSMC ADR drops about 3%"
+        "zh-TW": "美財長：美中貿易休戰延長六個月至2027年7月10日",
+        "en": "US says trade truce with China extended six months to July 10, 2027"
       },
       "summary": {
-        "zh-TW": "經濟日報綜合外電，美股22日四大指數收黑，費城半導體指數跌462.98點（4.57%）至9,662.64，那斯達克跌1.08%、標普500跌0.42%並終止四連漲。輝達跌4.6%、超微跌5.8%、美光跌3.3%。報導指主因為眾院通過晶片出口管制法案、北京暗示可能以稀土反制，以及標普調降輝達信評；同日公布的12月消費者信心亦下滑。台積電ADR跌約3.06%，日月光ADR跌4.58%，台指期夜盤跌334點至38,592。",
-        "en": "EDN: US indexes fell Dec 22; the SOX lost 4.57% to 9,662.64, the Nasdaq 1.08% and the S&P 500 0.42%, ending a four-day streak. Nvidia fell 4.6%, AMD 5.8%. Reports cited the House-passed chip export bill, hints of Chinese rare-earth retaliation and S&P's Nvidia downgrade; December consumer confidence also fell. TSMC's ADR lost about 3.06%, ASE's 4.58%; Taiwan night futures lost 334 points."
+        "zh-TW": "中央社華盛頓23日專電，美國財政部長貝森特在X平台發布與貿易代表葛里爾的共同聲明，宣布美中貿易休戰由原訂2027年1月10日到期延長6個月至7月10日，稱可避免對經濟造成不必要干擾。據美媒報導，現行安排包括美方不對中國實施新科技管制、換取中方不封鎖稀土出口。報導未引述中方回應；同週美國國會兩院已通過晶片出口管制法案，川普尚未簽署，中方揚言反制。",
+        "en": "CNA reported from Washington that Treasury Secretary Bessent posted a joint statement with USTR Greer extending the US-China trade truce, due to expire Jan 10, 2027, by six months to July 10. US media say it trades no new US tech curbs for no Chinese rare-earth blockade. No Chinese response was cited; Congress passed a chip export bill this week that Trump has not signed."
       },
       "impact": {
-        "zh-TW": "跌幅與ADR收盤為已發生事實。推論：台股23日開盤可能受電子權值股與ADR折溢價牽動；法案尚待總統簽署、中方反制措施仍未確認，後續政策細節與北京實際行動是波動來源。",
-        "en": "Closing moves are fact. Inference: Taiwan's Dec 23 open may track the ADR slide in heavyweight tech names. The bill still awaits signature and China's countermeasures are unconfirmed, so policy details and Beijing's actual response remain sources of volatility."
+        "zh-TW": "延長休戰為美方已宣布事實，中方尚未在報導中證實。推論：短期降低關稅與稀土斷供風險，但晶片出口管制法案仍待簽署，與休戰中「不新增科技管制」的安排如何並存仍不明，是半導體股主要不確定因素。",
+        "en": "The extension is announced by the US; China's confirmation was not reported. Inference: it eases near-term tariff and rare-earth risks, but the pending chip export bill and how it squares with the no-new-tech-curbs arrangement remain the main uncertainty for chip stocks."
       },
       "sources": [
         {
-          "publisher": "聯合新聞網 UDN（經濟日報）",
-          "url": "https://udn.com/news/story/6811/9956793"
-        },
-        {
-          "publisher": "聯合新聞網 UDN（經濟日報）",
-          "url": "https://udn.com/news/story/6811/9956801"
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/aopl/202612240016.aspx"
         }
       ]
     },
     {
-      "id": "sp-cuts-nvidia-rating",
+      "id": "spacex-nvidia-chip-report",
       "category": "ai",
       "published_date": "2026-12-23",
-      "published_at": "2026-12-23T03:31:00+08:00",
+      "published_at": "2026-12-23T04:47:00-08:00",
       "title": {
-        "zh-TW": "標普將輝達長期信評降至AA-，展望負面",
-        "en": "S&P cuts Nvidia's long-term rating to AA- with a negative outlook"
+        "zh-TW": "傳SpaceX明年將採購約2,500億美元輝達晶片，美股晶片股反彈",
+        "en": "SpaceX reportedly set to buy about US$250bn of Nvidia chips next year; US chip stocks rebound"
       },
       "summary": {
-        "zh-TW": "中央社綜合法新社與CNBC報導，標普全球評級將輝達長期信用評等由AA調降一級至AA-，展望負面。標普11月下旬已將輝達列入負向觀察名單，此次點名與執行長黃仁勳相關的高層監督與治理缺失；並表示輝達業務與財務基本面仍強，但可能違反美國出口管制及進行中的調查，構成進一步降評風險。報導未載輝達回應。",
-        "en": "CNA, citing AFP and CNBC, reported that S&P Global Ratings cut Nvidia's long-term rating one notch from AA to AA- with a negative outlook. S&P, which put Nvidia on negative watch in late November, cited senior oversight and governance lapses tied to CEO Jensen Huang. It said fundamentals stay strong, but possible export-control violations and ongoing probes pose further downgrade risk."
+        "zh-TW": "Yahoo Finance轉載StockTwits引述《紐約時報》報導，SpaceX可望於2027年採購約2,500億美元輝達晶片，逾輝達預估年營收7,000億美元的三分之一，並享部分折扣、較短交期與優先取得零組件；兩家公司均未證實金額。中央社紐約電，美股23日四大指數收高，費城半導體指數漲1.75%至9,831.27，那斯達克漲1.14%，輝達領漲晶片股。",
+        "en": "Yahoo Finance, carrying a StockTwits piece citing the New York Times, said SpaceX is on track to buy about US$250bn of Nvidia chips in 2027, over a third of Nvidia's projected US$700bn annual sales, with some discounts and priority access; neither firm confirmed. CNA said US indexes rose Dec 23, the SOX up 1.75% to 9,831.27 and the Nasdaq 1.14%, with Nvidia leading chips."
       },
       "impact": {
-        "zh-TW": "降評為事實；是否再降評取決於調查與公司揭露，尚未確定。推論：AA-仍屬高投資等級，短期融資影響有限，但治理疑慮可能放大AI供應鏈評價波動；輝達與相關台廠訂單本身並未因此改變。",
-        "en": "The downgrade is fact; any further cut depends on probes and disclosures. Inference: AA- is still high grade, so near-term funding impact looks limited, but governance worries may amplify valuation swings across the AI supply chain. Nothing reported changes orders at Nvidia or its Taiwan suppliers."
+        "zh-TW": "採購金額為媒體報導、未經公司證實，屬2027年預期而非已實現營收；美股收盤為事實。推論：若屬實可支撐AI伺服器需求能見度，但單一客戶集中與價格折扣可能壓縮利潤，且前一日出口管制賣壓尚未消除。",
+        "en": "The purchase figure is an unconfirmed media report about 2027, not realized revenue; the closing moves are fact. Inference: if true it supports AI server demand visibility, but customer concentration and discounts could squeeze margins, and export-control pressure has not gone away."
       },
       "sources": [
         {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/aopl/202612230005.aspx"
+          "publisher": "Yahoo Finance（StockTwits）",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-spacex-reportedly-draw-closer-124719248.html"
+        },
+        {
+          "publisher": "經濟日報（中央社）",
+          "url": "https://money.udn.com/money/story/123398/9959208"
         }
       ]
     },
     {
-      "id": "taiwan-export-orders-nov-record",
+      "id": "taiex-plunge-1396-points",
       "category": "economy",
-      "published_date": "2026-12-22",
-      "published_at": "2026-12-22T16:13:00+08:00",
+      "published_date": "2026-12-23",
+      "published_at": "2026-12-23T14:14:00+08:00",
       "title": {
-        "zh-TW": "11月外銷訂單1,309.8億美元創單月新高，年增79.4%",
-        "en": "Taiwan's November export orders hit a record US$130.98bn, up 79.4%"
+        "zh-TW": "高價電子股重挫，台股23日跌1,396點失守38,000點",
+        "en": "Taiwan stocks drop 1,396 points on Dec 23 as pricey tech names slide"
       },
       "summary": {
-        "zh-TW": "經濟部22日公布，11月外銷訂單1,309.8億美元，年增79.4%、連續22個月成長；前11月累計1兆740億美元，年增60.9%。主因AI需求強勁帶動資通與電子產品接單；來自美國訂單560.1億美元、年增96.9%，中國大陸及香港157.5億美元、年增26.4%。經部預估12月訂單1,231至1,270億美元，全年有望首破1.2兆美元；並稱部分東協伺服器訂單受美方出口許可影響月減，屬短期現象。",
-        "en": "The economy ministry said Nov export orders reached US$130.98bn, up 79.4% y/y and a 22nd monthly gain; Jan-Nov totaled US$1.074tn, up 60.9%, driven by AI demand for ICT and electronics. US orders rose 96.9% to US$56.01bn. It forecast Dec orders of US$123.1-127.0bn, putting the year near US$1.2tn, and called license-related dips in some ASEAN server orders short-term."
+        "zh-TW": "中央社報導，加權指數23日收37,271.13點，跌1,396.36點（3.61%），成交值7,081.15億元；電子類指數跌4.28%、櫃買指數跌4.63%。台積電收2,065元、跌3.73%，市值減少約2.07兆元；聯發科跌5.9%、台達電跌6.6%、日月光投控跌6.32%、聯電跌4.42%、鴻海跌2.66%。報導將跌勢歸因於美國升級晶片出口管制及輝達遭降評。",
+        "en": "CNA said the TAIEX closed Dec 23 at 37,271.13, down 1,396.36 points (3.61%) on NT$708.1bn turnover; electronics fell 4.28% and the OTC index 4.63%. TSMC lost 3.73% to NT$2,065, MediaTek 5.9%, Delta 6.6%, ASE 6.32%, UMC 4.42% and Hon Hai 2.66%. The report blamed tougher US chip export controls and Nvidia's downgrade."
       },
       "impact": {
-        "zh-TW": "11月數字為官方已公布事實；12月與全年為經部預估，尚未實現。推論：美國訂單占比高，顯示AI伺服器拉貨仍強，但東協轉運受出口許可限制，後續需觀察許可核發速度及2027年高基期下的成長放緩。",
-        "en": "November data are official; December and full-year figures are ministry forecasts. Inference: the heavy US share points to strong AI server pull-in, but ASEAN routing now needs licenses, so watch approval speed and slower growth off a high 2027 base."
+        "zh-TW": "跌點與個股跌幅為已發生事實。推論：23日晚間美股晶片股反彈、美中休戰延長，24日台股可能出現技術性回補，但報導指外資進入年底假期模式，成交量能可能偏低（推論），出口管制法案簽署進度仍牽動電子權值股。",
+        "en": "Index and stock moves are fact. Inference: the overnight US chip rebound and truce extension may prompt some recovery on Dec 24, but CNA notes foreign investors are in holiday mode and the export bill's signing still weighs on tech heavyweights."
       },
       "sources": [
         {
           "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612220183.aspx"
+          "url": "https://www.cna.com.tw/news/afe/202612230156.aspx"
+        }
+      ]
+    },
+    {
+      "id": "taiwan-industrial-output-nov",
+      "category": "economy",
+      "published_date": "2026-12-23",
+      "published_at": "2026-12-23T16:18:00+08:00",
+      "title": {
+        "zh-TW": "11月工業生產指數創新高、年增29.38%，AI需求帶動",
+        "en": "Taiwan's November industrial output hits a record, up 29.38% on AI demand"
+      },
+      "summary": {
+        "zh-TW": "經濟部23日公布，11月工業生產指數156.91、年增29.38%，製造業生產指數161.41、年增31.42%，均創歷史新高；電子零組件業年增39.55%（積體電路業42.04%），電腦電子產品及光學製品業年增35.97%，主因AI基礎設施、伺服器與固態硬碟等生產成長。經部預估12月製造業生產年增18.2%至21.8%；對美方11月擴大東南亞出口管制，官員稱庫存增加但影響應屬短期。",
+        "en": "The economy ministry said November industrial output was 156.91, up 29.38% y/y, and manufacturing 161.41, up 31.42%, both records. Electronic parts rose 39.55% (ICs 42.04%) and computers/optics 35.97% on AI infrastructure, servers and SSDs. It forecast December manufacturing up 18.2-21.8%, and said US curbs on Southeast Asia shipments raised inventories but should be short-lived."
+      },
+      "impact": {
+        "zh-TW": "11月數據為官方已公布事實；12月與全年為經部預估。推論：AI相關生產仍在高檔，但東南亞出口許可導致庫存上升，若許可核發延遲，可能影響伺服器出貨節奏與明年高基期下的成長率。",
+        "en": "November data are official; December figures are forecasts. Inference: AI-linked output remains high, but license-driven inventory build in Southeast Asia could slow server shipments if approvals lag, and growth faces a high base next year."
+      },
+      "sources": [
+        {
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/afe/202612230220.aspx"
         },
         {
           "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612220248.aspx"
+          "url": "https://www.cna.com.tw/news/afe/202612230315.aspx"
         }
       ]
     },
     {
-      "id": "foxconn-kawasaki-robot-jv",
-      "category": "ai",
-      "published_date": "2026-12-22",
-      "published_at": "2026-12-22T16:00:00+08:00",
+      "id": "us-q3-gdp-unrevised",
+      "category": "economy",
+      "published_date": "2026-12-23",
+      "published_at": null,
       "title": {
-        "zh-TW": "鴻海旗下廣宇攜手川崎重工，在台成立AI機器人合資公司",
-        "en": "Foxconn unit Gwang Yu and Kawasaki Heavy form AI robotics joint venture in Taiwan"
+        "zh-TW": "美國第三季GDP終值維持年化4.3%，三年來最快",
+        "en": "US third-quarter GDP growth unrevised at 4.3%, fastest in three years"
       },
       "summary": {
-        "zh-TW": "經濟日報報導，鴻海集團創投基金與旗下廣宇合計持股51%，與川崎重工在台成立AI機器人合資公司。新公司以川崎的工業與人形機器人技術為基礎，先發展標準化半人形機器人，首波應用於智慧工廠與智慧醫院，未來可能延伸至資料中心與半導體。初期營收來自機器人銷售與租賃、自動化整合、維運及AI Agent訂閱；投資金額未揭露。",
-        "en": "EDN reported that Foxconn's group venture fund and its unit Gwang Yu will together hold 51% of an AI robotics joint venture set up in Taiwan with Kawasaki Heavy Industries. Building on Kawasaki's industrial and humanoid robot technology, it will start with standard semi-humanoid robots for smart factories and hospitals, possibly later data centers and chip fabs. Investment size was not disclosed."
+        "zh-TW": "Investing.com轉載路透報導，美國第三季GDP第三次估值維持年化成長4.3%，為三年來最快，第二季為2.2%。消費支出由4.2%下修至3.9%；設備投資上修至22.0%，企業投資已連三季雙位數成長；國內所得毛額上修至4.6%。經濟學家對第四季成長預估介於1.5%至2.4%，並警告投資人審視AI估值與資金來源，資本支出熱潮可能降溫。",
+        "en": "Investing.com, carrying Reuters, said US Q3 GDP growth was unrevised at a 4.3% annualized rate, the fastest in three years, after 2.2% in Q2. Consumer spending was cut to 3.9% from 4.2%; equipment investment was raised to 22.0%, a third straight quarter of double-digit business investment; GDI rose to 4.6%. Economists see Q4 growth of 1.5-2.4% and warn AI-driven capex could cool."
       },
       "impact": {
-        "zh-TW": "合資成立為已宣布事實；產品量產、營收規模與時程皆未揭露。推論：鴻海在AI伺服器外延伸實體AI布局，廣宇角色由零組件轉向系統整合，但機器人商業化仍處早期，短期財務貢獻難以評估。",
-        "en": "The JV announcement is fact; production, revenue scale and timing are undisclosed. Inference: Foxconn extends beyond AI servers into physical AI and Gwang Yu shifts toward system integration, but robot commercialization is early and near-term financial contribution is hard to gauge."
+        "zh-TW": "第三季數據為官方統計事實；第四季為經濟學家預估。推論：設備投資強勁反映AI資料中心建置，但消費下修與成長放緩預期，加上市場檢視AI估值，可能使美國科技資本支出成長速度成為2027年供應鏈關鍵變數。",
+        "en": "Q3 figures are official; Q4 numbers are economists' estimates. Inference: strong equipment spending reflects AI data-center build-outs, but softer consumption, slower expected growth and scrutiny of AI valuations make the pace of US tech capex a key 2027 variable for suppliers."
       },
       "sources": [
         {
-          "publisher": "聯合新聞網 UDN（經濟日報）",
-          "url": "https://udn.com/news/story/7251/9955754"
-        }
-      ]
-    },
-    {
-      "id": "citadel-enterprise-ai-spend",
-      "category": "ai",
-      "published_date": "2026-12-22",
-      "published_at": "2026-12-22T08:02:00+08:00",
-      "title": {
-        "zh-TW": "城堡證券轉看多AI：估12月企業AI支出月增12%，B200租金年增75%",
-        "en": "Citadel Securities turns more upbeat on AI, sees December enterprise AI spend up 12% m/m"
-      },
-      "summary": {
-        "zh-TW": "聯合新聞網綜合報導，城堡證券分析師Frank Flight於12月17日報告中，為入夏以來首度對AI轉趨正面。報告依token用量與價格估算，企業AI支出在持平四個月後，12月可能月增約12%；token加權價格較11月低點上升約60%，主要來自改用更高階模型。輝達B200現貨租金達每小時7.5美元、年初至今漲約75%；AI基礎設施預估本益比由6月高點39.6倍降至18.3倍。",
-        "en": "Per UDN, Citadel Securities' Frank Flight, in a Dec 17 note, turned more positive on AI for the first time since summer. Based on token usage and pricing, he estimated December enterprise AI spending could rise about 12% m/m after four flat months. Token-weighted prices are up about 60% from a November low, mostly from pricier models; Nvidia B200 spot rent hit US$7.50/hour, up about 75% this year."
-      },
-      "impact": {
-        "zh-TW": "內容為券商估算與觀點，並非官方統計或已實現營收。推論：若企業AI支出回升屬實，有助支撐算力需求；但GPU租金上升不保證算力業者獲利，報告與出口管制造成的市場賣壓方向相反，需以後續財報驗證。",
-        "en": "These are broker estimates and views, not official data or realized revenue. Inference: a real pickup in enterprise AI spend would support compute demand, but higher GPU rents do not guarantee provider profits, and the note runs against export-control selling; later earnings must confirm it."
-      },
-      "sources": [
-        {
-          "publisher": "聯合新聞網 UDN",
-          "url": "https://udn.com/news/story/12806/9953454"
+          "publisher": "Investing.com（Reuters）",
+          "url": "https://www.investing.com/news/economic-indicators/us-thirdquarter-gdp-growth-unrevised-at-43-5102496"
         }
       ]
     }
@@ -145,15 +145,63 @@
         "en": "Semiconductors / foundry"
       },
       "reason": {
-        "zh-TW": "報導直接提及其ADR於22日跌約3.06%，換算溢價約7.22%；觀察台股現貨對ADR跌幅與出口管制消息的反應。",
-        "en": "Coverage directly cites its ADR falling about 3.06% on Dec 22, at a roughly 7.22% premium; watch how Taipei shares absorb the ADR drop and export-control news."
+        "zh-TW": "報導直接提及23日收2,065元、跌3.73%，市值減少約2.07兆元；觀察美股晶片股反彈與美中休戰延長後，現貨能否止穩。",
+        "en": "Coverage directly cites a 3.73% drop to NT$2,065 on Dec 23, erasing about NT$2.07tn in value; watch whether it steadies after the US chip rebound and truce extension."
       },
       "risk": {
-        "zh-TW": "法案細節與總統簽署進度未定、中方反制措施、外資賣超與匯率波動。",
-        "en": "Uncertain bill details and signing, possible Chinese countermeasures, foreign selling and currency swings."
+        "zh-TW": "出口管制法案簽署與細則、中方反制、外資年底假期量能偏低、匯率波動。",
+        "en": "Export bill signing and rules, Chinese countermeasures, thin year-end foreign trading, currency swings."
       },
       "article_ids": [
-        "us-chip-stocks-sox-slump"
+        "taiex-plunge-1396-points",
+        "us-china-truce-extended-jul"
+      ],
+      "relationship": "direct"
+    },
+    {
+      "symbol": "2454.TW",
+      "name": {
+        "zh-TW": "聯發科",
+        "en": "MediaTek"
+      },
+      "sector": {
+        "zh-TW": "半導體／IC設計",
+        "en": "Semiconductors / IC design"
+      },
+      "reason": {
+        "zh-TW": "報導直接提及23日收3,510元、跌5.9%，跌幅大於大盤；觀察高價IC設計股對出口管制消息的敏感度。",
+        "en": "Coverage directly cites a 5.9% drop to NT$3,510 on Dec 23, steeper than the index; watch how sensitive high-priced chip designers are to export-control news."
+      },
+      "risk": {
+        "zh-TW": "對中國市場依賴、出口管制擴大範圍、AI ASIC進度不如預期、高價股籌碼波動。",
+        "en": "China market exposure, wider export controls, slower-than-hoped AI ASIC progress, volatile positioning in pricey stocks."
+      },
+      "article_ids": [
+        "taiex-plunge-1396-points"
+      ],
+      "relationship": "direct"
+    },
+    {
+      "symbol": "2308.TW",
+      "name": {
+        "zh-TW": "台達電",
+        "en": "Delta Electronics"
+      },
+      "sector": {
+        "zh-TW": "電子零組件／電源",
+        "en": "Electronic components / power"
+      },
+      "reason": {
+        "zh-TW": "報導直接提及23日收990元、跌6.6%，為權值股中跌幅較大者；觀察AI電源題材在晶片股反彈後的回穩情形。",
+        "en": "Coverage directly cites a 6.6% drop to NT$990 on Dec 23, among the steepest for heavyweights; watch whether the AI power theme steadies after the chip rebound."
+      },
+      "risk": {
+        "zh-TW": "AI資料中心資本支出放緩、伺服器出口許可遞延、評價偏高導致波動加大。",
+        "en": "Slower AI data-center capex, delayed server export licenses, high valuation amplifying swings."
+      },
+      "article_ids": [
+        "taiex-plunge-1396-points",
+        "us-q3-gdp-unrevised"
       ],
       "relationship": "direct"
     },
@@ -168,61 +216,16 @@
         "en": "Semiconductors / packaging and testing"
       },
       "reason": {
-        "zh-TW": "報導直接提及日月光ADR於22日跌4.58%，換算價略低於台股收盤；觀察封測族群對美股晶片股回檔的連動。",
-        "en": "Coverage directly cites ASE's ADR falling 4.58% on Dec 22, converting slightly below its Taipei close; watch packaging names' link to the US chip pullback."
+        "zh-TW": "報導直接提及23日收496.5元、跌6.32%；同時經部資料顯示積體電路業11月生產年增42.04%，觀察封測需求與股價修正的落差。",
+        "en": "Coverage directly cites a 6.32% drop to NT$496.5 on Dec 23, while ministry data show IC output up 42.04% in November; watch the gap between packaging demand and the selloff."
       },
       "risk": {
-        "zh-TW": "晶片股情緒轉弱、出口管制擴大至供應鏈、先進封裝需求不如預期。",
-        "en": "Weaker chip sentiment, controls widening across the supply chain, softer-than-expected advanced packaging demand."
+        "zh-TW": "出口管制延伸至封測供應鏈、先進封裝需求不如預期、晶片股情緒反覆。",
+        "en": "Controls reaching the packaging chain, softer advanced packaging demand, fickle chip sentiment."
       },
       "article_ids": [
-        "us-chip-stocks-sox-slump"
-      ],
-      "relationship": "direct"
-    },
-    {
-      "symbol": "2317.TW",
-      "name": {
-        "zh-TW": "鴻海",
-        "en": "Hon Hai (Foxconn)"
-      },
-      "sector": {
-        "zh-TW": "電子代工／AI伺服器",
-        "en": "EMS / AI servers"
-      },
-      "reason": {
-        "zh-TW": "報導直接提及鴻海集團創投基金與廣宇合計持股51%，與川崎重工成立AI機器人合資公司，觀察實體AI布局進展。",
-        "en": "Coverage directly names Foxconn's group venture fund, with Gwang Yu, holding 51% of an AI robotics JV with Kawasaki; watch progress in its physical AI push."
-      },
-      "risk": {
-        "zh-TW": "合資金額與營收時程未揭露、機器人商業化早期、AI伺服器出口許可與東協轉運限制。",
-        "en": "Undisclosed JV size and revenue timing, early-stage robot commercialization, AI server export licensing and ASEAN routing limits."
-      },
-      "article_ids": [
-        "foxconn-kawasaki-robot-jv"
-      ],
-      "relationship": "direct"
-    },
-    {
-      "symbol": "2328.TW",
-      "name": {
-        "zh-TW": "廣宇",
-        "en": "Gwang Yu (Pan-International)"
-      },
-      "sector": {
-        "zh-TW": "電子零組件",
-        "en": "Electronic components"
-      },
-      "reason": {
-        "zh-TW": "報導直接提及廣宇為合資公司股東，負責全球供應鏈製造與系統整合，觀察其業務由零組件延伸至機器人整合。",
-        "en": "Coverage directly names Gwang Yu as a JV shareholder handling supply-chain manufacturing and system integration; watch its shift from components to robot integration."
-      },
-      "risk": {
-        "zh-TW": "合資規模小或貢獻遞延、題材性股價波動、機器人市場需求與定價不確定。",
-        "en": "Small or delayed JV contribution, theme-driven price swings, uncertain robot demand and pricing."
-      },
-      "article_ids": [
-        "foxconn-kawasaki-robot-jv"
+        "taiex-plunge-1396-points",
+        "taiwan-industrial-output-nov"
       ],
       "relationship": "direct"
     },
@@ -237,17 +240,17 @@
         "en": "Computers / AI servers"
       },
       "reason": {
-        "zh-TW": "產業推論：外銷訂單顯示AI帶動資通訊接單創高，券商估企業AI支出回升；廣達為AI伺服器組裝廠，需求面與此相關，但報導未直接提及廣達。",
-        "en": "Industry inference: record export orders show AI-driven ICT demand and a broker sees enterprise AI spend rising; Quanta builds AI servers, but the reports do not name it."
+        "zh-TW": "產業推論：傳SpaceX大量採購輝達晶片、台灣伺服器相關生產創高；廣達為AI伺服器組裝廠，需求面相關，但報導未提及廣達，也非已取得訂單。",
+        "en": "Industry inference: reports of large SpaceX Nvidia purchases and record Taiwan server-related output relate to Quanta's AI server assembly, but the reports do not name Quanta or any order."
       },
       "risk": {
-        "zh-TW": "輝達治理與信評疑慮、出口許可限制東協出貨、券商估算未經財報驗證。",
-        "en": "Nvidia governance and rating worries, export licenses limiting ASEAN shipments, broker estimates unconfirmed by earnings."
+        "zh-TW": "SpaceX採購未經證實、東南亞出口許可延遲、客戶議價壓縮毛利、美國資本支出放緩。",
+        "en": "Unconfirmed SpaceX purchase, delayed Southeast Asia export licenses, customer pricing pressure on margins, slower US capex."
       },
       "article_ids": [
-        "taiwan-export-orders-nov-record",
-        "citadel-enterprise-ai-spend",
-        "sp-cuts-nvidia-rating"
+        "spacex-nvidia-chip-report",
+        "taiwan-industrial-output-nov",
+        "us-q3-gdp-unrevised"
       ],
       "relationship": "industry_inference"
     }
