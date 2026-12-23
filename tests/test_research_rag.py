@@ -5,7 +5,7 @@ from urllib.error import HTTPError
 
 import pytest
 
-from stockpredict import gemini, research_data, research_search
+from stockpredict import gemini, research_data, research_search, research_tools
 
 NOW = datetime(2026, 12, 22, 15, tzinfo=timezone.utc)
 CHIP, POWER, CODE = "晶片出口管制法案通過", "電源需求成長", "CoWoS 產能擴充"
@@ -82,6 +82,20 @@ def test_symbol_filter_and_question_without_keywords(corpus):
         assert titles(connection, "?", vector(1), limit=1) == ["a"]
 
 
+def test_search_falls_back_to_keywords_without_vectors(corpus, monkeypatch):
+    def exhausted(question):
+        raise gemini.GeminiError("rate_limited")
+
+    monkeypatch.setattr(gemini, "embed_query", exhausted)
+    evidence = research_tools.Evidence()
+    found = evidence.run("search_documents", {"query": "CoWoS"})["results"]
+    assert [item["標題"] for item in found] == ["c"]
+    assert evidence.failed is False
+    # Finding nothing this way must not be reported as missing data.
+    assert "error" in evidence.run("search_documents", {"query": "zzz"})
+    assert evidence.failed is True
+
+
 def test_only_changed_passages_are_embedded_again(corpus):
     connect, calls = corpus
     assert research_search.index_passages(connect) == 0
@@ -127,6 +141,12 @@ def test_key_stays_out_of_the_url_and_rate_limits_are_retried(upstream):
     assert fake.sleeps == [30]
     assert "test-key" not in fake.requests[0].full_url
     assert fake.requests[0].get_header("X-goog-api-key") == "test-key"
+
+
+def test_a_search_survives_a_brief_overload(upstream):
+    fake = upstream(503, 503, {"embeddings": [{"values": vector(1)}]})
+    assert gemini.embed_query("問題") == vector(1)
+    assert fake.sleeps == [1, 3]
 
 
 def test_client_errors_are_not_retried_and_hide_details(upstream):
