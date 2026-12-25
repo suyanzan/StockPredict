@@ -1,6 +1,6 @@
 import io
 import json
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from urllib.error import HTTPError, URLError
 
 import pytest
@@ -236,5 +236,62 @@ def test_report_records_the_http_status(research_database, monkeypatch, tmp_path
     monkeypatch.setattr(research.research_search, "index_passages", lambda connect: 0)
     report = research.run(tmp_path)
     failed = {"status": "failed", "error": "HTTPError", "http_status": 503}
-    assert report["announcements"] == report["delta_calls"] == report["financials"] == failed
+    assert report["announcements"] == report["financials"] == failed
+    # With no stored transcript, an unreachable site fails at once.
+    assert report["delta_calls"].pop("unreachable_since")
+    assert report["delta_calls"] == failed
     assert report["news"] == {"status": "failed", "error": "ValueError"}
+
+
+def test_delta_outage_warns_for_a_week_then_fails(research_database, monkeypatch, tmp_path):
+    (tmp_path / "a.json").write_bytes(brief())
+    filing = {
+        "source_type": "filing",
+        "external_id": "2308-2026Q3-transcript",
+        "symbols": ["2308.TW"],
+        "title": "call",
+        "published_on": date(2026, 10, 30),
+        "url": "https://example.com/call.pdf",
+        "text": "call summary",
+    }
+    with research_database() as connection:
+        research.save_documents(connection, [filing], NOW)
+
+    def unreachable(download):
+        raise http_error(502)
+
+    def redesigned(download):
+        raise ValueError("No transcript links")
+
+    def download(url):
+        return feed(announcement()) if url == research.ANNOUNCEMENTS_URL else income_csv()
+
+    monkeypatch.setattr(research, "download", download)
+    monkeypatch.setattr(research.research_search, "index_passages", lambda connect: 0)
+
+    def delta(collect, days):
+        monkeypatch.setattr(research_filings, "delta_transcripts", collect)
+        report = research.run(tmp_path, NOW + timedelta(days=days))
+        assert all(report[name]["status"] == "ok" for name in report if name != "delta_calls")
+        return report["delta_calls"]
+
+    first = delta(unreachable, 0)
+    assert first == {
+        "status": "warning",
+        "error": "HTTPError",
+        "http_status": 502,
+        "unreachable_since": NOW.astimezone(timezone.utc).isoformat(),
+    }
+    assert delta(unreachable, 6)["status"] == "warning"
+    assert delta(redesigned, 6) == {"status": "failed", "error": "ValueError"}
+    assert delta(unreachable, 7)["status"] == "failed"
+    # A success ends the outage, so the next one gets its own week.
+    assert delta(lambda download: [filing], 8)["status"] == "ok"
+    assert delta(unreachable, 9)["status"] == "warning"
+
+
+@pytest.mark.parametrize(("status", "code"), [("ok", 0), ("warning", 0), ("failed", 1)])
+def test_only_a_failed_source_fails_the_job(monkeypatch, status, code):
+    monkeypatch.setattr("sys.argv", ["research_data", "--news-dir", "."])
+    monkeypatch.setattr(research, "run", lambda news_dir: {"delta_calls": {"status": status}})
+    assert research.main() == code

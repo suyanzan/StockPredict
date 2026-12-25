@@ -11,7 +11,7 @@ import io
 import json
 import re
 import time
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from urllib.error import HTTPError
@@ -32,6 +32,8 @@ MAX_BYTES = 10_000_000
 PASSAGE_CHARS = 500
 RETRY_DELAYS = (5, 15, 30)
 _sleep = time.sleep
+# Calls are quarterly, so a short outage of the company's site loses nothing.
+OUTAGE_LIMIT = timedelta(days=7)
 # TWSE reports year-to-date totals in thousands of TWD; EPS is in TWD.
 METRICS = {
     "revenue": "營業收入",
@@ -66,6 +68,9 @@ def initialize(connection):
             year_to_date JSONB NOT NULL, reported_on DATE NOT NULL,
             url TEXT NOT NULL, collected_at TIMESTAMPTZ NOT NULL,
             PRIMARY KEY(symbol, fiscal_year, quarter)
+        );
+        CREATE TABLE IF NOT EXISTS sp_research_outages (
+            source TEXT PRIMARY KEY, started_at TIMESTAMPTZ NOT NULL
         );
     """)
 
@@ -272,6 +277,22 @@ def download(url):
     return raw
 
 
+def outage_status(connection, source, now):
+    """Tolerate an unreachable source for a week while its stored documents remain usable."""
+    row = connection.execute(
+        """INSERT INTO sp_research_outages AS o VALUES (%s,%s)
+        ON CONFLICT (source) DO UPDATE SET started_at=o.started_at
+        RETURNING started_at,
+            EXISTS(SELECT 1 FROM sp_research_documents WHERE source_type='filing') AS stored""",
+        (source, now),
+    ).fetchone()
+    tolerated = row["stored"] and now - row["started_at"] < OUTAGE_LIMIT
+    return {
+        "status": "warning" if tolerated else "failed",
+        "unreachable_since": row["started_at"].astimezone(timezone.utc).isoformat(),
+    }
+
+
 def run(news_dir, now=None):
     """Collect each source on its own, so one failure never discards the others."""
     now = now or datetime.now(timezone.utc)
@@ -296,12 +317,20 @@ def run(news_dir, now=None):
             items = collect()
             with scoreboard.connect() as connection:
                 changed = save(connection, items, now)
+                connection.execute("DELETE FROM sp_research_outages WHERE source=%s", (name,))
             report[name] = {"status": "ok", "found": len(items), "changed": changed}
         except (OSError, KeyError, TypeError, ValueError, psycopg.Error) as exc:
             # Never print the exception text: database errors can carry connection details.
             report[name] = {"status": "failed", "error": type(exc).__name__}
             if isinstance(exc, HTTPError):
                 report[name]["http_status"] = exc.code
+            # Only a failed download is tolerated; a changed page or file needs a code fix.
+            if name == "delta_calls" and isinstance(exc, OSError):
+                try:
+                    with scoreboard.connect() as connection:
+                        report[name].update(outage_status(connection, name, now))
+                except psycopg.Error:
+                    pass  # The source stays reported as failed.
     try:
         indexed = research_search.index_passages(scoreboard.connect)
         report["index"] = {"status": "ok", "indexed": indexed}
