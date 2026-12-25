@@ -1,130 +1,130 @@
 {
   "version": 1,
   "status": "ready",
-  "brief_date": "2026-12-25",
-  "generated_at": "2026-12-25T07:44:51+08:00",
+  "brief_date": "2026-12-26",
+  "generated_at": "2026-12-26T07:44:57+08:00",
   "articles": [
     {
-      "id": "taiex-rebound-768-points",
-      "category": "economy",
-      "published_date": "2026-12-24",
-      "published_at": "2026-12-24T15:10:00+08:00",
-      "title": {
-        "zh-TW": "電子權值股反彈，台股24日漲768點站回38,000點",
-        "en": "Taiwan stocks rebound 768 points on Dec 24, back above 38,000"
-      },
-      "summary": {
-        "zh-TW": "中央社報導，加權指數24日收38,040.02點，漲768.89點（2.06%），成交值5,732.27億元，較前一日明顯量縮。台積電收2,120元、漲2.66%；台達電收1,035元、漲4.55%；鴻海收225元、漲2.51%；聯發科小漲0.14%；欣興漲5.45%。前一日因美中晶片戰疑慮重挫1,396點後反彈；投顧人士稱外資放假、賣壓減輕。",
-        "en": "CNA said the TAIEX closed Dec 24 at 38,040.02, up 768.89 points (2.06%), on lighter NT$573.2bn turnover. TSMC rose 2.66% to NT$2,120, Delta 4.55% to NT$1,035, Hon Hai 2.51% to NT$225, MediaTek 0.14% and Unimicron 5.45%. It followed a 1,396-point drop the day before on chip-war fears; an analyst cited thin foreign selling during holidays."
-      },
-      "impact": {
-        "zh-TW": "收盤點數與漲幅為已發生事實；「年底前挑戰4萬點」為投顧人士看法，非預測保證。推論：量縮反彈代表賣壓暫緩，但晶片出口管制法案即將簽署及中方反制，仍可能使電子權值股波動延續。",
-        "en": "Closing figures are fact; a run at 40,000 by year-end is an analyst's view, not a forecast. Inference: the low-volume rebound shows selling has paused, but the imminent chip export bill and possible Chinese retaliation may keep tech heavyweights volatile."
-      },
-      "sources": [
-        {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612240186.aspx"
-        }
-      ]
-    },
-    {
-      "id": "us-stocks-xmas-eve-chip-bill",
-      "category": "economy",
+      "id": "china-vows-chip-bill-countermeasures",
+      "category": "ai",
       "published_date": "2026-12-25",
-      "published_at": "2026-12-25T03:08:00+08:00",
+      "published_at": "2026-12-25T15:58:00+08:00",
       "title": {
-        "zh-TW": "美股耶誕夜收高、費半逆跌；川普稱將簽晶片出口管制法案",
-        "en": "US stocks close higher on Christmas Eve as chips slip; Trump says he will sign chip export bill"
+        "zh-TW": "川普表態簽署晶片出口管制法案，北京揚言堅決反制",
+        "en": "China vows countermeasures after Trump says he will sign chip export bill"
       },
       "summary": {
-        "zh-TW": "中央社報導，美股24日提早收盤，道瓊漲0.86%收50,539.15點，標普500漲0.71%收7,430.93點，那斯達克漲0.63%，費城半導體指數則跌0.90%至9,743.25點。經濟日報稱標普六個交易日累漲6.6%；川普受訪表示法案送到白宮就會簽署，該法案將限制高階AI晶片銷往中國，並把設備管制擴及盟國製造設備；北京揚言反制。",
-        "en": "CNA said US stocks closed early on Dec 24: the Dow rose 0.86% to 50,539.15, the S&P 500 0.71% to 7,430.93 and the Nasdaq 0.63%, while the SOX fell 0.90% to 9,743.25. UDN said the S&P gained 6.6% over six sessions; Trump told NBC he would sign the chip export bill, which curbs advanced AI chips to China and extends equipment controls to allied-made tools. Beijing has threatened countermeasures."
+        "zh-TW": "中央社報導，美國國會通過整合《AI監督法》《MATCH法》《晶片安全法》的出口管制現代化法案，川普24日表示將簽署，以進一步限制中國取得先進AI晶片。中國外交部發言人郭嘉昆25日稱法案偏離雙方共識、擾亂半導體供應鏈，要求美方停止將經貿科技問題政治化，否則必將堅決反制。聯合報報導，威剛董事長陳立白25日受訪認為管制恐加速中國科技自主，估記憶體市場受擾動最多約兩個月。",
+        "en": "CNA said Trump stated on Dec 24 he would sign a congressional package of AI chip export curbs aimed at China. On Dec 25 China's foreign ministry said it disrupts chip supply chains and vowed firm countermeasures unless the US stops. UDN reported ADATA chairman Eric Chen said the curbs may speed China's tech self-reliance and disrupt memory markets for up to about two months."
       },
       "impact": {
-        "zh-TW": "指數收盤與川普表態為已發生事實；法案尚未簽署，簽署日期未定。推論：大盤續揚但費半轉弱，顯示市場對晶片管制的疑慮仍在；設備管制擴及盟國，可能影響台灣半導體設備與供應鏈的出口許可流程。",
-        "en": "Index closes and Trump's remarks are fact; the bill is not yet signed and no date was given. Inference: the SOX lagging a rising market shows lingering chip-control worries, and allied-equipment controls could complicate export licensing for Taiwan's chip supply chain."
+        "zh-TW": "法案通過與雙方表態為事實；北京「反制」內容尚未公布，陳立白看法屬個人評論。推論：簽署時程、執行細節與中方措施仍不確定，可能使中國業務比重較高的晶片與記憶體供應鏈短期波動加大。",
+        "en": "The bill's passage and both sides' statements are fact; Beijing has not detailed any countermeasures, and Chen's remarks are personal views. Inference: uncertainty over signing, enforcement detail and China's response may keep chip and memory names with China exposure volatile near term."
       },
       "sources": [
         {
           "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612250006.aspx"
+          "url": "https://www.cna.com.tw/news/acn/202612250151.aspx"
         },
         {
-          "publisher": "經濟日報",
-          "url": "https://money.udn.com/money/story/123398/9961588"
+          "publisher": "經濟日報 Economic Daily News",
+          "url": "https://money.udn.com/money/story/5612/9962517"
         }
       ]
     },
     {
-      "id": "trendforce-ai-server-cut",
+      "id": "goldman-ai-capex-return-questions",
       "category": "ai",
-      "published_date": "2026-12-24",
-      "published_at": "2026-12-24T01:32:00+08:00",
+      "published_date": "2026-12-26",
+      "published_at": "2026-12-26T02:16:00+08:00",
       "title": {
-        "zh-TW": "集邦半個月內二度下修，2027年AI伺服器出貨年增降至28%至29%",
-        "en": "TrendForce trims 2027 AI server shipment growth again, to 28-29%"
+        "zh-TW": "高盛：AI焦點轉向資本支出能否回本，點名雲端巨頭需回答四問題",
+        "en": "Goldman says AI focus shifts to payback, poses four questions for cloud giants"
       },
       "summary": {
-        "zh-TW": "經濟日報報導，集邦科技將2027年全球AI伺服器出貨年增率由10月預估近36%、12月初近30%，再下修至28%至29%；2028年增幅由10%下修至約8%，並警告後續可能再收斂。集邦指出原因包括美國期中選舉後加強AI基礎建設監管的主張、擴大晶片轉運與遠端算力管制，以及國會通過出口管制現代化法案。",
-        "en": "Economic Daily News said TrendForce cut its 2027 global AI server shipment growth forecast to 28-29%, from nearly 36% in October and about 30% in early December, and its 2028 forecast to about 8% from 10%, warning of further trims. It cited calls for tighter AI oversight after the US midterms, wider curbs on chip transshipment and remote compute, and a new export control bill."
+        "zh-TW": "經濟日報引述高盛報告，投資人關注重點正從AI資本支出規模轉向能否帶來回報；以1.2兆美元資本支出、15%投入資本報酬率估算，2028至2030年約需創造1兆美元累計營收才合理。高盛仍看好AI長期成長，但認為Google、亞馬遜、Meta等雲端業者須說明競爭優勢、可擴展平台、投資週期長度及轉化為正報酬的規劃。國內法人點名台積電、鴻海、日月光可望受惠。",
+        "en": "Economic Daily News cited Goldman Sachs: focus is shifting from AI capex size to payoff; US$1.2tn of capex at a 15% return needs about US$1tn of revenue in 2028-2030. Goldman stays positive but says Google, Amazon and Meta must explain their edge, platforms, cycle length and path to returns. Local institutions named TSMC, Hon Hai and ASE as likely beneficiaries."
       },
       "impact": {
-        "zh-TW": "出貨增幅為研究機構預估，並非已實現數據。推論：成長率仍高但下修趨勢可能壓抑AI伺服器供應鏈評價；報導點名廣達、緯創、鴻海、緯穎、英業達明年出貨仍待觀察，不代表訂單已減少。",
-        "en": "These are research forecasts, not actual shipments. Inference: growth stays high but repeated cuts may weigh on AI server supplier valuations; the report says 2027 shipments of Quanta, Wistron, Hon Hai, Wiwynn and Inventec remain to be seen, not that orders fell."
+        "zh-TW": "報告內容為機構分析與試算，非已實現數據；「可望受惠」為法人看法。推論：若市場對AI投資回報疑慮升溫，雲端業者資本支出指引將成為台灣AI供應鏈評價的關鍵變數。",
+        "en": "The figures are an institution's analysis and illustrative math, not realized results; 'likely beneficiaries' is a local institutional view. Inference: if doubts over AI returns grow, hyperscaler capex guidance becomes a key swing factor for Taiwan's AI supply chain valuations."
       },
       "sources": [
         {
-          "publisher": "經濟日報",
-          "url": "https://money.udn.com/money/story/5612/9959031"
+          "publisher": "經濟日報 Economic Daily News",
+          "url": "https://udn.com/news/story/6811/9962820"
         }
       ]
     },
     {
-      "id": "mexico-server-tariff-proposal",
+      "id": "chip-costs-lift-device-prices",
       "category": "economy",
-      "published_date": "2026-12-24",
-      "published_at": "2026-12-24T03:19:00+08:00",
+      "published_date": "2026-12-25",
+      "published_at": "2026-12-25T03:23:00+08:00",
       "title": {
-        "zh-TW": "墨西哥擬把在墨組裝伺服器的台灣零組件價值算為對美出口",
-        "en": "Mexico proposes counting Taiwanese server parts assembled in Mexico as Taiwan exports to the US"
+        "zh-TW": "AI搶占晶片產能，遊戲機與筆電等消費電子價格難回落",
+        "en": "AI demand for chips keeps consumer electronics prices from falling"
       },
       "summary": {
-        "zh-TW": "經濟日報引述彭博報導，墨西哥為爭取美國關稅減免，提議在墨組裝輸美的伺服器，其台灣零組件價值改計為美國自台灣進口，墨國僅計少部分；墨方已與台灣政府代表及鴻海、緯創、緯穎至少談過一輪。美國1至10月對墨貨品逆差逾2,000億美元，10月逆差約四分之三來自電腦與伺服器；台灣10月對美順差創276億美元新高。",
-        "en": "Economic Daily News, citing Bloomberg, said Mexico, seeking US tariff relief, proposed counting the value of Taiwanese parts in Mexico-assembled servers sold to the US as US imports from Taiwan. Mexican officials have held at least one round of talks with Taiwan officials and Hon Hai, Wistron and Wiwynn. The US deficit with Mexico topped US$200bn in Jan-Oct."
+        "zh-TW": "經濟日報綜合外電報導，資料中心吸走多數高階晶片產能，加上製程微縮趨難、摩爾定律放緩，消費電子「更快更便宜」的趨勢可能終結。《晶片戰爭》作者克里斯．米勒估計，電子產品成本上升約八成來自記憶體。報導列出Xbox Series X在18個月內漲約300美元至750美元、PS5 Pro漲200美元；Circana數據顯示平板第三季價格較四年前高28%、筆電高14%。",
+        "en": "Economic Daily News, citing wire reports, said data centers absorb most high-end chip capacity and scaling is getting harder, possibly ending ever-cheaper devices. Chip War author Chris Miller estimates memory drives about 80% of rising electronics costs. Xbox Series X rose about US$300 in 18 months to US$750; Circana data show tablet prices up 28% and laptops 14% over four years."
       },
       "impact": {
-        "zh-TW": "此為墨方提議，尚未定案，美方態度未見報導。推論：若實施，美國總逆差不變但部分轉到台灣，可能使台灣對美順差擴大並增加關稅談判壓力；在墨設廠的伺服器代工廠成本與通關流程需持續觀察。",
-        "en": "This is a Mexican proposal, not adopted, and no US response was reported. Inference: if enacted, part of the deficit would shift to Taiwan, enlarging its US surplus and tariff pressure; costs and customs handling for server makers in Mexico bear watching."
+        "zh-TW": "漲價幅度與Circana數據為已發生事實；「價格回不去」屬報導與受訪者判斷。推論：記憶體報價偏強有利供應商毛利，但終端漲價可能壓抑換機需求，對消費性電子品牌與晶片設計業者形成壓力。",
+        "en": "The price increases and Circana data are fact; 'prices won't come back down' is the reporting's and interviewees' judgment. Inference: firm memory pricing supports supplier margins, but higher retail prices may dampen upgrade demand, pressuring consumer brands and chip designers."
       },
       "sources": [
         {
-          "publisher": "經濟日報（Bloomberg）",
-          "url": "https://money.udn.com/money/story/5612/9959016"
+          "publisher": "經濟日報 Economic Daily News",
+          "url": "https://money.udn.com/money/story/5599/9961386"
         }
       ]
     },
     {
-      "id": "taiwan-machinery-exports-record",
+      "id": "taiwan-nov-industrial-output-record",
       "category": "economy",
-      "published_date": "2026-12-24",
-      "published_at": "2026-12-24T16:16:00+08:00",
+      "published_date": "2026-12-23",
+      "published_at": "2026-12-23T19:32:00+08:00",
       "title": {
-        "zh-TW": "AI資料中心帶動，前11月機械與電機產品出口雙創同期新高",
-        "en": "AI data centers lift Taiwan's Jan-Nov machinery and electrical exports to records"
+        "zh-TW": "AI需求推升，台灣11月工業生產年增29.38%創新高、連33個月成長",
+        "en": "AI lifts Taiwan's November industrial output 29.38% to a record, 33rd month of growth"
       },
       "summary": {
-        "zh-TW": "中央社引述財政部統計，今年前11月機械出口282.5億美元、年增21.1%，電機產品出口174.1億美元、年增27.2%，已超越全年歷史紀錄。其中半導體製造設備出口71.9億美元、年增46.7%；配電設備52.4億美元、年增42.1%；變壓器及靜止式變流器47.3億美元、年增28.8%。財政部歸因於AI資料中心建置、半導體擴產及電力基礎設施需求；電機出口44.3%輸往美國。",
-        "en": "CNA, citing the Finance Ministry, said Jan-Nov machinery exports rose 21.1% to US$28.25bn and electrical equipment 27.2% to US$17.41bn, already a full-year record. Chipmaking tools rose 46.7% to US$7.19bn, distribution gear 42.1% to US$5.24bn and transformers and converters 28.8% to US$4.73bn, driven by AI data centers, chip capacity and power grids. The US took 44.3% of electrical exports."
+        "zh-TW": "Focus Taiwan報導，經濟部公布11月工業生產指數156.91創新高，年增29.38%，連續33個月正成長；製造業指數年增31.42%。電子零組件業年增39.55%，其中積體電路增42.04%；電腦電子產品及光學製品業增35.97%，機械設備業增26.87%。經濟部主要歸因於AI晶片、伺服器與相關設備需求，並預估12月製造業指數年增18.2%至21.8%。",
+        "en": "Focus Taiwan said November industrial production hit a record 156.91, up 29.38% year on year, a 33rd month of growth; manufacturing rose 31.42%. Electronic components grew 39.55% (ICs 42.04%), computers and optical products 35.97% and machinery 26.87%. The ministry cited AI demand for chips, servers and equipment and projected December manufacturing up 18.2%-21.8%."
       },
       "impact": {
-        "zh-TW": "出口數字為官方已公布事實，報導未提供預估。推論：電力與配電設備需求反映AI資料中心建置仍在進行，但美國占比高，晶片出口管制擴及設備及關稅政策變化，是相關出口的主要風險。",
-        "en": "Export figures are official; no forecast was given. Inference: power and distribution demand shows AI data-center building continues, but heavy US reliance, equipment export controls and tariff changes are the key risks to these exports."
+        "zh-TW": "11月數據為官方已公布事實；12月與全年數字為經濟部預估。推論：AI相關製造動能仍強，但預估年增幅較11月收斂，基期墊高後市場可能更關注成長放緩幅度。",
+        "en": "November data are official fact; December and full-year numbers are ministry projections. Inference: AI-related manufacturing momentum stays strong, but projected growth narrows from November, so markets may focus more on deceleration as the base rises."
       },
       "sources": [
         {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612240221.aspx"
+          "publisher": "Focus Taiwan (CNA)",
+          "url": "https://focustaiwan.tw/business/202612230020"
+        }
+      ]
+    },
+    {
+      "id": "japan-meti-record-budget-ai-chips",
+      "category": "economy",
+      "published_date": "2026-12-25",
+      "published_at": "2026-12-25T09:24:00+08:00",
+      "title": {
+        "zh-TW": "日本經產省2027年度預算7.06兆日圓創新高，AI、晶片與機器人約2兆",
+        "en": "Japan's METI seeks record ¥7.06tn FY2027 budget, about ¥2tn for AI, chips and robots"
+      },
+      "summary": {
+        "zh-TW": "聯合新聞網綜合外電報導，日本經濟產業省2027年度（4月起）預算達7.06兆日圓創新高，是首相高市早苗成長戰略支柱。其中5.76兆日圓用於「富強日本」投資計畫，約2兆日圓投入AI、半導體與機器人，4,000億日圓確保稀土等關鍵礦產，1,700億日圓用於國防與軍民兩用技術。新制允許各部會不設上限提出預算需求。",
+        "en": "UDN, citing wire reports, said Japan's METI budget for fiscal 2027 (from April) reaches a record ¥7.06tn, a pillar of PM Sanae Takaichi's growth strategy. Of ¥5.76tn for the 'Strong Japan' investment plan, about ¥2tn goes to AI, chips and robotics, ¥400bn to rare earths and critical minerals and ¥170bn to defense and dual-use tech. A new rule lets ministries request budgets without a cap."
+      },
+      "impact": {
+        "zh-TW": "預算規模與分配為已公布的年度預算內容，實際執行仍待國會審議及後續撥款。推論：日本加碼半導體與AI補助，可能帶動當地晶圓廠與設備投資，對在日布局的台灣供應鏈屬中長期觀察因素。",
+        "en": "The amounts are the published budget plan; execution still depends on Diet approval and disbursement. Inference: larger Japanese support for chips and AI may spur local fab and equipment investment, a medium-term factor for Taiwanese suppliers with operations in Japan."
+      },
+      "sources": [
+        {
+          "publisher": "聯合新聞網 UDN",
+          "url": "https://udn.com/news/story/6811/9961674"
         }
       ]
     }
@@ -137,44 +137,45 @@
         "en": "TSMC"
       },
       "sector": {
-        "zh-TW": "半導體／晶圓代工",
-        "en": "Semiconductors / foundry"
+        "zh-TW": "半導體",
+        "en": "Semiconductors"
       },
       "reason": {
-        "zh-TW": "報導直接提及24日收2,120元、漲2.66%，前一日大跌後反彈；觀察川普表態簽署晶片出口管制法案後，股價能否延續止穩。",
-        "en": "Coverage directly cites a 2.66% gain to NT$2,120 on Dec 24 after the prior day's slump; watch whether it holds after Trump said he will sign the chip export bill."
+        "zh-TW": "高盛AI報導中國內法人點名台積電可望受惠AI投資；11月積體電路生產年增42.04%，反映先進製程需求強勁；日本擴大半導體預算亦與其熊本布局相關。",
+        "en": "Local institutions in the Goldman report named TSMC a likely AI beneficiary; November IC output rose 42.04%, reflecting strong advanced-node demand; Japan's larger chip budget also bears on its Kumamoto operations."
       },
       "risk": {
-        "zh-TW": "晶片管制法案細則與設備管制擴及盟國、中方反制、費半轉弱、年底外資量能偏低。",
-        "en": "Chip bill details and allied-equipment curbs, Chinese retaliation, a weaker SOX, thin year-end foreign trading."
+        "zh-TW": "雲端業者若下修資本支出或AI回報疑慮升溫，可能壓抑評價；美中晶片管制與反制措施亦增加不確定性。",
+        "en": "Hyperscaler capex cuts or rising doubts on AI returns could weigh on valuation; US-China chip controls and countermeasures add uncertainty."
       },
       "article_ids": [
-        "taiex-rebound-768-points",
-        "us-stocks-xmas-eve-chip-bill"
+        "goldman-ai-capex-return-questions",
+        "taiwan-nov-industrial-output-record",
+        "japan-meti-record-budget-ai-chips"
       ],
       "relationship": "direct"
     },
     {
-      "symbol": "2308.TW",
+      "symbol": "3711.TW",
       "name": {
-        "zh-TW": "台達電",
-        "en": "Delta Electronics"
+        "zh-TW": "日月光投控",
+        "en": "ASE Technology"
       },
       "sector": {
-        "zh-TW": "電子零組件／電源",
-        "en": "Electronic components / power"
+        "zh-TW": "半導體封測",
+        "en": "Semiconductor packaging and testing"
       },
       "reason": {
-        "zh-TW": "報導直接提及24日收1,035元、漲4.55%；另財政部資料顯示變壓器及配電設備出口大增，屬電源產業背景推論，報導未提及台達電營收。",
-        "en": "Coverage directly cites a 4.55% gain to NT$1,035 on Dec 24; ministry data on surging transformer and distribution exports is industry context and does not mention Delta's sales."
+        "zh-TW": "高盛AI報導中國內法人點名日月光可望受惠；AI晶片需求推升電子零組件生產，先進封裝與測試產能為觀察重點。",
+        "en": "Local institutions in the Goldman report named ASE a likely beneficiary; AI chip demand lifted electronic component output, making advanced packaging and test capacity a focus."
       },
       "risk": {
-        "zh-TW": "AI資料中心資本支出放緩、AI伺服器出貨預估下修、對美出口與關稅變化、評價偏高。",
-        "en": "Slower AI data-center capex, lower AI server forecasts, US export and tariff shifts, high valuation."
+        "zh-TW": "AI投資回報疑慮可能使客戶放緩擴產；中國相關客戶受出口管制影響，可能牽動部分封測需求。",
+        "en": "Doubts on AI returns may slow customer expansion; export controls on China-linked customers could affect part of packaging demand."
       },
       "article_ids": [
-        "taiex-rebound-768-points",
-        "taiwan-machinery-exports-record"
+        "goldman-ai-capex-return-questions",
+        "taiwan-nov-industrial-output-record"
       ],
       "relationship": "direct"
     },
@@ -182,74 +183,73 @@
       "symbol": "2317.TW",
       "name": {
         "zh-TW": "鴻海",
-        "en": "Hon Hai Precision"
+        "en": "Hon Hai"
       },
       "sector": {
-        "zh-TW": "其他電子／伺服器代工",
-        "en": "Electronics / server manufacturing"
+        "zh-TW": "電子代工／AI伺服器",
+        "en": "Electronics manufacturing / AI servers"
       },
       "reason": {
-        "zh-TW": "報導直接提及鴻海24日漲2.51%，並稱墨方已與鴻海討論伺服器零組件計價提議；集邦報導也點名其2027年出貨待觀察。",
-        "en": "Coverage directly cites Hon Hai's 2.51% gain on Dec 24 and says Mexico discussed its server parts proposal with Hon Hai; TrendForce coverage also names its 2027 shipments as uncertain."
+        "zh-TW": "高盛AI報導中國內法人點名鴻海可望受惠；經濟部稱AI伺服器需求推升電腦電子產品生產年增35.97%。",
+        "en": "Local institutions in the Goldman report named Hon Hai a likely beneficiary; the ministry said AI server demand lifted computer and electronics output 35.97%."
       },
       "risk": {
-        "zh-TW": "墨西哥提議未定案、美國關稅政策變化、AI伺服器出貨增幅下修、客戶集中。",
-        "en": "Unsettled Mexican proposal, US tariff changes, lower AI server growth forecasts, customer concentration."
+        "zh-TW": "雲端資本支出若轉趨保守，伺服器出貨動能可能放緩；消費電子漲價壓抑需求亦可能影響非AI業務。",
+        "en": "More cautious cloud capex could slow server shipments; higher consumer device prices may also weigh on non-AI businesses."
       },
       "article_ids": [
-        "taiex-rebound-768-points",
-        "mexico-server-tariff-proposal",
-        "trendforce-ai-server-cut"
+        "goldman-ai-capex-return-questions",
+        "taiwan-nov-industrial-output-record"
       ],
       "relationship": "direct"
     },
     {
-      "symbol": "2382.TW",
+      "symbol": "2408.TW",
       "name": {
-        "zh-TW": "廣達",
-        "en": "Quanta Computer"
+        "zh-TW": "南亞科",
+        "en": "Nanya Technology"
       },
       "sector": {
-        "zh-TW": "電腦及週邊／AI伺服器",
-        "en": "Computers / AI servers"
+        "zh-TW": "記憶體",
+        "en": "Memory chips"
       },
       "reason": {
-        "zh-TW": "集邦下修報導直接點名廣達2027年出貨待觀察，墨西哥報導也列其為在墨生產的台廠；觀察出貨預估下修對AI伺服器股評價的影響。",
-        "en": "The TrendForce report names Quanta's 2027 shipments as uncertain, and the Mexico report lists it among Taiwanese makers there; watch how forecast cuts affect AI server valuations."
+        "zh-TW": "報導指記憶體占電子產品成本上升約八成，反映記憶體報價偏強；威剛董事長估美國管制對記憶體市場擾動最多約兩個月。屬產業推論，報導未直接提及南亞科。",
+        "en": "Reports say memory drives about 80% of rising electronics costs, reflecting firm memory pricing; ADATA's chairman sees US curbs disrupting memory markets for up to about two months. Industry inference; the reports do not name Nanya."
       },
       "risk": {
-        "zh-TW": "AI伺服器成長預估再下修、出口管制擴大、墨西哥計價規則改變、毛利受客戶議價壓縮。",
-        "en": "Further AI server forecast cuts, wider export controls, changed Mexico valuation rules, customer pricing pressure on margins."
+        "zh-TW": "中國業者若釋出記憶體庫存，可能短期壓抑報價；終端漲價壓抑換機需求亦可能反轉供需。",
+        "en": "Inventory sales by Chinese firms could pressure prices short term; weaker device demand from higher prices could reverse supply-demand balance."
       },
       "article_ids": [
-        "trendforce-ai-server-cut",
-        "mexico-server-tariff-proposal"
+        "chip-costs-lift-device-prices",
+        "china-vows-chip-bill-countermeasures"
       ],
-      "relationship": "direct"
+      "relationship": "industry_inference"
     },
     {
-      "symbol": "6669.TW",
+      "symbol": "2454.TW",
       "name": {
-        "zh-TW": "緯穎",
-        "en": "Wiwynn"
+        "zh-TW": "聯發科",
+        "en": "MediaTek"
       },
       "sector": {
-        "zh-TW": "電腦及週邊／雲端伺服器",
-        "en": "Computers / cloud servers"
+        "zh-TW": "IC設計",
+        "en": "Chip design"
       },
       "reason": {
-        "zh-TW": "報導直接提及墨方已與緯穎討論零組件計價提議，集邦也點名其2027年出貨待觀察；觀察兩項政策與預估變化，但並無訂單變動報導。",
-        "en": "Coverage says Mexico discussed its parts proposal with Wiwynn, and TrendForce names its 2027 shipments as uncertain; no order changes were reported."
+        "zh-TW": "消費電子漲價與記憶體成本上升可能影響手機等終端需求；美中晶片管制與北京反制動向，與其中國客戶比重相關。屬產業推論，報導未直接提及聯發科。",
+        "en": "Rising device prices and memory costs may affect smartphone and other end demand; US-China chip controls and Beijing's response relate to its China customer exposure. Industry inference; the reports do not name MediaTek."
       },
       "risk": {
-        "zh-TW": "美系雲端客戶資本支出變化、墨西哥及美國關稅規則、AI伺服器預估下修、股價波動大。",
-        "en": "US cloud customer capex shifts, Mexico and US tariff rules, AI server forecast cuts, high share-price volatility."
+        "zh-TW": "終端需求若因漲價轉弱，可能影響出貨；中方反制或管制範圍擴大，可能增加營運不確定性。",
+        "en": "Weaker end demand from higher prices could hurt shipments; Chinese countermeasures or broader controls could add operating uncertainty."
       },
       "article_ids": [
-        "mexico-server-tariff-proposal",
-        "trendforce-ai-server-cut"
+        "chip-costs-lift-device-prices",
+        "china-vows-chip-bill-countermeasures"
       ],
-      "relationship": "direct"
+      "relationship": "industry_inference"
     }
   ]
 }
