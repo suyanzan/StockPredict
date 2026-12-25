@@ -1,5 +1,7 @@
+import io
 import json
 from datetime import date, datetime, timezone
+from urllib.error import HTTPError, URLError
 
 import pytest
 
@@ -189,3 +191,50 @@ def test_one_failed_source_keeps_the_others(research_database, monkeypatch, tmp_
     assert report["delta_calls"] == {"status": "failed", "error": "ValueError"}
     assert report["financials"] == {"status": "ok", "found": 3, "changed": 3}
     assert report["index"] == {"status": "failed", "error": "rate_limited"}
+
+
+def http_error(code):
+    return HTTPError("https://example.com", code, "error", {}, None)
+
+
+def fake_upstream(monkeypatch, results):
+    """Serve the results in order and return the recorded waits."""
+    waits, queue = [], iter(results)
+
+    def urlopen(request, timeout):
+        result = next(queue)
+        if isinstance(result, Exception):
+            raise result
+        return io.BytesIO(result)
+
+    monkeypatch.setattr(research, "urlopen", urlopen)
+    monkeypatch.setattr(research, "_sleep", waits.append)
+    return waits
+
+
+def test_download_retries_temporary_failures(monkeypatch):
+    failures = [http_error(503), http_error(429), URLError("reset")]
+    waits = fake_upstream(monkeypatch, [*failures, b"data"])
+    assert research.download("https://example.com") == b"data"
+    assert waits == [5, 15, 30]
+
+
+@pytest.mark.parametrize(("code", "expected_waits"), [(503, [5, 15, 30]), (403, []), (404, [])])
+def test_download_gives_up_with_the_status(monkeypatch, code, expected_waits):
+    waits = fake_upstream(monkeypatch, [http_error(code) for _ in range(4)])
+    with pytest.raises(HTTPError) as caught:
+        research.download("https://example.com")
+    assert caught.value.code == code
+    assert waits == expected_waits
+
+
+def test_report_records_the_http_status(research_database, monkeypatch, tmp_path):
+    def download(url):
+        raise http_error(503)
+
+    monkeypatch.setattr(research, "download", download)
+    monkeypatch.setattr(research.research_search, "index_passages", lambda connect: 0)
+    report = research.run(tmp_path)
+    failed = {"status": "failed", "error": "HTTPError", "http_status": 503}
+    assert report["announcements"] == report["delta_calls"] == report["financials"] == failed
+    assert report["news"] == {"status": "failed", "error": "ValueError"}

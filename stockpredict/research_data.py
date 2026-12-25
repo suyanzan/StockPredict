@@ -10,9 +10,11 @@ import hashlib
 import io
 import json
 import re
+import time
 from datetime import date, datetime, timezone
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 import psycopg
@@ -28,6 +30,8 @@ FINANCIALS_URL = "https://mopsfin.twse.com.tw/opendata/t187ap06_L_ci.csv"
 ANNOUNCEMENTS_PAGE = "https://mops.twse.com.tw/"
 MAX_BYTES = 10_000_000
 PASSAGE_CHARS = 500
+RETRY_DELAYS = (5, 15, 30)
+_sleep = time.sleep
 # TWSE reports year-to-date totals in thousands of TWD; EPS is in TWD.
 METRICS = {
     "revenue": "營業收入",
@@ -251,9 +255,18 @@ def save_financials(connection, statements, now):
 
 
 def download(url):
+    """Fetch a public file, retrying rate limits, server errors and lost connections."""
     request = Request(url, headers={"User-Agent": "StockPredict/0.1"})
-    with urlopen(request, timeout=30) as response:
-        raw = response.read(MAX_BYTES + 1)
+    for delay in (*RETRY_DELAYS, None):
+        try:
+            with urlopen(request, timeout=30) as response:
+                raw = response.read(MAX_BYTES + 1)
+            break
+        except OSError as exc:
+            refused = isinstance(exc, HTTPError) and exc.code != 429 and exc.code < 500
+            if delay is None or refused:
+                raise
+        _sleep(delay)
     if len(raw) > MAX_BYTES:
         raise ValueError("Oversized upstream response")
     return raw
@@ -287,6 +300,8 @@ def run(news_dir, now=None):
         except (OSError, KeyError, TypeError, ValueError, psycopg.Error) as exc:
             # Never print the exception text: database errors can carry connection details.
             report[name] = {"status": "failed", "error": type(exc).__name__}
+            if isinstance(exc, HTTPError):
+                report[name]["http_status"] = exc.code
     try:
         indexed = research_search.index_passages(scoreboard.connect)
         report["index"] = {"status": "ok", "indexed": indexed}
