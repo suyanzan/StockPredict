@@ -1,191 +1,259 @@
 {
   "version": 1,
   "status": "ready",
-  "brief_date": "2026-12-27",
-  "generated_at": "2026-12-27T07:55:28+08:00",
+  "brief_date": "2026-12-28",
+  "generated_at": "2026-12-28T07:45:44+08:00",
   "articles": [
     {
-      "id": "tw-advisers-2027-slow-bull",
-      "category": "economy",
-      "published_date": "2026-12-26",
-      "published_at": "2026-12-26T08:57:00+08:00",
-      "title": {
-        "zh-TW": "投顧高層看2027年台股「慢牛」，法人關注散熱、先進封裝等族群",
-        "en": "Advisers see a 'slow bull' for Taiwan stocks in 2027, eyeing cooling and packaging"
-      },
-      "summary": {
-        "zh-TW": "中央社訪問統一、華南、群益、兆豐四家投顧高層，普遍認為2027年台股將由快牛轉為慢牛；華南與兆豐估上市櫃獲利可達10兆元，樂觀情境上看5萬至5.5萬點，提醒電力基建、AI監管與去槓桿風險。加權指數10月6日盤中創49,968點高點後，12月24日收38,040.02點。經濟日報彙整十家投顧，AI、生技、重電、鋼鐵與高殖利率被列為主流，散熱獲8家點名、先進封裝7家。",
-        "en": "CNA interviewed four advisory heads, who broadly see a 'slow bull' for Taiwan stocks in 2027; two put listed profits near NT$10tn and upside at 50,000-55,000, flagging power, AI regulation and deleveraging risks. The Taiex hit 49,968 intraday on Oct 6 and closed at 38,040.02 on Dec 24. An EDN poll of ten advisers most often named thermal management and advanced packaging."
-      },
-      "impact": {
-        "zh-TW": "內容為投顧預估與看法，非已實現結果；指數點位與獲利數字均屬預測。推論：若雲端業者與台積電2027年指引不如預期，偏重AI供應鏈的評價可能面臨調整，族群輪動加劇。",
-        "en": "These are advisers' forecasts and views, not outcomes; index and profit figures are projections. Inference: if 2027 guidance from cloud providers and TSMC disappoints, AI-heavy supply-chain valuations could reset and sector rotation may intensify."
-      },
-      "sources": [
-        {"publisher": "中央社 CNA", "url": "https://www.cna.com.tw/news/afe/202612260011.aspx"},
-        {"publisher": "經濟日報 Economic Daily News", "url": "https://udn.com/news/story/7251/9963987"}
-      ]
-    },
-    {
-      "id": "tier-nov-business-sentiment",
-      "category": "economy",
-      "published_date": "2026-12-26",
-      "published_at": "2026-12-26T14:57:00+08:00",
-      "title": {
-        "zh-TW": "台經院：11月製造業景氣微升、服務業連五降，股市重挫拖累金融業",
-        "en": "TIER: November factory sentiment edges up, services fall for fifth month"
-      },
-      "summary": {
-        "zh-TW": "Focus Taiwan報導，台經院11月製造業營業氣候測驗點較10月升0.59點至99.66；服務業降1.57點至89.42、連五個月下滑，主因11月加權指數受AI疑慮與聯準會升息影響重挫9.05%，衝擊投資信心與金融業獲利；營建業降2.09點至107.02。台經院預期景氣動能延續至2027年第一季，但提醒AI鉅額投資的資金缺口、地緣政治與油價風險。",
-        "en": "Focus Taiwan reported TIER's November manufacturing sentiment index rose 0.59 points to 99.66, while services fell 1.57 to 89.42, a fifth straight drop, as a 9.05% Taiex slide on AI worries and a Fed hike hit confidence and financial earnings. Construction fell 2.09 to 107.02. TIER expects momentum into Q1 2027 but warned of AI funding gaps, geopolitics and oil prices."
-      },
-      "impact": {
-        "zh-TW": "指數變化為已公布調查數據；第一季延續動能及資金缺口風險屬台經院評估。推論：服務業與金融業信心受股市波動牽動，若股市持續震盪，金融股獲利與內需相關類股可能承壓。",
-        "en": "The index moves are published survey data; momentum into Q1 and funding-gap risk are TIER's assessments. Inference: services and financial sentiment track the stock market, so continued volatility could weigh on financial earnings and domestic-demand names."
-      },
-      "sources": [
-        {"publisher": "Focus Taiwan (CNA)", "url": "https://focustaiwan.tw/business/202612260008"}
-      ]
-    },
-    {
-      "id": "china-national-team-stabilization",
-      "category": "economy",
-      "published_date": "2026-12-25",
-      "published_at": "2026-12-25T23:11:00+08:00",
-      "title": {
-        "zh-TW": "陸股震盪90檔跌停，證監會聯手央行等部門強化「國家隊」穩市",
-        "en": "China steps up 'national team' market support after 90 stocks hit limit-down"
-      },
-      "summary": {
-        "zh-TW": "中央社報導，陸股25日震盪、90檔跌停，證監會當晚表示主席吳清近日拜訪人民銀行、國資委與金融監管總局，研議健全資本市場穩定機制、強化中央匯金等國家隊穩市角色、運用結構性貨幣工具支持市場、放寬保險及養老金入市，並鼓勵央企上市公司分紅與回購。聯合報指人行行長潘功勝與吳清24日罕見會談，報導未揭露資金規模。",
-        "en": "CNA reported China's market swung on Dec 25 with 90 stocks at limit-down. The CSRC said chair Wu Qing visited the PBOC, SASAC and NFRA to strengthen market stabilization: a stronger role for Central Huijin and other state funds, structural monetary tools, easier entry for insurance and pension money, and more state-firm dividends and buybacks. UDN noted a rare Pan-Wu meeting; no fund size given."
-      },
-      "impact": {
-        "zh-TW": "會談與政策方向為事實，具體新措施與資金規模尚未公布。推論：穩市訊號可能短期緩和陸股賣壓，但成效取決於實際資金與基本面；對與中國需求連動的亞洲類股情緒有參考意義。",
-        "en": "The meetings and policy direction are fact; specific new measures and fund sizes are not yet public. Inference: the signal may ease A-share selling near term, but results depend on actual funding and fundamentals; it matters for sentiment toward China-linked Asian stocks."
-      },
-      "sources": [
-        {"publisher": "中央社 CNA", "url": "https://www.cna.com.tw/news/acn/202612250247.aspx"},
-        {"publisher": "聯合報 United Daily News", "url": "https://udn.com/news/story/7333/9964015"}
-      ]
-    },
-    {
-      "id": "nvidia-vera-rubin-leasing",
+      "id": "us-chip-export-bill-unsigned",
       "category": "ai",
-      "published_date": "2026-12-25",
-      "published_at": "2026-12-25T12:34:00+08:00",
+      "published_date": "2026-12-28",
+      "published_at": "2026-12-28T07:00:00+08:00",
       "title": {
-        "zh-TW": "輝達擬對區域雲端業者改採「以租代售」Vera Rubin，法人評台積電影響有限",
-        "en": "Nvidia plans to lease, not sell, Vera Rubin systems to regional clouds; TSMC seen little affected"
+        "zh-TW": "川普改口不簽也不否決晶片出口管制法案，法案將依程序自動生效",
+        "en": "Trump says he won't sign or veto the chip export-control bill, letting it become law"
       },
       "summary": {
-        "zh-TW": "經濟日報報導，輝達計畫未來對區域雲端業者改以租賃方式提供Vera Rubin系統，以防AI晶片被轉運至未經授權地區。法人認為無論出售或出租，晶片仍由台積電以3奈米及CoWoS-L封裝生產，營收路徑不變；租賃可降低新興雲端業者資本負擔，支出轉向土地、電力與液冷。法人關注合規審查與出口管制若延後部分海外專案，可能影響出貨節奏。",
-        "en": "Economic Daily News reported Nvidia plans to lease rather than sell future Vera Rubin systems to regional cloud providers to curb chip diversion. Analysts said TSMC still makes the chips on 3nm and CoWoS-L either way; leasing could ease neoclouds' capital burden, shifting spending to land, power and liquid cooling. They flagged compliance and export curbs that could delay overseas projects."
+        "zh-TW": "聯合報綜合外電報導，川普27日在社群發文表示不簽署國會一致通過的《2026年出口管制現代化法案》，稱沒有必要且會損害美中關係，但也不否決，法案將依憲法程序自動成為法律，報導指預計明年1月2日生效。法案收緊先進AI晶片出口許可、要求晶片具位置追蹤功能，並設緩衝期，部分管制可能明年底才實施。中央社26日報導，中國商務部表示將「堅決反制」，但未列具體措施。",
+        "en": "UDN reported Trump said on Dec 27 he would not sign the Export Controls Modernization Act of 2026, which Congress passed unanimously, calling it unnecessary and harmful to US-China ties, but won't veto it, so it becomes law, reportedly on Jan 2. It tightens AI-chip export licensing and requires location tracking, some rules phasing in by late 2027. CNA said China vowed unspecified countermeasures."
       },
       "impact": {
-        "zh-TW": "「計畫改採租賃」為報導內容，正式條款未公布；對台積電影響有限屬法人看法。推論：商業模式改變主要影響輝達與下游伺服器廠的現金流與合作安排，海外專案時程是觀察重點。",
-        "en": "The leasing plan is as reported, with no formal terms published; the limited TSMC impact is analysts' view. Inference: the shift mainly changes cash flow and arrangements between Nvidia and server makers; overseas project timing is the key thing to watch."
+        "zh-TW": "不簽不否決與國會通過為事實；生效日為報導預估，反制措施尚未公布。推論：管制入法後企業較難透過遊說取得例外，AI晶片與設備出口的合規成本及中國反制（如稀土）是半導體族群的波動來源。",
+        "en": "The no-sign, no-veto stance and passage are fact; the effective date is reported, and countermeasures are unannounced. Inference: codified curbs leave less room for exemptions, so compliance costs and Chinese retaliation such as rare-earth limits may drive chip-sector volatility."
       },
       "sources": [
-        {"publisher": "經濟日報 Economic Daily News", "url": "https://udn.com/news/story/7240/9962059"}
+        {
+          "publisher": "聯合報 United Daily News",
+          "url": "https://udn.com/news/story/6813/9965418"
+        },
+        {
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/acn/202612260018.aspx"
+        }
       ]
     },
     {
-      "id": "used-ai-gpu-glut-export-curbs",
+      "id": "sk-hynix-hbm4e-production",
       "category": "ai",
-      "published_date": "2026-12-25",
-      "published_at": "2026-12-25T10:10:00+08:00",
+      "published_date": "2026-12-27",
+      "published_at": "2026-12-27T09:45:00+08:00",
       "title": {
-        "zh-TW": "美出口管制衝擊，輝達AI晶片湧入二手市場、價格逼近新品",
-        "en": "US export curbs push Nvidia AI chips into a crowded secondhand market"
+        "zh-TW": "SK海力士宣布提前量產8層HBM4E，大量出貨仍看輝達新平台時程",
+        "en": "SK hynix starts early HBM4E production; volume shipments hinge on Nvidia's next platform"
       },
       "summary": {
-        "zh-TW": "TechNews綜合外媒報導，美國新規禁止經中間商把晶片賣給在中國營運的企業，原定出貨訂單無法完成而流入二手市場，伺服器轉售買家減少。報導指洛杉磯仲介平台GPU Mart近月成交數億美元訂單，二手GPU年交易額約10億美元，大型科技公司持有約250億至300億美元GPU算力，另有數十億美元以GPU擔保的債務。",
-        "en": "TechNews, citing foreign media, said new US rules barring chip sales via intermediaries to firms operating in China left planned orders unfilled, pushing Nvidia AI chips into the secondhand market as resale buyers thinned. It cited LA broker GPU Mart closing hundreds of millions of dollars of orders, a roughly US$1bn annual used-GPU trade, and several billion dollars of GPU-backed debt."
+        "zh-TW": "中央社與TechNews報導，SK海力士宣布提前量產8層堆疊、32GB的HBM4E，採第六代10奈米級（1c）DRAM與12奈米基礎晶片，宣稱能效較HBM4提升逾20%。Omdia分析師認為現階段主要是提供量產規格產品給客戶驗證，大量出貨取決於輝達Vera Rubin Ultra平台，最快明年下半年；並預期三星明年HBM出貨規模將與SK海力士相當。",
+        "en": "CNA and TechNews reported SK hynix began early production of 8-high, 32GB HBM4E using 1c DRAM and a 12nm base die, claiming over 20% better power efficiency than HBM4. An Omdia analyst said it is mainly supplying spec samples for qualification, with volume shipments tied to Nvidia's Vera Rubin Ultra, possibly 2H 2027, and expects Samsung to match SK hynix's HBM shipments next year."
       },
       "impact": {
-        "zh-TW": "二手市場規模等數字為報導引述估計，非官方統計。推論：若二手GPU供給增加壓低價格，可能影響以GPU作擔保的融資估值及部分雲端業者新購需求，AI伺服器供應鏈需留意出貨節奏變化。",
-        "en": "Market-size figures are reported estimates, not official data. Inference: rising used-GPU supply and lower prices could affect valuations of GPU-backed financing and some providers' new purchases; AI server suppliers should watch for shipment-pace changes."
+        "zh-TW": "開始生產為公司宣布；出貨時程與市占消長屬分析師預估。推論：HBM競爭升溫可能持續吸收DRAM大廠產能，對標準型DRAM供需與報價有間接影響，但記憶體循環波動大。",
+        "en": "Production start is the company's announcement; shipment timing and share shifts are analyst estimates. Inference: fiercer HBM competition may keep absorbing major DRAM makers' capacity, indirectly affecting commodity DRAM supply and prices, though memory cycles are volatile."
       },
       "sources": [
-        {"publisher": "TechNews 科技新報", "url": "https://technews.tw/2026/12/25/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions/"}
+        {
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/afe/202612270025.aspx"
+        },
+        {
+          "publisher": "TechNews 科技新報",
+          "url": "https://finance.technews.tw/2026/12/27/skhynix-hbm4e"
+        }
+      ]
+    },
+    {
+      "id": "us-imports-taiwan-tops-china",
+      "category": "economy",
+      "published_date": "2026-12-27",
+      "published_at": "2026-12-27T16:23:00+08:00",
+      "title": {
+        "zh-TW": "美國自台灣進口額34年來首度超越中國，AI硬體需求帶動",
+        "en": "US imports from Taiwan top China's for the first time in 34 years on AI hardware demand"
+      },
+      "summary": {
+        "zh-TW": "Focus Taiwan引述美國普查局海關統計，2025年11月至2026年10月美國自台灣進口2,933億美元，高於中國的2,895億美元，台灣升為第三大進口來源。台灣年增66.8%，中國減少15.5%。財政部資料顯示資通訊與視聽產品占台灣對美出口81.28%，報導將轉變歸因於AI晶片與運算硬體需求，並提醒數字為金額而非數量。",
+        "en": "Focus Taiwan, citing US Census customs data, said US imports from Taiwan reached US$293.3bn in Nov 2025-Oct 2026, above China's US$289.5bn, making Taiwan the third-largest source. Imports from Taiwan rose 66.8% while China's fell 15.5%. ICT and AV products were 81.28% of Taiwan's US exports; the shift was tied to AI chip and computing demand, measured by value, not volume."
+      },
+      "impact": {
+        "zh-TW": "進口金額為官方統計事實。推論：台灣對美出口高度集中於AI伺服器與資通訊產品，相關供應鏈受惠於需求，但也更容易受美國關稅、出口管制與雲端資本支出變化影響。",
+        "en": "Import values are official statistics. Inference: Taiwan's US exports are heavily concentrated in AI servers and ICT goods, so the supply chain benefits from demand but is more exposed to US tariffs, export controls and cloud capex swings."
+      },
+      "sources": [
+        {
+          "publisher": "Focus Taiwan (CNA)",
+          "url": "https://focustaiwan.tw/business/202612270008"
+        }
+      ]
+    },
+    {
+      "id": "tw-stocks-year-end-week-risks",
+      "category": "economy",
+      "published_date": "2026-12-27",
+      "published_at": "2026-12-27T17:53:00+08:00",
+      "title": {
+        "zh-TW": "台股封關周力拚收復月線，投顧示警美中科技戰、休戰落實與日圓干預",
+        "en": "Taiwan stocks enter year-end week; advisers flag tech war, truce terms and yen intervention"
+      },
+      "summary": {
+        "zh-TW": "聯合報報導，加權指數上周四大漲768點收38,040點，但周線仍跌379點。永豐投顧示警美中科技戰、貿易休戰落實程度與日圓干預三大變數，估本周區間36,500至41,500點；並指日圓若急升，AI伺服器、IC設計與散熱恐受衝擊，與日本競爭的電機、工具機可望受惠。台新投顧認為需待明年1月中下旬台積電與美國四大雲端業者財報及資本支出展望，行情才明朗。",
+        "en": "UDN reported the Taiex jumped 768 points to 38,040 last Thursday but fell 379 for the week. SinoPac Advisory flagged the US-China tech war, truce follow-through and yen intervention, seeing a 36,500-41,500 range this week; a yen spike could hit AI servers, IC design and cooling but help machinery firms competing with Japan. Taishin awaits January results from TSMC and US cloud giants."
+      },
+      "impact": {
+        "zh-TW": "指數漲跌為事實；區間、受衝擊與受惠族群均為投顧看法。推論：財報空窗期指數波動可能放大，匯率變動對出口類股的相對競爭力影響值得留意。",
+        "en": "Index moves are fact; the range and the winners and losers are advisers' views. Inference: volatility may run high during the pre-earnings lull, and currency moves could shift relative competitiveness among exporters."
+      },
+      "sources": [
+        {
+          "publisher": "聯合報 United Daily News",
+          "url": "https://udn.com/news/story/7251/9964897"
+        }
+      ]
+    },
+    {
+      "id": "coinbase-hack-corporate-funds",
+      "category": "economy",
+      "published_date": "2026-12-27",
+      "published_at": "2026-12-27T09:36:00+08:00",
+      "title": {
+        "zh-TW": "Coinbase證實存款系統漏洞遭駭、企業資金被竊，稱客戶資產未受影響",
+        "en": "Coinbase confirms a hack drained corporate funds; says customer assets unaffected"
+      },
+      "summary": {
+        "zh-TW": "中央社綜合外電報導，美國加密貨幣交易所Coinbase表示駭客利用平台漏洞竊取「少量」企業資金，漏洞已修補，客戶資金未受影響，正追查並設法追回。TechNews指漏洞位於存款處理系統，鏈上分析機構估損失約8,000萬至8,600萬美元，多為USDC，但公司拒絕證實金額。報導並提及今年幣安、Bitget等交易所亦曾遭竊。",
+        "en": "CNA reported Coinbase said hackers exploited a flaw to steal a 'small amount' of corporate funds; the flaw is patched, customer funds were unaffected, and it is pursuing recovery. TechNews said the bug was in deposit processing; on-chain trackers estimated US$80-86m, mostly USDC, which Coinbase declined to confirm. Reports noted Binance and Bitget were also hit this year."
+      },
+      "impact": {
+        "zh-TW": "遭駭與客戶資產未受影響為公司說法；損失金額為第三方估計。推論：交易所資安事件頻傳，可能提高市場對資安防護與合規的重視，加密資產相關風險情緒可能延續。",
+        "en": "The breach and unaffected customer assets are company statements; the loss size is a third-party estimate. Inference: repeated exchange breaches may raise focus on cybersecurity and compliance, and risk-off sentiment toward crypto assets could persist."
+      },
+      "sources": [
+        {
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/aopl/202612270024.aspx"
+        },
+        {
+          "publisher": "TechNews 資安",
+          "url": "https://infosecu.technews.tw/2026/12/26/coinbase"
+        }
       ]
     }
   ],
   "watchlist": [
     {
       "symbol": "2330.TW",
-      "name": {"zh-TW": "台積電", "en": "TSMC"},
-      "sector": {"zh-TW": "半導體／晶圓代工", "en": "Semiconductors / Foundry"},
+      "name": {
+        "zh-TW": "台積電",
+        "en": "TSMC"
+      },
+      "sector": {
+        "zh-TW": "半導體／晶圓代工",
+        "en": "Semiconductors / Foundry"
+      },
       "reason": {
-        "zh-TW": "輝達以租代售報導直接提及Vera Rubin晶片採台積電3奈米與CoWoS-L；投顧亦將台積電指引列為2027年AI走向關鍵指標。",
-        "en": "The Nvidia leasing report directly says Vera Rubin chips use TSMC 3nm and CoWoS-L, and advisers cite TSMC guidance as a key 2027 AI indicator."
+        "zh-TW": "封關周報導直接提及台積電將於明年1月中下旬公布財報，投顧視為行情方向關鍵；美國晶片出口管制入法亦牽動半導體族群情緒（此點為產業推論，管制報導未點名台積電）。",
+        "en": "The year-end report directly names TSMC's mid-to-late January results as key to market direction; codified US chip export curbs also affect chip-sector sentiment (an industry inference; the bill reports do not name TSMC)."
       },
       "risk": {
-        "zh-TW": "出口管制與合規審查可能延後海外專案；AI資本支出回報疑慮可能壓抑評價。",
-        "en": "Export controls and compliance reviews could delay overseas projects; doubts over AI capex returns may weigh on valuation."
+        "zh-TW": "出口管制細則與中國反制可能影響客戶出貨；日圓急升引發的外資賣壓及AI資本支出疑慮可能壓抑評價。",
+        "en": "Export-rule details and Chinese retaliation could affect customer shipments; yen-driven foreign selling and AI capex doubts may weigh on valuation."
       },
-      "article_ids": ["nvidia-vera-rubin-leasing", "tw-advisers-2027-slow-bull"],
+      "article_ids": [
+        "tw-stocks-year-end-week-risks",
+        "us-chip-export-bill-unsigned"
+      ],
       "relationship": "direct"
     },
     {
+      "symbol": "2408.TW",
+      "name": {
+        "zh-TW": "南亞科",
+        "en": "Nanya Technology"
+      },
+      "sector": {
+        "zh-TW": "半導體／DRAM",
+        "en": "Semiconductors / DRAM"
+      },
+      "reason": {
+        "zh-TW": "產業推論：SK海力士提前量產HBM4E、與三星競爭升溫，HBM可能持續占用韓系大廠產能，間接影響標準型DRAM供需；南亞科為台灣上市DRAM廠。報導未提及南亞科。",
+        "en": "Industry inference: SK hynix's early HBM4E output and rivalry with Samsung may keep tying up Korean capacity, indirectly affecting commodity DRAM supply; Nanya is a listed Taiwan DRAM maker. It is not named."
+      },
+      "risk": {
+        "zh-TW": "記憶體價格循環波動大；HBM出貨時程若延後或韓廠擴產標準型DRAM，供需可能轉鬆。",
+        "en": "Memory prices are highly cyclical; delayed HBM ramps or Korean expansion in commodity DRAM could loosen supply."
+      },
+      "article_ids": [
+        "sk-hynix-hbm4e-production"
+      ],
+      "relationship": "industry_inference"
+    },
+    {
+      "symbol": "2317.TW",
+      "name": {
+        "zh-TW": "鴻海",
+        "en": "Hon Hai Precision"
+      },
+      "sector": {
+        "zh-TW": "其他電子／AI伺服器組裝",
+        "en": "Electronics / AI server assembly"
+      },
+      "reason": {
+        "zh-TW": "產業推論：美國自台進口超越中國、資通訊產品占對美出口逾八成，反映AI伺服器等硬體需求；鴻海為台灣上市大型伺服器組裝廠。報導未提及鴻海。",
+        "en": "Industry inference: US imports from Taiwan overtaking China, with ICT over 80% of exports to the US, reflect AI server demand; Hon Hai is a major listed server assembler. It is not named."
+      },
+      "risk": {
+        "zh-TW": "美國關稅與出口管制政策變動、雲端業者資本支出放緩，以及日圓急升引發的AI伺服器族群賣壓。",
+        "en": "Shifts in US tariffs and export controls, slower cloud capex, and selling in AI server names if the yen spikes."
+      },
+      "article_ids": [
+        "us-imports-taiwan-tops-china",
+        "tw-stocks-year-end-week-risks"
+      ],
+      "relationship": "industry_inference"
+    },
+    {
       "symbol": "2382.TW",
-      "name": {"zh-TW": "廣達", "en": "Quanta Computer"},
-      "sector": {"zh-TW": "電腦及週邊／AI伺服器", "en": "Computers / AI servers"},
+      "name": {
+        "zh-TW": "廣達",
+        "en": "Quanta Computer"
+      },
+      "sector": {
+        "zh-TW": "電腦及週邊／AI伺服器",
+        "en": "Computers / AI servers"
+      },
       "reason": {
-        "zh-TW": "產業推論：報導指以租代售主要改變輝達與下游伺服器廠的商業安排，且二手GPU增加可能影響新購需求，AI伺服器代工廠出貨節奏值得觀察。報導未直接提及廣達。",
-        "en": "Industry inference: reports say leasing mainly changes arrangements between Nvidia and server makers, and more used GPUs could affect new purchases, so AI server ODM shipment pace is worth watching. Quanta is not named."
+        "zh-TW": "產業推論：對美出口集中於運算硬體，且投顧指行情需待美國四大雲端業者明年1月資本支出展望；廣達為台灣上市AI伺服器代工廠。報導未提及廣達。",
+        "en": "Industry inference: Taiwan's US exports center on computing hardware, and advisers await US cloud giants' January capex outlooks; Quanta is a listed AI server ODM. It is not named."
       },
       "risk": {
-        "zh-TW": "商業模式與出口管制細節未定，可能造成出貨遞延；二手市場價格下跌可能影響客戶採購。",
-        "en": "Unsettled business-model and export-rule details could defer shipments; falling used-GPU prices may affect customer orders."
+        "zh-TW": "雲端資本支出展望若不如預期可能影響訂單；出口集中於單一市場，政策與匯率風險較高。",
+        "en": "Weaker-than-expected cloud capex outlooks could hit orders; concentration in one export market raises policy and FX risk."
       },
-      "article_ids": ["nvidia-vera-rubin-leasing", "used-ai-gpu-glut-export-curbs"],
+      "article_ids": [
+        "us-imports-taiwan-tops-china",
+        "tw-stocks-year-end-week-risks"
+      ],
       "relationship": "industry_inference"
     },
     {
-      "symbol": "3017.TW",
-      "name": {"zh-TW": "奇鋐", "en": "Asia Vital Components"},
-      "sector": {"zh-TW": "電腦及週邊／散熱", "en": "Computers / Thermal management"},
+      "symbol": "2049.TW",
+      "name": {
+        "zh-TW": "上銀",
+        "en": "Hiwin Technologies"
+      },
+      "sector": {
+        "zh-TW": "電機機械／傳動元件",
+        "en": "Electrical machinery / Motion control"
+      },
       "reason": {
-        "zh-TW": "產業推論：十大投顧中有8家點名散熱為2027年主流族群，奇鋐為台灣上市散熱模組廠。報導未直接提及個股。",
-        "en": "Industry inference: eight of ten advisers named thermal management as a 2027 leading group; AVC is a listed Taiwan thermal-module maker. No stocks were named."
+        "zh-TW": "產業推論：永豐投顧指若日圓急升，與日本同業競爭的電機及工具機業者可望受惠；上銀為台灣上市滾珠螺桿與線性滑軌廠。報導未直接提及上銀，日圓走勢亦屬未確定情境。",
+        "en": "Industry inference: SinoPac said a sharp yen rise could help machinery firms competing with Japanese peers; Hiwin is a listed ball-screw and linear-guide maker. It is not named, and the yen move is only a scenario."
       },
       "risk": {
-        "zh-TW": "族群熱門可能已反映預期；資料中心建置若受電力或政策影響放緩，需求可能不如預估。",
-        "en": "Popularity may already be priced in; if data-center buildouts slow on power or policy limits, demand may fall short."
+        "zh-TW": "日圓未必升值；中國若擴大稀土出口限制，報導指電機供應鏈成本與交期恐受衝擊；工具機需求受景氣循環影響。",
+        "en": "The yen may not rise; the report says wider Chinese rare-earth curbs could hit motor supply-chain costs and lead times; machinery demand is cyclical."
       },
-      "article_ids": ["tw-advisers-2027-slow-bull"],
-      "relationship": "industry_inference"
-    },
-    {
-      "symbol": "1519.TW",
-      "name": {"zh-TW": "華城", "en": "Fortune Electric"},
-      "sector": {"zh-TW": "電機機械／重電", "en": "Electrical machinery / Heavy electrical"},
-      "reason": {
-        "zh-TW": "產業推論：投顧將重電列為2027年主流族群之一，並指電力基建將落後AI資料中心需求，華城為上市變壓器等重電設備廠。報導未直接提及個股。",
-        "en": "Industry inference: advisers list heavy electrical as a 2027 group and say power infrastructure will lag AI data-center demand; Fortune Electric makes transformers. No stocks were named."
-      },
-      "risk": {
-        "zh-TW": "電網投資與資料中心時程具政策不確定性；原物料成本及訂單認列時點可能影響獲利。",
-        "en": "Grid investment and data-center timing face policy uncertainty; material costs and order recognition timing may affect profits."
-      },
-      "article_ids": ["tw-advisers-2027-slow-bull"],
-      "relationship": "industry_inference"
-    },
-    {
-      "symbol": "2881.TW",
-      "name": {"zh-TW": "富邦金", "en": "Fubon Financial"},
-      "sector": {"zh-TW": "金融保險", "en": "Financials / Insurance"},
-      "reason": {
-        "zh-TW": "產業推論：台經院指11月台股重挫衝擊投資信心與金融業獲利，服務業景氣連五降；富邦金為上市金控，投資收益與股市連動。報導未直接提及個股。",
-        "en": "Industry inference: TIER said November's Taiex slump hurt investor confidence and financial earnings; Fubon Financial is a listed holding company whose investment income tracks stocks. Not named."
-      },
-      "risk": {
-        "zh-TW": "股市續跌可能壓縮投資收益；升息環境與匯率波動可能影響保險負債成本與避險費用。",
-        "en": "Further market declines may cut investment income; higher rates and FX swings may affect insurance liability and hedging costs."
-      },
-      "article_ids": ["tier-nov-business-sentiment"],
+      "article_ids": [
+        "tw-stocks-year-end-week-risks"
+      ],
       "relationship": "industry_inference"
     }
   ]
