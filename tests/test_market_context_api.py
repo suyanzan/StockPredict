@@ -9,6 +9,7 @@ from test_overnight import fixture_data, ready_now
 
 import stockpredict.main as main
 import stockpredict.overnight as overnight
+from stockpredict.calendar import calendar
 from stockpredict.data import DataSourceError, demo_data
 from stockpredict.reference_profiles import profile_for, profile_payload
 
@@ -24,6 +25,12 @@ def client():
 @pytest.fixture
 def real_history(monkeypatch):
     points, _ = demo_data("2330.TW")
+    # Demo dates are plain weekdays ending yesterday, which may be a market holiday.
+    sessions = calendar("XTAI").sessions_window("2026-10-30", -len(points))
+    points = [
+        {**point, "date": day.date().isoformat()}
+        for point, day in zip(points, sessions, strict=True)
+    ]
     metadata = {"name": "聯電", "currency": "TWD", "source": "twse", "source_label": "證交所"}
     monkeypatch.setattr(main, "twse_data", lambda _: (points, metadata))
     # These tests isolate provider/result wiring; timing is exercised separately.
