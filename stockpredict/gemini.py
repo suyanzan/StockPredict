@@ -79,7 +79,8 @@ def embed_documents(documents, delays=(30, 60, 60)):
 
 
 def embed_query(question):
-    return _embed([f"task: search result | query: {question}"], (), 10)[0]
+    # Without a retry, one overload makes a whole source look unavailable.
+    return _embed([f"task: search result | query: {question}"], (1, 3), 10)[0]
 
 
 def generate_calls(system, contents, functions, *, allowed=None, timeout=20, delays=(2, 5, 10)):
