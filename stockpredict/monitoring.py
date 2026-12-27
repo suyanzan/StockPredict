@@ -160,13 +160,51 @@ def alerts_failed(alerts):
     )
 
 
-def poll(url):
-    """Used by an independent Actions job, so a missing writer can still be detected."""
+# A sleeping free Render site normally wakes within a minute, but its proxy can
+# also answer the first request with an immediate error. Stay well inside the
+# monitor job's five-minute limit.
+POLL_WINDOW_SECONDS = 180
+POLL_RETRY_SECONDS = 20
+POLL_TIMEOUT_SECONDS = 90
+
+
+def failure_label(error):
+    """Bounded diagnostic: never echo URLs, headers or response bodies."""
+    from urllib.error import HTTPError, URLError
+
+    if isinstance(error, HTTPError):
+        return f"HTTP {error.code}"
+    if isinstance(error, URLError) and isinstance(error.reason, Exception):
+        return type(error.reason).__name__
+    return type(error).__name__
+
+
+def fetch_report(url):
+    """Retry unreadable responses only; a readable report is returned as is."""
     import json
+    from http.client import HTTPException
+    from time import monotonic, sleep
     from urllib.request import Request, urlopen
 
-    with urlopen(Request(url, headers={"Accept": "application/json"}), timeout=90) as response:
-        report = json.loads(response.read(5_000_001))
+    deadline = monotonic() + POLL_WINDOW_SECONDS
+    attempt = 1
+    while True:
+        timeout = min(POLL_TIMEOUT_SECONDS, max(1, deadline - monotonic()))
+        try:
+            request = Request(url, headers={"Accept": "application/json"})
+            with urlopen(request, timeout=timeout) as response:
+                return json.loads(response.read(5_000_001))
+        except (OSError, HTTPException, ValueError) as error:
+            print(f"Health read attempt {attempt} failed: {failure_label(error)}", flush=True)
+            if monotonic() + POLL_RETRY_SECONDS >= deadline:
+                raise
+        sleep(POLL_RETRY_SECONDS)
+        attempt += 1
+
+
+def poll(url):
+    """Used by an independent Actions job, so a missing writer can still be detected."""
+    report = fetch_report(url)
     if report.get("status") != "ready" or "alerts" not in report:
         raise ValueError("Scoreboard monitoring is not available; check deployment and storage")
     return report["alerts"]
@@ -189,9 +227,9 @@ if __name__ == "__main__":
                 "::error::Scoreboard collection or closing-price deadline missed; inspect dashboard"
             )
         sys.exit(1 if failed else 0)
-    except Exception:
+    except Exception as error:
         print(
-            "::error::Cannot read scoreboard health; "
+            f"::error::Cannot read scoreboard health ({failure_label(error)}); "
             "check site deployment and database configuration"
         )
         sys.exit(1)

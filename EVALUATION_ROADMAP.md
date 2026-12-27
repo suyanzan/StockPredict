@@ -40,6 +40,8 @@ API：`/api/historical-backtest?symbol=2330.TW&months=12`，月份可選 `1/3/6/
 另有獨立的 `Monitor prediction collection` workflow，在台北平日 09:45、16:30
 讀取網站的公開看板健康狀態，故收集 workflow 沒執行也能被發現。
 重大異常、未初始化及收盤逾期會讓監測工作失敗；單獨缺 ADR 不會一律視為重大失敗。
+網站休眠或暫時讀不到時，監測會每隔 20 秒重試，總計最多 3 分鐘，並在 log 記下錯誤類型
+（例如 `HTTP 502`）；讀得到健康狀態時不重試，有重大異常就立即失敗。
 
 預設監測網址為
 `https://stockpredict-xwar.onrender.com/api/scoreboard/health`。
