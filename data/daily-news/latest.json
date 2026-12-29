@@ -1,162 +1,143 @@
 {
   "version": 1,
   "status": "ready",
-  "brief_date": "2026-12-29",
-  "generated_at": "2026-12-29T07:45:23+08:00",
+  "brief_date": "2026-12-30",
+  "generated_at": "2026-12-30T07:49:57+08:00",
   "articles": [
     {
-      "id": "us-strikes-havana",
-      "category": "economy",
-      "published_date": "2026-12-28",
-      "published_at": "2026-12-28T22:48:00+08:00",
+      "id": "us-states-sue-ai-labs",
+      "category": "ai",
+      "published_date": "2026-12-29",
+      "published_at": "2026-12-29T11:40:00+08:00",
       "title": {
-        "zh-TW": "美軍空襲哈瓦那軍事設施，古巴宣布與美斷交，美股小幅收跌",
-        "en": "US strikes Havana military sites; Cuba cuts ties with US as Wall Street dips"
+        "zh-TW": "美國四州檢察長控告OpenAI、Anthropic與Meta，要求暫停更先進模型",
+        "en": "Four US state AGs sue OpenAI, Anthropic and Meta, seeking a pause on more advanced models"
       },
       "summary": {
-        "zh-TW": "中央社報導，川普下令於美東28日凌晨精準打擊哈瓦那港軍事設施與造船廠，稱該處組裝測試攻擊型無人機；CBS引述美官員稱命中4座倉庫、行動有限。古巴外長宣布與美國斷交，指違反國際法。川普稱這是「第一階段」，未說明後續。聯合報指美股三大指數小跌，道瓊收50,481.92點、那指跌0.38%，費半逆勢漲0.84%，郵輪股走弱、稀土股大漲。",
-        "en": "CNA said Trump ordered strikes early Dec 28 ET on a Havana port military site he said built attack drones; US officials told CBS 4 warehouses were hit. Cuba cut diplomatic ties, calling it illegal. Trump called it a 'first phase' without details. UDN said the Dow fell 0.11% to 50,481.92 and Nasdaq 0.38%, while the SOX rose 0.84%; cruise stocks fell and rare-earth names jumped."
+        "zh-TW": "中央社引述路透報導，羅德島、肯塔基、新罕布夏與新墨西哥四州檢察長聯合提告，指控OpenAI、Anthropic與Meta從事極度危險活動、違反公共妨害法，請求法院在獨立審查確認安全前，禁止開發或發布更先進模型；起訴附7名現任或前任研究員宣誓證詞，指稱跳過安全審查、防諜不足。OpenAI與Anthropic否認指控，Meta不予置評。目前未見法院裁定。",
+        "en": "CNA, citing Reuters, said AGs of Rhode Island, Kentucky, New Hampshire and New Mexico jointly sued OpenAI, Anthropic and Meta under public nuisance law, asking a court to bar more advanced models until an independent review finds them safe. Sworn statements from 7 current or former researchers allege skipped safety reviews. OpenAI and Anthropic deny it; Meta declined comment. No ruling yet."
       },
       "impact": {
-        "zh-TW": "空襲、斷交與美股收盤為事實；無人機威脅為川普說法，後續行動未公布。推論：地緣風險升溫主要壓抑觀光與避險情緒，對台股影響可能有限，但若衝突擴大，油價與航運保險成本是需留意的外溢管道。",
-        "en": "The strikes, the diplomatic break and closing levels are fact; the drone threat is Trump's claim and next steps are unannounced. Inference: direct Taiwan impact may be limited, but escalation could spill over via oil prices and shipping insurance costs."
+        "zh-TW": "提告與各方回應為事實；禁制令尚未核發，結果未知。經濟日報認為若禁制令成立可能影響算力建置，點名鴻海、廣達、緯創等供應鏈，此屬推測。推論：短期主要影響情緒與監管風險溢價，實際訂單變化仍待觀察。",
+        "en": "The filing and responses are fact; no injunction has been granted. Economic Daily News speculated an injunction could slow compute buildout, naming Foxconn, Quanta and Wistron. Inference: near-term effect is mainly on sentiment and regulatory risk premium; order impact is unproven."
       },
       "sources": [
         {
           "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/aopl/202612280317.aspx"
+          "url": "https://www.cna.com.tw/news/aopl/202612290075.aspx"
         },
         {
+          "publisher": "經濟日報 Economic Daily News",
+          "url": "https://money.udn.com/money/story/5612/9969645"
+        }
+      ]
+    },
+    {
+      "id": "us-export-control-act-taiwan",
+      "category": "ai",
+      "published_date": "2026-12-29",
+      "published_at": "2026-12-29T09:54:00+08:00",
+      "title": {
+        "zh-TW": "美晶片出口管制法案1月2日生效，經長稱對台影響中性",
+        "en": "US chip export control act takes effect Jan 2; Taiwan minister calls impact neutral"
+      },
+      "summary": {
+        "zh-TW": "中央社報導，美國參眾兩院上週通過《現代化出口管制法案》，進一步限制中國取得先進AI晶片與算力；川普27日表示不簽署也不否決，法案將於2027年1月2日生效。經濟部長龔明鑫表示對台影響中性，主要是加強查核非法轉運，業者須承擔更多客戶查核責任與行政合規成本，AI需求不變、訂單可望持續；並稱台灣IC設計全球排名已被中國超越降至第三。",
+        "en": "CNA said Congress passed the Export Control Modernization Act last week to further curb China's access to advanced AI chips; Trump said on Dec 27 he would neither sign nor veto it, and it takes effect Jan 2, 2027. Economy Minister Kung Ming-hsin called the impact on Taiwan neutral, mainly tighter transshipment checks and higher compliance costs, and expects AI orders to continue."
+      },
+      "impact": {
+        "zh-TW": "法案通過與生效日為事實；「影響中性、訂單持續」為官員評估。推論：經由東南亞等第三地出貨比重較高的業者，合規與客戶查核成本可能上升，短期出貨節奏或受影響。",
+        "en": "Passage and the effective date are fact; 'neutral impact, orders continue' is the minister's assessment. Inference: firms shipping via third countries such as Southeast Asia may face higher compliance and verification costs and possible near-term shipment friction."
+      },
+      "sources": [
+        {
           "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/aopl/202612290004.aspx"
+          "url": "https://www.cna.com.tw/news/afe/202612290033.aspx"
         },
+        {
+          "publisher": "科技新報 TechNews",
+          "url": "https://technews.tw/2026/12/29/us-chip-export-controls-take-effect-ai-trend-orders-continue/"
+        }
+      ]
+    },
+    {
+      "id": "taiex-jumps-904",
+      "category": "economy",
+      "published_date": "2026-12-29",
+      "published_at": "2026-12-29T14:15:00+08:00",
+      "title": {
+        "zh-TW": "台股大漲904點收38,774點，電子零組件與聯發科領漲",
+        "en": "Taiex jumps 904 points to 38,774 led by electronic components and MediaTek"
+      },
+      "summary": {
+        "zh-TW": "中央社報導，加權指數29日收38,774.44點，上漲904.1點、漲幅約2.4%，成交值約新台幣5,272億元，上漲846家、下跌177家。經濟日報指電子零組件類股漲4.14%，欣興漲9.94%、台光電漲8.79%、聯發科漲5.75%、台達電漲5.26%，台積電收2,140元、漲20元。",
+        "en": "CNA said the Taiex closed up 904.1 points, about 2.4%, at 38,774.44 on Dec 29 on turnover of about NT$527.2 billion, with 846 gainers and 177 decliners. Economic Daily News said electronic components rose 4.14%; Unimicron gained 9.94%, Elite Material 8.79%, MediaTek 5.75% and Delta 5.26%, while TSMC closed up NT$20 at NT$2,140."
+      },
+      "impact": {
+        "zh-TW": "收盤數據為事實；報導未指明單一上漲原因。推論：年底作帳與跌深反彈可能是因素之一，但同日晚間美股費半跌1.94%，反彈能否延續仍需觀察。",
+        "en": "Closing data are fact; the reports cite no single cause. Inference: year-end window dressing and a rebound from earlier losses may have contributed, but the SOX fell 1.94% that night, so follow-through is uncertain."
+      },
+      "sources": [
+        {
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/afe/202612290146.aspx"
+        },
+        {
+          "publisher": "經濟日報 Economic Daily News",
+          "url": "https://money.udn.com/money/story/12509/9968700"
+        }
+      ]
+    },
+    {
+      "id": "us-stocks-dip-fed-minutes",
+      "category": "economy",
+      "published_date": "2026-12-30",
+      "published_at": "2026-12-30T06:09:00+08:00",
+      "title": {
+        "zh-TW": "聯準會紀要公布前美債殖利率攀升，美股收低、費半跌1.94%",
+        "en": "Treasury yields rise before Fed minutes; US stocks slip and SOX falls 1.94%"
+      },
+      "summary": {
+        "zh-TW": "中央社報導，美股29日收低：道瓊跌0.05%至50,455.94點，標普500跌0.34%至7,393.40點，那斯達克跌0.62%至24,936.33點，費城半導體指數跌1.94%至9,634.80點。報導指美國空襲古巴後，市場擔憂軍費與債務，美債殖利率上升；聯準會12月會議紀要預定台北時間31日凌晨3時公布。",
+        "en": "CNA said US stocks fell on Dec 29: the Dow slipped 0.05% to 50,455.94, the S&P 500 0.34% to 7,393.40, the Nasdaq 0.62% to 24,936.33 and the SOX 1.94% to 9,634.80. It linked rising Treasury yields to worries over military spending and debt after US strikes on Cuba. Fed December minutes are due 3 a.m. Taipei time on Dec 31."
+      },
+      "impact": {
+        "zh-TW": "收盤數據為事實；下跌原因為報導歸因。紀要尚未公布，內容未知。推論：費半回落可能壓抑台股半導體權值股開盤，紀要對利率路徑的訊號是近期關注點。",
+        "en": "Closing data are fact; the cause is the report's attribution. The minutes are not yet out. Inference: the SOX drop may weigh on Taiwan chip heavyweights at the open, and the minutes' rate-path signals are the near-term focus."
+      },
+      "sources": [
+        {
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/afe/202612300013.aspx"
+        }
+      ]
+    },
+    {
+      "id": "counterpoint-foundry-tsmc",
+      "category": "ai",
+      "published_date": "2026-12-30",
+      "published_at": "2026-12-30T02:42:00+08:00",
+      "title": {
+        "zh-TW": "Counterpoint估第四季晶圓代工新增營收近九成來自台積電",
+        "en": "Counterpoint estimates TSMC takes nearly 90% of Q4 added foundry revenue"
+      },
+      "summary": {
+        "zh-TW": "聯合報引述研調機構Counterpoint估計，本季全球純晶圓代工新增營收中，近九成由台積電貢獻；預估台積電第四季營收季增約14%、創單季新高，2026年營收約1,760億美元、年增約44%，高於全球純代工市場約37%的成長。台積電第四季毛利率指引中值為66%。以上均為預估或公司指引，實際財報尚未公布。",
+        "en": "UDN cited Counterpoint estimates that TSMC accounts for nearly 90% of added global pure-play foundry revenue this quarter, with Q4 revenue seen up about 14% QoQ to a record and 2026 revenue about US$176 billion, up roughly 44%, versus about 37% market growth. TSMC's Q4 gross margin guidance midpoint is 66%. All are estimates or guidance; actual results are not out."
+      },
+      "impact": {
+        "zh-TW": "市占與成長數字屬研調預估及公司指引，非已實現成果。推論：先進製程與CoWoS產能集中度高，代表台積電在AI需求中的議價地位，但海外廠稀釋與2奈米爬坡成本是毛利觀察點。",
+        "en": "Share and growth figures are research estimates and guidance, not realised results. Inference: concentration in advanced nodes and CoWoS supports TSMC's position in AI demand, while overseas-fab dilution and 2nm ramp costs are margin watch points."
+      },
+      "sources": [
         {
           "publisher": "聯合報 United Daily News",
-          "url": "https://udn.com/news/story/6811/9967553"
-        }
-      ]
-    },
-    {
-      "id": "china-ai-shifts-to-huawei",
-      "category": "ai",
-      "published_date": "2026-12-28",
-      "published_at": "2026-12-28T03:01:00+08:00",
-      "title": {
-        "zh-TW": "美收緊晶片出口之際，DeepSeek等中國AI業者加速採用華為晶片",
-        "en": "As US tightens chip curbs, DeepSeek and Chinese AI peers speed up Huawei chip adoption"
-      },
-      "summary": {
-        "zh-TW": "中央社綜合外電報導，DeepSeek於12月14日發布以輝達與華為晶片訓練的V4.1 Flash，先前華為晶片僅用於推論；月之暗面稱Kimi K3.2 Flash支援國產晶片推論。IDC數據顯示2026上半年華為在中國AI資料中心晶片市占28%、輝達34%。華為稱今年昇騰出貨逾百萬顆，路透報導其目標2027年出貨逾200萬顆；Epoch AI估華為2026年算力不到輝達4%。",
-        "en": "CNA, citing foreign media, said DeepSeek released V4.1 Flash on Dec 14, trained on Nvidia and Huawei chips, after using Huawei only for inference; Moonshot said Kimi K3.2 Flash runs on domestic chips. IDC put Huawei at 28% of China's AI data-center chip market in H1 2026 vs Nvidia's 34%. Huawei says Ascend shipments topped 1 million this year; Reuters cites a 2027 goal above 2 million."
-      },
-      "impact": {
-        "zh-TW": "模型發布與市占數據為報導事實；2027年出貨目標與算力比較屬公司目標及機構預估。推論：中國市場國產替代加速，可能削弱美系GPU在中國的份額，但HBM短缺限制華為擴產，對台廠先進製程與封裝需求的影響仍需觀察。",
-        "en": "Model releases and share data are reported fact; the 2027 target and compute comparison are goals and estimates. Inference: faster substitution may erode US GPU share in China, though HBM shortages cap Huawei, so effects on Taiwan foundry and packaging demand remain unclear."
-      },
-      "sources": [
-        {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/acn/202612280005.aspx"
-        }
-      ]
-    },
-    {
-      "id": "delta-thailand-ai-investment",
-      "category": "ai",
-      "published_date": "2026-12-28",
-      "published_at": "2026-12-28T19:15:00+08:00",
-      "title": {
-        "zh-TW": "泰國核准泰達電逾132億台幣增資，擴產AI伺服器電源與PCB",
-        "en": "Thailand approves Delta Thailand's NT$13.2B expansion for AI server power and PCBs"
-      },
-      "summary": {
-        "zh-TW": "中央社報導，泰國政府核准台達電子公司泰達電追加投資136億泰銖（約新台幣132億元），於北欖府擴大生產資料中心與AI伺服器用印刷電路板及電源系統設備。泰達電在泰雇用逾2.5萬人，2025年營收約占集團三分之一。報導引述曼谷郵報，預計2027年10月投產並出口美國大型科技公司；泰國投資促進委員會估年出口逾700億泰銖、創造逾2400個工作。",
-        "en": "CNA reported Thailand approved an extra 13.6 billion baht (about NT$13.2 billion) investment by Delta Electronics' unit Delta Thailand to expand output of PCBs and power systems for data centers and AI servers in Samut Prakan. Delta Thailand employs over 25,000 and made about a third of 2025 group revenue. Per the Bangkok Post, output is expected from October 2027, exported to big US tech firms."
-      },
-      "impact": {
-        "zh-TW": "投資核准為事實；投產時程、出口額與就業為預估。推論：產能分散至泰國有助因應關稅與客戶供應鏈要求，但新產能2027年下半年才可能貢獻，期間需觀察AI伺服器電源需求與資本支出回收。",
-        "en": "The approval is fact; start date, exports and jobs are estimates. Inference: shifting capacity to Thailand may help with tariffs and customer supply-chain demands, but new output may only contribute from late 2027, so AI power demand and capex returns matter."
-      },
-      "sources": [
-        {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612280263.aspx"
-        }
-      ]
-    },
-    {
-      "id": "tw-economy-red-light-12th",
-      "category": "economy",
-      "published_date": "2026-12-28",
-      "published_at": "2026-12-28T19:10:00+08:00",
-      "title": {
-        "zh-TW": "台灣11月景氣燈號連12紅創紀錄，國發會示警明年成長轉溫和",
-        "en": "Taiwan's economy flashes red for a record 12th month; NDC sees moderate 2027 growth"
-      },
-      "summary": {
-        "zh-TW": "Focus Taiwan報導，國發會公布11月景氣對策信號綜合分數39分、較10月減1分，仍為紅燈，連續12個月創紀錄。M1B轉為黃藍燈，股價、工業生產、出口等維持紅燈；領先指標103.08、跌0.18%，同時指標107.21、升1.02%。國發會指外資因美國AI監管與晶片管制不確定賣超台股，金融指標轉弱，但實體經濟仍有韌性、外銷訂單維持高檔。",
-        "en": "Focus Taiwan reported the NDC's November signal score was 39, down 1 from October but still red, a record 12th straight month. M1B slipped to yellow-blue; stocks, output and exports stayed red. The leading index fell 0.18% to 103.08 and the coincident index rose 1.02% to 107.21. The NDC said foreign selling on US chip-rule uncertainty hit financial gauges, but the real economy is resilient."
-      },
-      "impact": {
-        "zh-TW": "燈號與指標為官方數據；明年出口雙位數成長與成長放緩屬國發會預估。推論：領先指標走弱與TrendForce下修2027年雲端資本支出估值，顯示AI硬體動能可能由高峰轉向趨緩，基期墊高下明年第二季起數據壓力需留意。",
-        "en": "Signals and indices are official data; double-digit export growth and slowing 2027 growth are NDC forecasts. Inference: a softer leading index and TrendForce's trimmed 2027 cloud capex estimate suggest AI hardware momentum may plateau, with base effects weighing from Q2."
-      },
-      "sources": [
-        {
-          "publisher": "Focus Taiwan (CNA)",
-          "url": "https://focustaiwan.tw/business/202612280018"
-        }
-      ]
-    },
-    {
-      "id": "mistral-vibe-sandbox-breach",
-      "category": "ai",
-      "published_date": "2026-12-28",
-      "published_at": "2026-12-28T14:50:00+08:00",
-      "title": {
-        "zh-TW": "Mistral AI證實Vibe沙盒遭未授權存取，客戶程式碼恐外洩",
-        "en": "Mistral AI confirms unauthorized access to Vibe sandboxes, client code may be exposed"
-      },
-      "summary": {
-        "zh-TW": "TechNews引述法新社與彭博報導，法國Mistral AI通知客戶，11月初有入侵者存取少量Vibe沙盒，範圍限於11月3、4日建立且當時運作中的沙盒，可能含客戶GitHub原始碼、上傳檔案與對話紀錄。公司稱已在數小時內控制、撤銷遭竊系統憑證並關閉沙盒，建議客戶輪換密鑰；但無法確認各沙盒內容或遭複製資料，入侵途徑與受影響客戶數未公布。",
-        "en": "TechNews, citing AFP and Bloomberg, said Mistral AI told clients an intruder accessed a small number of Vibe sandboxes in early November created Nov 3-4, possibly holding GitHub code, uploads and chats. Mistral said it contained it in hours, revoked stolen credentials and urged secret rotation, but can't confirm what was copied; entry route and victim count are undisclosed."
-      },
-      "impact": {
-        "zh-TW": "入侵與通知為公司證實事實；外洩內容、受影響規模及令牌是否遭濫用尚未確認。推論：AI代理沙盒安全成為企業導入的新顧慮，可能帶動資安與受管雲端服務需求，但對個別台廠營收的實際影響難以量化。",
-        "en": "The intrusion and notices are confirmed; exposed data, scale and token misuse are unconfirmed. Inference: AI agent sandbox security is a new enterprise adoption concern that may lift demand for security and managed cloud services, though effects on Taiwan firms are hard to quantify."
-      },
-      "sources": [
-        {
-          "publisher": "TechNews 科技新報",
-          "url": "https://infosecu.technews.tw/2026/12/28/mistral-ai-vibe-sandbox-compromised/"
+          "url": "https://udn.com/news/story/7240/9969674"
         }
       ]
     }
   ],
   "watchlist": [
-    {
-      "symbol": "2308.TW",
-      "name": {
-        "zh-TW": "台達電",
-        "en": "Delta Electronics"
-      },
-      "sector": {
-        "zh-TW": "電子零組件／電源",
-        "en": "Electronic components / power"
-      },
-      "reason": {
-        "zh-TW": "報導直接提及其泰國子公司泰達電獲准追加投資，擴產資料中心與AI伺服器用電源設備及PCB，可觀察海外產能布局與AI電源需求。",
-        "en": "Directly named: its Thai unit won approval to expand data-center and AI-server power systems and PCBs; a watch point for overseas capacity and AI power demand."
-      },
-      "risk": {
-        "zh-TW": "新產能預計2027年10月才投產，出口與就業僅為預估；AI資本支出放緩、匯率及海外營運成本可能影響效益。",
-        "en": "New output is only expected from October 2027 and export figures are estimates; slower AI capex, FX and overseas costs could weigh on returns."
-      },
-      "article_ids": [
-        "delta-thailand-ai-investment"
-      ],
-      "relationship": "direct"
-    },
     {
       "symbol": "2330.TW",
       "name": {
@@ -165,21 +146,70 @@
       },
       "sector": {
         "zh-TW": "半導體／晶圓代工",
-        "en": "Semiconductors / foundry"
+        "en": "Semiconductors / Foundry"
       },
       "reason": {
-        "zh-TW": "中國AI業者轉向華為晶片、美國管制收緊，以及國發會提及晶片管制與雲端資本支出下修，皆與先進製程AI晶片需求相關，屬產業推論。",
-        "en": "Chinese AI firms shifting to Huawei, tighter US curbs and the NDC's note on chip controls and trimmed cloud capex all bear on advanced AI chip demand; an industry inference."
+        "zh-TW": "Counterpoint報導直接點名其第四季新增代工營收占比近九成；29日收2,140元。亦須留意出口管制法案的客戶查核要求。",
+        "en": "Directly named in Counterpoint's estimate of nearly 90% of Q4 added foundry revenue; closed at NT$2,140 on Dec 29. Export-control customer checks are also relevant."
       },
       "risk": {
-        "zh-TW": "報導未直接提及台積電；中國客戶需求變化、出口管制合規成本及雲端資本支出放緩可能影響訂單能見度。",
-        "en": "Not named in the reports; shifts in Chinese demand, export-control compliance costs and slower cloud capex could cloud order visibility."
+        "zh-TW": "費半29日跌1.94%；營收數字仍為預估，海外廠與2奈米爬坡可能稀釋毛利。",
+        "en": "SOX fell 1.94% on Dec 29; revenue figures are estimates, and overseas fabs and 2nm ramp could dilute margins."
       },
       "article_ids": [
-        "china-ai-shifts-to-huawei",
-        "tw-economy-red-light-12th"
+        "counterpoint-foundry-tsmc",
+        "us-export-control-act-taiwan",
+        "us-stocks-dip-fed-minutes"
       ],
-      "relationship": "industry_inference"
+      "relationship": "direct"
+    },
+    {
+      "symbol": "2454.TW",
+      "name": {
+        "zh-TW": "聯發科",
+        "en": "MediaTek"
+      },
+      "sector": {
+        "zh-TW": "半導體／IC設計",
+        "en": "Semiconductors / IC design"
+      },
+      "reason": {
+        "zh-TW": "經濟日報報導其29日上漲5.75%；經長同日提到台灣IC設計全球排名降至第三，產業競爭與出口合規為觀察面向。",
+        "en": "Economic Daily News reported a 5.75% gain on Dec 29; the minister said Taiwan's IC design sector fell to third globally, making competition and export compliance watch points."
+      },
+      "risk": {
+        "zh-TW": "單日大漲後波動可能加大；中國IC設計競爭與出口管制合規成本。",
+        "en": "Volatility may rise after a sharp one-day gain; Chinese IC design competition and export-control compliance costs."
+      },
+      "article_ids": [
+        "taiex-jumps-904",
+        "us-export-control-act-taiwan"
+      ],
+      "relationship": "direct"
+    },
+    {
+      "symbol": "2317.TW",
+      "name": {
+        "zh-TW": "鴻海",
+        "en": "Hon Hai (Foxconn)"
+      },
+      "sector": {
+        "zh-TW": "電子代工／AI伺服器",
+        "en": "EMS / AI servers"
+      },
+      "reason": {
+        "zh-TW": "經濟日報分析AI業者訴訟時點名為可能受影響的供應鏈廠商；屬報導推測，未有實際訂單影響。",
+        "en": "Named by Economic Daily News as a supply-chain firm that could be affected by the AI lawsuit; this is the paper's speculation, with no reported order impact."
+      },
+      "risk": {
+        "zh-TW": "若訴訟或監管延緩AI模型與算力建置，伺服器需求可能放緩；出口管制合規成本。",
+        "en": "If litigation or regulation slows AI model and compute buildout, server demand could ease; export-control compliance costs."
+      },
+      "article_ids": [
+        "us-states-sue-ai-labs",
+        "us-export-control-act-taiwan"
+      ],
+      "relationship": "direct"
     },
     {
       "symbol": "2382.TW",
@@ -188,68 +218,45 @@
         "en": "Quanta Computer"
       },
       "sector": {
-        "zh-TW": "電腦及週邊／AI伺服器",
+        "zh-TW": "電腦週邊／AI伺服器",
         "en": "Computers / AI servers"
       },
       "reason": {
-        "zh-TW": "國發會指外銷訂單維持高檔、出口紅燈，但TrendForce下修2027年雲端資本支出估值，AI伺服器代工動能為可觀察指標，屬產業推論。",
-        "en": "The NDC cites strong export orders, while TrendForce trimmed its 2027 cloud capex estimate; AI server assembly momentum is a gauge to watch, as an industry inference."
+        "zh-TW": "經濟日報在訴訟報導中點名為AI供應鏈之一；監管與訴訟發展可能影響市場對雲端資本支出的預期。",
+        "en": "Named by Economic Daily News among AI supply-chain firms in the lawsuit report; legal and regulatory developments may shape expectations for cloud capex."
       },
       "risk": {
-        "zh-TW": "報導未直接提及廣達；雲端業者資本支出下修、美國晶片新規延後資料中心建置及關稅變動可能影響出貨。",
-        "en": "Not named in the report; lower cloud capex, new US chip rules delaying data centers and tariff changes could affect shipments."
+        "zh-TW": "禁制令尚未核發，影響屬推測；客戶集中度高，且受費半走弱牽動。",
+        "en": "No injunction has been issued, so impact is speculative; high customer concentration and exposure to SOX weakness."
       },
       "article_ids": [
-        "tw-economy-red-light-12th"
+        "us-states-sue-ai-labs",
+        "us-stocks-dip-fed-minutes"
       ],
-      "relationship": "industry_inference"
+      "relationship": "direct"
     },
     {
-      "symbol": "2317.TW",
+      "symbol": "3231.TW",
       "name": {
-        "zh-TW": "鴻海",
-        "en": "Hon Hai Precision"
+        "zh-TW": "緯創",
+        "en": "Wistron"
       },
       "sector": {
-        "zh-TW": "其他電子／電子代工",
-        "en": "Electronics / EMS"
+        "zh-TW": "電子代工／AI伺服器",
+        "en": "EMS / AI servers"
       },
       "reason": {
-        "zh-TW": "景氣燈號顯示出口與工業生產維持紅燈，鴻海為AI伺服器與電子代工大廠，可作為出口動能是否延續的觀察對象，屬產業推論。",
-        "en": "Signals show exports and industrial output still red; as a major AI server and EMS maker, Hon Hai is a gauge of whether export momentum lasts, as an industry inference."
+        "zh-TW": "經濟日報在AI業者訴訟報導中點名為可能受影響的台灣供應鏈；可觀察後續法律進展與客戶動向。",
+        "en": "Named by Economic Daily News as a Taiwan supply-chain firm that could be affected by the AI lawsuit; watch legal developments and customer moves."
       },
       "risk": {
-        "zh-TW": "報導未直接提及鴻海；國發會預估明年成長轉溫和，加上地緣政治、關稅與匯率波動，可能壓抑代工毛利與訂單。",
-        "en": "Not named in the report; the NDC sees milder 2027 growth, and geopolitics, tariffs and FX swings could pressure margins and orders."
+        "zh-TW": "訴訟結果不確定；AI伺服器需求若因監管或資本支出調整放緩，營運可能受壓。",
+        "en": "Lawsuit outcome is uncertain; operations could be pressured if AI server demand slows on regulation or capex changes."
       },
       "article_ids": [
-        "tw-economy-red-light-12th",
-        "us-strikes-havana"
+        "us-states-sue-ai-labs"
       ],
-      "relationship": "industry_inference"
-    },
-    {
-      "symbol": "2412.TW",
-      "name": {
-        "zh-TW": "中華電",
-        "en": "Chunghwa Telecom"
-      },
-      "sector": {
-        "zh-TW": "通信網路／資安服務",
-        "en": "Telecom / cybersecurity services"
-      },
-      "reason": {
-        "zh-TW": "Mistral AI沙盒遭入侵凸顯AI代理資安風險，中華電旗下有資安與雲端服務業務，企業資安需求變化可作觀察，屬產業推論。",
-        "en": "The Mistral sandbox breach highlights AI agent security risk; Chunghwa runs security and cloud services, so enterprise security demand is a watch point, as an industry inference."
-      },
-      "risk": {
-        "zh-TW": "報導未提及中華電，事件發生於海外；資安業務占其營收比重有限，電信本業成長平緩，個別事件對營運影響難以量化。",
-        "en": "Not named and the incident is overseas; security is a small share of revenue, core telecom growth is flat, and single events are hard to quantify."
-      },
-      "article_ids": [
-        "mistral-vibe-sandbox-breach"
-      ],
-      "relationship": "industry_inference"
+      "relationship": "direct"
     }
   ]
 }
