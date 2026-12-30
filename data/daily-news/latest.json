@@ -1,138 +1,134 @@
 {
   "version": 1,
   "status": "ready",
-  "brief_date": "2026-12-30",
-  "generated_at": "2026-12-30T07:49:57+08:00",
+  "brief_date": "2026-12-31",
+  "generated_at": "2026-12-31T07:44:48+08:00",
   "articles": [
     {
-      "id": "us-states-sue-ai-labs",
-      "category": "ai",
-      "published_date": "2026-12-29",
-      "published_at": "2026-12-29T11:40:00+08:00",
+      "id": "fed-minutes-more-hikes",
+      "category": "economy",
+      "published_date": "2026-12-31",
+      "published_at": "2026-12-31T07:37:00+08:00",
       "title": {
-        "zh-TW": "美國四州檢察長控告OpenAI、Anthropic與Meta，要求暫停更先進模型",
-        "en": "Four US state AGs sue OpenAI, Anthropic and Meta, seeking a pause on more advanced models"
+        "zh-TW": "聯準會12月會議紀要偏鷹，多數官員認為明年仍需續升息",
+        "en": "Hawkish Fed December minutes show most officials see further hikes next year"
       },
       "summary": {
-        "zh-TW": "中央社引述路透報導，羅德島、肯塔基、新罕布夏與新墨西哥四州檢察長聯合提告，指控OpenAI、Anthropic與Meta從事極度危險活動、違反公共妨害法，請求法院在獨立審查確認安全前，禁止開發或發布更先進模型；起訴附7名現任或前任研究員宣誓證詞，指稱跳過安全審查、防諜不足。OpenAI與Anthropic否認指控，Meta不予置評。目前未見法院裁定。",
-        "en": "CNA, citing Reuters, said AGs of Rhode Island, Kentucky, New Hampshire and New Mexico jointly sued OpenAI, Anthropic and Meta under public nuisance law, asking a court to bar more advanced models until an independent review finds them safe. Sworn statements from 7 current or former researchers allege skipped safety reviews. OpenAI and Anthropic deny it; Meta declined comment. No ruling yet."
+        "zh-TW": "經濟日報整理外電指出，聯準會12月8至9日會議一致決議升息1碼至4%–4.25%，為今年第二次升息。紀要顯示幾乎所有官員認為需進一步升息，兩位認為當時升2碼亦有理由；多數官員認為通膨降溫進展停滯。點陣圖中位數預估明年再升兩碼。科技新報轉載中央社稱，紀要公布前CME FedWatch顯示1月升息機率約85%。",
+        "en": "Economic Daily News said the Fed unanimously raised rates 25bp to 4%-4.25% on Dec 8-9, its second hike this year. Minutes show nearly all officials see more hikes needed, two said 50bp could have been justified, and most see inflation progress stalled. The median dot shows two more hikes next year. Before release, CME FedWatch priced about 85% odds of a January hike."
       },
       "impact": {
-        "zh-TW": "提告與各方回應為事實；禁制令尚未核發，結果未知。經濟日報認為若禁制令成立可能影響算力建置，點名鴻海、廣達、緯創等供應鏈，此屬推測。推論：短期主要影響情緒與監管風險溢價，實際訂單變化仍待觀察。",
-        "en": "The filing and responses are fact; no injunction has been granted. Economic Daily News speculated an injunction could slow compute buildout, naming Foxconn, Quanta and Wistron. Inference: near-term effect is mainly on sentiment and regulatory risk premium; order impact is unproven."
+        "zh-TW": "升息決議與紀要內容為事實；1月升息機率為期貨市場定價，非已決定。推論：利率續升預期可能壓抑高評價科技股與舉債擴張的AI資本支出，資金成本是台股電子權值股的觀察點。",
+        "en": "The decision and minutes are fact; the January odds are futures pricing, not a decision. Inference: expectations of further hikes may weigh on richly valued tech and debt-funded AI capex, making funding costs a watch point for Taiwan tech heavyweights."
       },
       "sources": [
         {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/aopl/202612290075.aspx"
+          "publisher": "經濟日報 Economic Daily News",
+          "url": "https://money.udn.com/money/story/5599/9972232"
         },
         {
-          "publisher": "經濟日報 Economic Daily News",
-          "url": "https://money.udn.com/money/story/5612/9969645"
+          "publisher": "科技新報 TechNews（中央社）",
+          "url": "https://finance.technews.tw/2026/12/30/fed-minutes-release-market-expects-85-percent-january-rate-hike"
         }
       ]
     },
     {
-      "id": "us-export-control-act-taiwan",
+      "id": "us-stocks-fall-ai-spend-doubts",
       "category": "ai",
-      "published_date": "2026-12-29",
-      "published_at": "2026-12-29T09:54:00+08:00",
+      "published_date": "2026-12-31",
+      "published_at": "2026-12-31T06:30:00+08:00",
       "title": {
-        "zh-TW": "美晶片出口管制法案1月2日生效，經長稱對台影響中性",
-        "en": "US chip export control act takes effect Jan 2; Taiwan minister calls impact neutral"
+        "zh-TW": "升息與AI支出疑慮壓美股，道瓊跌近500點、輝達跌2.5%",
+        "en": "Rate-hike and AI-spending worries hit US stocks; Dow drops nearly 500, Nvidia falls 2.5%"
       },
       "summary": {
-        "zh-TW": "中央社報導，美國參眾兩院上週通過《現代化出口管制法案》，進一步限制中國取得先進AI晶片與算力；川普27日表示不簽署也不否決，法案將於2027年1月2日生效。經濟部長龔明鑫表示對台影響中性，主要是加強查核非法轉運，業者須承擔更多客戶查核責任與行政合規成本，AI需求不變、訂單可望持續；並稱台灣IC設計全球排名已被中國超越降至第三。",
-        "en": "CNA said Congress passed the Export Control Modernization Act last week to further curb China's access to advanced AI chips; Trump said on Dec 27 he would neither sign nor veto it, and it takes effect Jan 2, 2027. Economy Minister Kung Ming-hsin called the impact on Taiwan neutral, mainly tighter transshipment checks and higher compliance costs, and expects AI orders to continue."
+        "zh-TW": "經濟日報報導，美股30日道瓊跌1.0%至49,962.51點，標普500與那斯達克各跌0.8%，費城半導體指數跌1.5%。報導歸因於紀要偏鷹及市場對舉債支撐AI基礎建設的疑慮，並提及甲骨文據報向博通借約160億美元購買OpenAI客製晶片。輝達跌2.5%，資安股逆勢走高。台積電ADR跌0.4%至341.38美元，為連四跌。",
+        "en": "Economic Daily News said the Dow fell 1.0% to 49,962.51 on Dec 30, the S&P 500 and Nasdaq each lost 0.8% and the SOX 1.5%. It cited hawkish minutes and doubts over debt-funded AI build-outs, noting a report that Oracle is borrowing about US$16 billion from Broadcom for custom OpenAI chips. Nvidia fell 2.5%; security stocks rose. TSMC's ADR slipped 0.4% to US$341.38, a fourth straight drop."
       },
       "impact": {
-        "zh-TW": "法案通過與生效日為事實；「影響中性、訂單持續」為官員評估。推論：經由東南亞等第三地出貨比重較高的業者，合規與客戶查核成本可能上升，短期出貨節奏或受影響。",
-        "en": "Passage and the effective date are fact; 'neutral impact, orders continue' is the minister's assessment. Inference: firms shipping via third countries such as Southeast Asia may face higher compliance and verification costs and possible near-term shipment friction."
+        "zh-TW": "收盤數據為事實；下跌原因為報導歸因，甲骨文借款屬「據報」未經公司證實。推論：費半與台積電ADR走弱，可能使台股半導體權值股31日開盤承壓。",
+        "en": "Closing data are fact; causes are the paper's attribution, and the Oracle loan is an unconfirmed report. Inference: weakness in the SOX and TSMC's ADR may pressure Taiwan chip heavyweights at the Dec 31 open."
+      },
+      "sources": [
+        {
+          "publisher": "聯合報 United Daily News（經濟日報）",
+          "url": "https://udn.com/news/story/6811/9972210"
+        },
+        {
+          "publisher": "聯合報 United Daily News（經濟日報）",
+          "url": "https://udn.com/news/story/6811/9972217"
+        }
+      ]
+    },
+    {
+      "id": "taiex-up-cyber-limit-up",
+      "category": "economy",
+      "published_date": "2026-12-30",
+      "published_at": "2026-12-30T13:43:00+08:00",
+      "title": {
+        "zh-TW": "台股漲301點收39,075點，資安股受後量子密碼題材帶動漲停",
+        "en": "Taiex rises 301 points to 39,075 as cybersecurity stocks hit limit-up on PQC theme"
+      },
+      "summary": {
+        "zh-TW": "中央社報導，加權指數30日收39,075.91點，上漲301.47點、漲幅0.78%，盤中一度跌逾400點，成交值4,584.1億元、較前一日減少。台積電收2,175元漲1.64%，聯發科漲1.22%，鴻海跌1.53%。資安股安碁資訊、中華資安、全景軟體漲停，報導歸因於美國政府加速導入後量子密碼（PQC）及近期資安事件頻傳。",
+        "en": "CNA said the Taiex closed up 301.47 points, or 0.78%, at 39,075.91 on Dec 30 after falling over 400 points intraday, on lower turnover of NT$458.41 billion. TSMC rose 1.64% to NT$2,175 and MediaTek 1.22%, while Hon Hai fell 1.53%. Cybersecurity names including Chunghwa Security hit limit-up, which CNA tied to faster US adoption of post-quantum cryptography and recent security incidents."
+      },
+      "impact": {
+        "zh-TW": "收盤與漲跌幅為事實；資安漲停原因為報導歸因。推論：資金轉向具題材的防禦型族群，但同晚美股回落，年底最後交易日走勢仍待觀察，題材股漲停後波動可能放大。",
+        "en": "Closing data are fact; the security rally's cause is the report's attribution. Inference: money rotated to themed defensive groups, but US stocks fell that night, so the year's final session is uncertain and themed stocks may turn volatile after limit-up moves."
       },
       "sources": [
         {
           "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612290033.aspx"
-        },
+          "url": "https://www.cna.com.tw/news/afe/202612300121.aspx"
+        }
+      ]
+    },
+    {
+      "id": "moea-approves-nvidia-foxconn",
+      "category": "economy",
+      "published_date": "2026-12-30",
+      "published_at": "2026-12-30T18:35:00+08:00",
+      "title": {
+        "zh-TW": "經濟部核准輝達增資台灣15億元，鴻海、緯創擴大美越AI伺服器布局",
+        "en": "MOEA approves Nvidia's NT$1.5bn Taiwan injection; Foxconn and Wistron expand US, Vietnam AI server plans"
+      },
+      "summary": {
+        "zh-TW": "中央社報導，經濟部投審會30日核准11件重大投資案。輝達增資台灣子公司新台幣15億元，用於取得辦公大樓用地地上權及開發。鴻海以1.88億美元投入美國子公司，設立矽谷AI機櫃實驗室與新產品導入線，另以約2.31億美元投入兩家越南子公司建伺服器與儲存設備廠；緯創以1.5億美元增資美國子公司製造AI伺服器；台達電以5.1億美元增資香港子公司改善財務結構。",
+        "en": "CNA said the MOEA approved 11 major investment cases on Dec 30. Nvidia will inject NT$1.5 billion into its Taiwan unit for office land rights and development. Foxconn got US$188 million for a Silicon Valley AI rack lab and NPI line, plus about US$231 million for Vietnam server and storage plants. Wistron gets US$150 million for US AI servers; Delta US$510 million for a Hong Kong unit."
+      },
+      "impact": {
+        "zh-TW": "核准案與金額為事實；實際投資進度及產能尚未實現。推論：台廠持續把AI伺服器產能分散至美國與越南，可回應客戶在地化需求，但海外擴產增加資本支出與營運成本。",
+        "en": "Approvals and amounts are fact; actual spending and capacity are not yet realised. Inference: Taiwan makers keep spreading AI server capacity to the US and Vietnam to meet customer localisation, but overseas expansion raises capex and operating costs."
+      },
+      "sources": [
+        {
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/afe/202612300269.aspx"
+        }
+      ]
+    },
+    {
+      "id": "ai-odm-cash-flow-gpu-consign",
+      "category": "ai",
+      "published_date": "2026-12-30",
+      "published_at": "2026-12-30T15:30:00+08:00",
+      "title": {
+        "zh-TW": "AI伺服器擴產壓縮台廠現金流，鴻海、廣達據報洽雲端客戶自購GPU",
+        "en": "AI server expansion squeezes Taiwan ODM cash flow; Foxconn, Quanta reportedly seek customer-bought GPUs"
+      },
+      "summary": {
+        "zh-TW": "科技新報整理，截至2026年第三季的近12個月，和碩、緯創、仁寶、鴻海、廣達、英業達、智邦七家台廠自由現金流合計約負178億美元，北美四家同業合計約正32.4億美元；原因之一是台廠常須先墊付高價GPU。報導指鴻海與廣達正與雲端大廠洽談由客戶自購GPU（客供料），廣達表示2027年AI伺服器營收展望尚未納入此安排。",
+        "en": "TechNews said seven Taiwan makers incl. Pegatron, Wistron, Compal, Foxconn and Quanta had free cash flow of about -US$17.8 billion in the 12 months to Q3 2026, versus about +US$3.24 billion at four North American peers, partly as they prepay for costly GPUs. Foxconn and Quanta are reportedly discussing customer-bought GPUs; Quanta said its 2027 AI server outlook excludes this."
+      },
+      "impact": {
+        "zh-TW": "現金流數字為報導整理，客供料洽談屬報導消息、尚未定案。推論：若客供料普及，代工營收成長可能放緩，但資金壓力與庫存風險可望下降；毛利率與應收帳款變化是觀察點。",
+        "en": "Cash-flow figures are the outlet's compilation; consignment talks are reported, not finalised. Inference: wider consignment could slow ODM revenue growth but ease funding pressure and inventory risk; margins and receivables are watch points."
+      },
+      "sources": [
         {
           "publisher": "科技新報 TechNews",
-          "url": "https://technews.tw/2026/12/29/us-chip-export-controls-take-effect-ai-trend-orders-continue/"
-        }
-      ]
-    },
-    {
-      "id": "taiex-jumps-904",
-      "category": "economy",
-      "published_date": "2026-12-29",
-      "published_at": "2026-12-29T14:15:00+08:00",
-      "title": {
-        "zh-TW": "台股大漲904點收38,774點，電子零組件與聯發科領漲",
-        "en": "Taiex jumps 904 points to 38,774 led by electronic components and MediaTek"
-      },
-      "summary": {
-        "zh-TW": "中央社報導，加權指數29日收38,774.44點，上漲904.1點、漲幅約2.4%，成交值約新台幣5,272億元，上漲846家、下跌177家。經濟日報指電子零組件類股漲4.14%，欣興漲9.94%、台光電漲8.79%、聯發科漲5.75%、台達電漲5.26%，台積電收2,140元、漲20元。",
-        "en": "CNA said the Taiex closed up 904.1 points, about 2.4%, at 38,774.44 on Dec 29 on turnover of about NT$527.2 billion, with 846 gainers and 177 decliners. Economic Daily News said electronic components rose 4.14%; Unimicron gained 9.94%, Elite Material 8.79%, MediaTek 5.75% and Delta 5.26%, while TSMC closed up NT$20 at NT$2,140."
-      },
-      "impact": {
-        "zh-TW": "收盤數據為事實；報導未指明單一上漲原因。推論：年底作帳與跌深反彈可能是因素之一，但同日晚間美股費半跌1.94%，反彈能否延續仍需觀察。",
-        "en": "Closing data are fact; the reports cite no single cause. Inference: year-end window dressing and a rebound from earlier losses may have contributed, but the SOX fell 1.94% that night, so follow-through is uncertain."
-      },
-      "sources": [
-        {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612290146.aspx"
-        },
-        {
-          "publisher": "經濟日報 Economic Daily News",
-          "url": "https://money.udn.com/money/story/12509/9968700"
-        }
-      ]
-    },
-    {
-      "id": "us-stocks-dip-fed-minutes",
-      "category": "economy",
-      "published_date": "2026-12-30",
-      "published_at": "2026-12-30T06:09:00+08:00",
-      "title": {
-        "zh-TW": "聯準會紀要公布前美債殖利率攀升，美股收低、費半跌1.94%",
-        "en": "Treasury yields rise before Fed minutes; US stocks slip and SOX falls 1.94%"
-      },
-      "summary": {
-        "zh-TW": "中央社報導，美股29日收低：道瓊跌0.05%至50,455.94點，標普500跌0.34%至7,393.40點，那斯達克跌0.62%至24,936.33點，費城半導體指數跌1.94%至9,634.80點。報導指美國空襲古巴後，市場擔憂軍費與債務，美債殖利率上升；聯準會12月會議紀要預定台北時間31日凌晨3時公布。",
-        "en": "CNA said US stocks fell on Dec 29: the Dow slipped 0.05% to 50,455.94, the S&P 500 0.34% to 7,393.40, the Nasdaq 0.62% to 24,936.33 and the SOX 1.94% to 9,634.80. It linked rising Treasury yields to worries over military spending and debt after US strikes on Cuba. Fed December minutes are due 3 a.m. Taipei time on Dec 31."
-      },
-      "impact": {
-        "zh-TW": "收盤數據為事實；下跌原因為報導歸因。紀要尚未公布，內容未知。推論：費半回落可能壓抑台股半導體權值股開盤，紀要對利率路徑的訊號是近期關注點。",
-        "en": "Closing data are fact; the cause is the report's attribution. The minutes are not yet out. Inference: the SOX drop may weigh on Taiwan chip heavyweights at the open, and the minutes' rate-path signals are the near-term focus."
-      },
-      "sources": [
-        {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612300013.aspx"
-        }
-      ]
-    },
-    {
-      "id": "counterpoint-foundry-tsmc",
-      "category": "ai",
-      "published_date": "2026-12-30",
-      "published_at": "2026-12-30T02:42:00+08:00",
-      "title": {
-        "zh-TW": "Counterpoint估第四季晶圓代工新增營收近九成來自台積電",
-        "en": "Counterpoint estimates TSMC takes nearly 90% of Q4 added foundry revenue"
-      },
-      "summary": {
-        "zh-TW": "聯合報引述研調機構Counterpoint估計，本季全球純晶圓代工新增營收中，近九成由台積電貢獻；預估台積電第四季營收季增約14%、創單季新高，2026年營收約1,760億美元、年增約44%，高於全球純代工市場約37%的成長。台積電第四季毛利率指引中值為66%。以上均為預估或公司指引，實際財報尚未公布。",
-        "en": "UDN cited Counterpoint estimates that TSMC accounts for nearly 90% of added global pure-play foundry revenue this quarter, with Q4 revenue seen up about 14% QoQ to a record and 2026 revenue about US$176 billion, up roughly 44%, versus about 37% market growth. TSMC's Q4 gross margin guidance midpoint is 66%. All are estimates or guidance; actual results are not out."
-      },
-      "impact": {
-        "zh-TW": "市占與成長數字屬研調預估及公司指引，非已實現成果。推論：先進製程與CoWoS產能集中度高，代表台積電在AI需求中的議價地位，但海外廠稀釋與2奈米爬坡成本是毛利觀察點。",
-        "en": "Share and growth figures are research estimates and guidance, not realised results. Inference: concentration in advanced nodes and CoWoS supports TSMC's position in AI demand, while overseas-fab dilution and 2nm ramp costs are margin watch points."
-      },
-      "sources": [
-        {
-          "publisher": "聯合報 United Daily News",
-          "url": "https://udn.com/news/story/7240/9969674"
+          "url": "https://finance.technews.tw/2026/12/30/expansion-of-ai-server-production-triggers-financial-pressure"
         }
       ]
     }
@@ -149,41 +145,17 @@
         "en": "Semiconductors / Foundry"
       },
       "reason": {
-        "zh-TW": "Counterpoint報導直接點名其第四季新增代工營收占比近九成；29日收2,140元。亦須留意出口管制法案的客戶查核要求。",
-        "en": "Directly named in Counterpoint's estimate of nearly 90% of Q4 added foundry revenue; closed at NT$2,140 on Dec 29. Export-control customer checks are also relevant."
+        "zh-TW": "中央社報導其30日收2,175元、漲1.64%；同晚ADR跌0.4%且為連四跌，升息預期與AI支出疑慮是近期觀察面向。",
+        "en": "CNA reported it closed up 1.64% at NT$2,175 on Dec 30; its ADR fell 0.4% that night for a fourth straight drop, making rate-hike expectations and AI-spending doubts near-term watch points."
       },
       "risk": {
-        "zh-TW": "費半29日跌1.94%；營收數字仍為預估，海外廠與2奈米爬坡可能稀釋毛利。",
-        "en": "SOX fell 1.94% on Dec 29; revenue figures are estimates, and overseas fabs and 2nm ramp could dilute margins."
+        "zh-TW": "費半30日跌1.5%；聯準會若續升息，高評價半導體股評價可能受壓。",
+        "en": "The SOX fell 1.5% on Dec 30; further Fed hikes could pressure valuations of richly priced chip stocks."
       },
       "article_ids": [
-        "counterpoint-foundry-tsmc",
-        "us-export-control-act-taiwan",
-        "us-stocks-dip-fed-minutes"
-      ],
-      "relationship": "direct"
-    },
-    {
-      "symbol": "2454.TW",
-      "name": {
-        "zh-TW": "聯發科",
-        "en": "MediaTek"
-      },
-      "sector": {
-        "zh-TW": "半導體／IC設計",
-        "en": "Semiconductors / IC design"
-      },
-      "reason": {
-        "zh-TW": "經濟日報報導其29日上漲5.75%；經長同日提到台灣IC設計全球排名降至第三，產業競爭與出口合規為觀察面向。",
-        "en": "Economic Daily News reported a 5.75% gain on Dec 29; the minister said Taiwan's IC design sector fell to third globally, making competition and export compliance watch points."
-      },
-      "risk": {
-        "zh-TW": "單日大漲後波動可能加大；中國IC設計競爭與出口管制合規成本。",
-        "en": "Volatility may rise after a sharp one-day gain; Chinese IC design competition and export-control compliance costs."
-      },
-      "article_ids": [
-        "taiex-jumps-904",
-        "us-export-control-act-taiwan"
+        "taiex-up-cyber-limit-up",
+        "us-stocks-fall-ai-spend-doubts",
+        "fed-minutes-more-hikes"
       ],
       "relationship": "direct"
     },
@@ -198,16 +170,17 @@
         "en": "EMS / AI servers"
       },
       "reason": {
-        "zh-TW": "經濟日報分析AI業者訴訟時點名為可能受影響的供應鏈廠商；屬報導推測，未有實際訂單影響。",
-        "en": "Named by Economic Daily News as a supply-chain firm that could be affected by the AI lawsuit; this is the paper's speculation, with no reported order impact."
+        "zh-TW": "投審會核准其美國AI機櫃實驗室與越南伺服器廠投資；科技新報亦報導其洽談客戶自購GPU，可觀察現金流與營收認列變化。",
+        "en": "The MOEA approved its US AI rack lab and Vietnam server plant investments; TechNews also reported its talks on customer-bought GPUs, so cash flow and revenue recognition are watch points."
       },
       "risk": {
-        "zh-TW": "若訴訟或監管延緩AI模型與算力建置，伺服器需求可能放緩；出口管制合規成本。",
-        "en": "If litigation or regulation slows AI model and compute buildout, server demand could ease; export-control compliance costs."
+        "zh-TW": "近12個月自由現金流為負；海外擴產增加資本支出，30日股價下跌1.53%。",
+        "en": "Trailing 12-month free cash flow is negative; overseas expansion adds capex, and shares fell 1.53% on Dec 30."
       },
       "article_ids": [
-        "us-states-sue-ai-labs",
-        "us-export-control-act-taiwan"
+        "moea-approves-nvidia-foxconn",
+        "ai-odm-cash-flow-gpu-consign",
+        "taiex-up-cyber-limit-up"
       ],
       "relationship": "direct"
     },
@@ -222,16 +195,16 @@
         "en": "Computers / AI servers"
       },
       "reason": {
-        "zh-TW": "經濟日報在訴訟報導中點名為AI供應鏈之一；監管與訴訟發展可能影響市場對雲端資本支出的預期。",
-        "en": "Named by Economic Daily News among AI supply-chain firms in the lawsuit report; legal and regulatory developments may shape expectations for cloud capex."
+        "zh-TW": "科技新報報導其與雲端大廠洽談客供GPU，公司表示2027年AI伺服器營收展望未納入此安排；營運模式變化值得追蹤。",
+        "en": "TechNews reported its talks with hyperscalers on customer-supplied GPUs; the company said its 2027 AI server outlook excludes that, so business-model changes are worth tracking."
       },
       "risk": {
-        "zh-TW": "禁制令尚未核發，影響屬推測；客戶集中度高，且受費半走弱牽動。",
-        "en": "No injunction has been issued, so impact is speculative; high customer concentration and exposure to SOX weakness."
+        "zh-TW": "客供料若實施可能壓低營收成長；AI資本支出若因利率或融資疑慮放緩，需求可能受影響。",
+        "en": "Consignment could slow revenue growth; demand may soften if AI capex slows on rate or funding concerns."
       },
       "article_ids": [
-        "us-states-sue-ai-labs",
-        "us-stocks-dip-fed-minutes"
+        "ai-odm-cash-flow-gpu-consign",
+        "us-stocks-fall-ai-spend-doubts"
       ],
       "relationship": "direct"
     },
@@ -246,15 +219,40 @@
         "en": "EMS / AI servers"
       },
       "reason": {
-        "zh-TW": "經濟日報在AI業者訴訟報導中點名為可能受影響的台灣供應鏈；可觀察後續法律進展與客戶動向。",
-        "en": "Named by Economic Daily News as a Taiwan supply-chain firm that could be affected by the AI lawsuit; watch legal developments and customer moves."
+        "zh-TW": "投審會核准其1.5億美元增資美國子公司生產AI伺服器；科技新報列其近12個月自由現金流約負43.5億美元。",
+        "en": "The MOEA approved a US$150 million injection into its US unit for AI server manufacturing; TechNews listed its trailing 12-month free cash flow at about -US$4.35 billion."
       },
       "risk": {
-        "zh-TW": "訴訟結果不確定；AI伺服器需求若因監管或資本支出調整放緩，營運可能受壓。",
-        "en": "Lawsuit outcome is uncertain; operations could be pressured if AI server demand slows on regulation or capex changes."
+        "zh-TW": "美國擴產成本較高；負現金流下若利率續升，融資成本可能上升。",
+        "en": "US expansion carries higher costs; with negative cash flow, further rate hikes could raise funding costs."
       },
       "article_ids": [
-        "us-states-sue-ai-labs"
+        "moea-approves-nvidia-foxconn",
+        "ai-odm-cash-flow-gpu-consign"
+      ],
+      "relationship": "direct"
+    },
+    {
+      "symbol": "4938.TW",
+      "name": {
+        "zh-TW": "和碩",
+        "en": "Pegatron"
+      },
+      "sector": {
+        "zh-TW": "電子代工",
+        "en": "EMS"
+      },
+      "reason": {
+        "zh-TW": "科技新報列其近12個月自由現金流約負48.6億美元，為七家台廠中最大；可觀察客供料模式能否改善營運資金。",
+        "en": "TechNews listed its trailing 12-month free cash flow at about -US$4.86 billion, the largest gap among seven Taiwan makers; watch whether consignment models ease working capital."
+      },
+      "risk": {
+        "zh-TW": "報導未提及其參與客供料洽談，改善屬推論；升息環境下資金成本可能上升。",
+        "en": "The report does not say it is in consignment talks, so improvement is inference; funding costs may rise as rates climb."
+      },
+      "article_ids": [
+        "ai-odm-cash-flow-gpu-consign",
+        "fed-minutes-more-hikes"
       ],
       "relationship": "direct"
     }
