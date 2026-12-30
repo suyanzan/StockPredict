@@ -10,8 +10,9 @@ def scheduled_phase(now):
     local = now.astimezone(ZoneInfo("Asia/Taipei"))
     if not is_session(local.date()):
         return None
-    # Allow delayed container startup while retaining the 09:00 capture gate.
-    if local.hour == 8 and local.minute >= 10:
+    # Allow delayed container startup while retaining the 09:00 capture gate. The
+    # 07:xx ticks spread ADR attempts out so one Yahoo rate limit cannot cover them all.
+    if local.hour in (7, 8) and local.minute >= 10:
         return "preopen"
     if local.hour in (15, 17, 21) and 30 <= local.minute < 50:
         return "close"
