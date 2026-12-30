@@ -2,7 +2,7 @@ name: Capture and score predictions
 
 on:
   schedule:
-    # Pre-open collection belongs to the existing Render cron (08:10/08:30/08:50 Taipei).
+    # Pre-open collection belongs to the existing Render cron (07:10-08:50 Taipei, every 20 minutes).
     # Taipei 15:30 / 17:30 / 21:30: collect newly published closes.
     - cron: "30 7,9,13 * * 1-5"
   workflow_dispatch:

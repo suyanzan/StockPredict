@@ -11,6 +11,23 @@ def test_preopen_ticks(minute):
     assert scheduled_phase(now) == "preopen"
 
 
+@pytest.mark.parametrize("minute", [10, 30, 50])
+def test_early_preopen_ticks_use_the_taipei_weekday(minute):
+    def phase(day):
+        return scheduled_phase(datetime.fromisoformat(f"{day}T23:{minute}:00+00:00"))
+
+    assert phase("2026-11-10") == "preopen"  # Wednesday 07:xx in Taipei
+    assert phase("2026-11-08") == "preopen"  # UTC Sunday is Monday in Taipei
+    assert phase("2026-11-13") is None  # UTC Friday is Saturday in Taipei
+
+
+def test_sunday_ticks_added_by_the_weekday_range_stay_idle():
+    for hour in (0, 1, 7, 9, 13):
+        for minute in (10, 30, 50):
+            now = datetime.fromisoformat(f"2026-11-08T{hour:02}:{minute}:00+00:00")
+            assert scheduled_phase(now) is None
+
+
 @pytest.mark.parametrize("hour", [7, 9, 13])
 def test_afternoon_intersections(hour):
     for minute in (10, 30, 50):
