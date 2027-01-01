@@ -1,138 +1,126 @@
 {
   "version": 1,
   "status": "ready",
-  "brief_date": "2027-01-01",
-  "generated_at": "2027-01-01T07:44:28+08:00",
+  "brief_date": "2027-01-02",
+  "generated_at": "2027-01-02T07:54:56+08:00",
   "articles": [
     {
-      "id": "us-stocks-year-end-fourth-loss",
+      "id": "tsmc-investor-conference-jan14",
+      "category": "ai",
+      "published_date": "2027-01-01",
+      "published_at": "2027-01-01T10:32:00+08:00",
+      "title": {
+        "zh-TW": "台積電1月14日法說會登場，市場聚焦2027年展望與資本支出",
+        "en": "TSMC to hold investor conference Jan 14; focus on 2027 outlook and capex"
+      },
+      "summary": {
+        "zh-TW": "中央社報導，台積電預定1月14日舉行法說會。台經院研究員劉佩真指出，AI伺服器與代理式AI需求、先進製程漲價及2奈米營收占比提升是關注重點；毛利率則面臨先進製程價格支撐與2奈米折舊、海外廠稀釋的拉鋸。市場關注2027年資本支出是否創新高，約800億至850億美元、可能逼近900億美元。報導並提及美國出口管制新法1月2日生效。",
+        "en": "CNA said TSMC holds its investor conference Jan 14. TIER's Liu Pei-chen cited AI server demand, advanced-node price rises and a growing 2nm share as key themes, with margins torn between pricing and 2nm depreciation plus overseas dilution. Investors watch whether 2027 capex hits a record US$80-85 billion, possibly near US$90 billion. A new US export-control law takes effect Jan 2."
+      },
+      "impact": {
+        "zh-TW": "法說會日期為已排定活動；資本支出金額與毛利率走向皆為分析師預估，尚未由公司公布。推論：法說會前市場可能對設備、先進封裝供應鏈的資本支出指引較為敏感。",
+        "en": "The Jan 14 date is a scheduled event; capex figures and margin trends are analyst estimates, not company guidance. Inference: equipment and advanced-packaging suppliers may be sensitive to capex expectations ahead of the call."
+      },
+      "sources": [
+        {
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/afe/202701010062.aspx"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-ai-substrate-suppliers",
+      "category": "ai",
+      "published_date": "2027-01-01",
+      "published_at": "2027-01-01T14:05:00+08:00",
+      "title": {
+        "zh-TW": "韓媒：輝達擬投資約68億美元助三星電機擴AI基板，欣興為三大供應商之一",
+        "en": "Korean media: Nvidia may invest about US$6.8bn in Samsung Electro-Mechanics substrates; Unimicron among three suppliers"
+      },
+      "summary": {
+        "zh-TW": "中央社引述韓國經濟日報匿名消息，輝達準備投資約68億美元，支援三星電機在世宗、釜山興建高階AI晶片封裝基板新廠。輝達2025年10月已宣布三星電機、日本Ibiden與台灣欣興為基板合作夥伴，並表示透過三家供應商，預期三年內可用基板產能達目前2.5倍。",
+        "en": "Citing unnamed sources in the Korea Economic Daily, CNA said Nvidia may invest about US$6.8 billion to help Samsung Electro-Mechanics build AI substrate plants in Sejong and Busan. In October 2025 Nvidia named Samsung Electro-Mechanics, Japan's Ibiden and Taiwan's Unimicron as substrate partners and said it expects substrate capacity to reach 2.5 times current levels within three years."
+      },
+      "impact": {
+        "zh-TW": "68億美元投資為韓媒引述消息，未獲證實；三家合作夥伴與2.5倍產能目標為輝達先前公布。推論：AI基板供應擴大可能加劇台日韓載板廠競爭，亦可能緩解封裝瓶頸。",
+        "en": "The US$6.8 billion figure is an unconfirmed media report; the three partners and 2.5x capacity goal were announced by Nvidia earlier. Inference: expanded substrate supply could intensify competition among Taiwan, Japan and Korea makers while easing packaging bottlenecks."
+      },
+      "sources": [
+        {
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/afe/202701013003.aspx"
+        }
+      ]
+    },
+    {
+      "id": "taiwan-2026-growth-new-year-address",
       "category": "economy",
       "published_date": "2027-01-01",
-      "published_at": "2027-01-01T07:13:00+08:00",
+      "published_at": "2027-01-01T10:59:00+08:00",
       "title": {
-        "zh-TW": "美股封關連四黑，標普500全年漲約6%、費半全年漲31.9%",
-        "en": "US stocks end 2026 with a fourth straight loss; S&P 500 up about 6% for the year, SOX up 31.9%"
+        "zh-TW": "總統新年談話：2026年經濟成長估13.28%、出口首破9,000億美元",
+        "en": "New Year address: Taiwan's 2026 growth estimated at 13.28%, exports top US$900bn"
       },
       "summary": {
-        "zh-TW": "中央社與經濟日報報導，美股12月31日道瓊跌0.88%至49,520.78點，標普500跌0.90%至7,265.61點，那斯達克跌0.96%，費城半導體指數跌1.6%。三大指數連四日下跌；全年標普500漲約6.1%、那斯達克約5.4%、道瓊約3%，為2022年以來最小年度漲幅。經濟日報指出，川普據報考慮再度空襲伊朗推升油價與美債殖利率。美股1月1日休市。",
-        "en": "CNA and Economic Daily News said the Dow fell 0.88% to 49,520.78 on Dec 31, the S&P 500 0.90% to 7,265.61, the Nasdaq 0.96% and the SOX 1.6%, a fourth straight decline. For 2026 the S&P rose about 6.1%, Nasdaq 5.4% and Dow 3%, the smallest gains since 2022. The paper said reports Trump was weighing new strikes on Iran lifted oil and Treasury yields. US markets are closed Jan 1."
+        "zh-TW": "中央社報導，賴清德總統元旦談話指出，台灣2026年經濟成長率估計13.28%，出口突破9,000億美元創新高，並超越中國成為美國第三大進口來源。政策方向包括推動AI基本法與智慧國家行動計畫，以公私協力10年投入約1,000億美元建置主權AI基礎設施與2GW先進算力，並自今年起每年編列250億元協助中小企業導入AI。",
+        "en": "CNA said President Lai put Taiwan's 2026 growth at an estimated 13.28%, with exports topping a record US$900 billion and Taiwan passing China as the third-largest source of US imports. Plans include the AI Basic Act, about US$100 billion over 10 years via public-private partnership for sovereign AI infrastructure and 2 GW of compute, and NT$25 billion a year to help SMEs adopt AI."
       },
       "impact": {
-        "zh-TW": "收盤與全年漲幅為事實；空襲伊朗為「據報考慮」，未經證實。推論：費半跌幅大於大盤、油價與殖利率上升，可能使台股2027年首個交易日的半導體權值股開盤承壓。",
-        "en": "Closes and annual gains are fact; the Iran strike is a reported consideration, not confirmed. Inference: the SOX underperforming plus higher oil and yields may weigh on Taiwan chip heavyweights at the first 2027 session."
+        "zh-TW": "成長率與出口為談話中引用的估計或初步數字；AI基礎建設投資為政策規劃，尚未執行完成。推論：主權AI算力規劃可能為本地伺服器、電源與資料中心相關產業提供中長期需求題材。",
+        "en": "Growth and export figures are estimates or preliminary numbers cited in the speech; the AI infrastructure spending is a plan, not completed. Inference: sovereign AI compute plans may offer longer-term demand themes for local server, power and data center suppliers."
       },
       "sources": [
         {
           "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202701010018.aspx"
-        },
-        {
-          "publisher": "聯合報 United Daily News（經濟日報）",
-          "url": "https://udn.com/news/story/6811/9974321"
+          "url": "https://www.cna.com.tw/news/aipl/202701010071.aspx"
         }
       ]
     },
     {
-      "id": "taiex-2026-record-point-gain",
-      "category": "economy",
-      "published_date": "2026-12-31",
-      "published_at": "2026-12-31T13:47:00+08:00",
-      "title": {
-        "zh-TW": "台股封關跌240點收38,835點，全年大漲9,872點創紀錄；外資全年賣超3.5兆元",
-        "en": "Taiex ends 2026 down 240 points at 38,835 but posts a record 9,872-point annual gain; foreigners sold NT$3.5tn"
-      },
-      "summary": {
-        "zh-TW": "中央社報導，加權指數12月31日收38,835.27點，下跌240.64點，盤中一度跌逾500點，成交值約5,356.6億元；報導歸因美股走弱。全年上漲9,871.67點、約34.1%，為史上最大年度漲點。台積電收2,150元跌1.15%，聯發科漲0.54%，鴻海跌0.44%，台達電漲2.29%。外資當日賣超約214.7億元，全年賣超約3.5兆元，創紀錄。",
-        "en": "CNA said the Taiex closed down 240.64 points at 38,835.27 on Dec 31 after falling over 500 intraday; CNA cited US weakness. It rose 9,871.67 points, about 34.1%, in 2026, a record point gain. TSMC fell 1.15% to NT$2,150, MediaTek rose 0.54%, Hon Hai fell 0.44% and Delta rose 2.29%. Foreigners sold about NT$21.5 billion that day and a record NT$3.5 trillion for the year."
-      },
-      "impact": {
-        "zh-TW": "收盤、全年漲點與法人買賣超為事實。推論：外資全年大幅賣超但指數仍創漲點紀錄，顯示內資承接力道強；若外資賣壓延續至新年度，權值股波動可能放大。",
-        "en": "Closes, annual gain and flows are fact. Inference: record gains despite record foreign selling suggest strong local buying; if foreign selling continues into the new year, heavyweight volatility may rise."
-      },
-      "sources": [
-        {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612310136.aspx"
-        },
-        {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612310215.aspx"
-        }
-      ]
-    },
-    {
-      "id": "us-refined-copper-tariff",
-      "category": "economy",
-      "published_date": "2026-12-31",
-      "published_at": "2026-12-31T12:35:00+08:00",
-      "title": {
-        "zh-TW": "美國精煉銅15%關稅元旦上路、2028年升至30%，銅價一度大漲",
-        "en": "US 15% refined-copper tariff takes effect Jan 1, rising to 30% in 2028; copper prices spike"
-      },
-      "summary": {
-        "zh-TW": "中央社報導，美國依《貿易擴張法》第232條對進口精煉銅及銅合金課徵15%關稅，2027年1月1日生效，2028年提高至30%；商務部預計數週內提議擴大至更多銅衍生品。倫敦銅31日盤中一度漲約8.5%，紐約銅一度飆漲18%。經濟日報報導，華新、大亞等國內線纜業者表示產品多以銅價加工費計價。",
-        "en": "CNA said the US imposed a 15% Section 232 tariff on imported refined copper and copper alloys effective Jan 1, 2027, rising to 30% in 2028, with more derivatives possibly added. LME copper rose as much as 8.5% on Dec 31 and Comex up to 18%. Economic Daily News said Taiwan cable makers such as Walsin Lihwa and Ta Ya mostly price products on copper plus processing fees."
-      },
-      "impact": {
-        "zh-TW": "關稅稅率與生效日為事實；全球銅供應鏈重組、銅價維持高檔為分析師預估。推論：線纜業者可能隨銅價調整售價，但缺乏價格調整條款的長約可能面臨成本壓力。",
-        "en": "Tariff rates and dates are fact; supply-chain reshuffling and sustained high prices are analyst expectations. Inference: cable makers may pass on copper costs, but long contracts without price-adjustment clauses could face cost pressure."
-      },
-      "sources": [
-        {
-          "publisher": "中央社 CNA",
-          "url": "https://www.cna.com.tw/news/afe/202612313001.aspx"
-        },
-        {
-          "publisher": "聯合報 United Daily News（經濟日報）",
-          "url": "https://udn.com/news/story/6811/9974043"
-        }
-      ]
-    },
-    {
-      "id": "google-tpu-output-match-nvidia",
+      "id": "new-york-raise-act-effective",
       "category": "ai",
-      "published_date": "2026-12-31",
-      "published_at": "2026-12-31T03:36:00+08:00",
+      "published_date": "2027-01-01",
+      "published_at": "2027-01-01T22:26:00+08:00",
       "title": {
-        "zh-TW": "外電：Google明年TPU投片量估追平輝達，聯發科為TPU關鍵夥伴",
-        "en": "Report: Google's 2027 TPU wafer output may match Nvidia's; MediaTek a key TPU partner"
+        "zh-TW": "紐約州AI安全法RAISE生效，重大安全事件須72小時內通報",
+        "en": "New York's RAISE AI safety law takes effect; critical incidents must be reported within 72 hours"
       },
       "summary": {
-        "zh-TW": "經濟日報引述路透報導，知情人士估計Google明年在台積電等代工廠的TPU投片量將與輝達大致相當，Meta據報同意租用Google明年大部分TPU產能。聯發科為TPU v8、v9主要合作夥伴，9月起小量出貨首款AI加速器，預期第四季相關營收約25億美元，目標拿下2027年約160億美元區間上緣。Google不予置評，台積電表示不評論市場傳聞。",
-        "en": "Citing Reuters, Economic Daily News said sources expect Google's 2027 TPU wafer output at foundries such as TSMC to roughly match Nvidia's and Meta reportedly will rent most of its TPU capacity. MediaTek, a key TPU v8/v9 partner, expects about US$2.5 billion Q4 revenue and targets the top of a roughly US$16 billion 2027 range. Google declined comment; TSMC does not comment on rumours."
+        "zh-TW": "聯合新聞網轉載中央社報導，紐約州《負責任人工智慧安全與教育法》（RAISE）1月1日生效。前沿AI開發商須在72小時內通報重大安全事件，並於發布新模型時公開透明度報告；年營收逾5億美元的大型開發商須公布安全框架、每季提交災難性風險評估並登記。州長辦公室表示Anthropic、Google、Meta、微軟、OpenAI與SpaceX已完成登記。首次違規最高罰100萬美元，再犯最高300萬美元。",
+        "en": "UDN (via CNA) said New York's RAISE Act took effect Jan 1. Frontier AI developers must report critical safety incidents within 72 hours and publish model transparency reports; those with over US$500M revenue must also publish safety frameworks, file quarterly risk assessments and register. Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX have registered. Fines reach US$1M, US$3M for repeats."
       },
       "impact": {
-        "zh-TW": "投片量追平為匿名人士預估，Meta租用屬報導消息，皆未獲公司證實。推論：AI加速器供應來源分散，可能使ASIC設計服務與晶圓代工需求更多元，但輝達體系供應鏈的訂單分配可能變動。",
-        "en": "The output parity is an anonymous estimate and the Meta deal is reported, neither confirmed. Inference: diversifying AI accelerators could broaden ASIC and foundry demand while reshuffling orders in Nvidia's supply chain."
+        "zh-TW": "法律生效、義務與罰則為事實。推論：州層級監管增加前沿模型開發商的合規成本與揭露要求，可能影響新模型發布節奏，但對硬體需求的直接影響尚不明確。",
+        "en": "The law, duties and penalties are fact. Inference: state-level rules add compliance and disclosure burdens for frontier developers and may affect release cadence, though the direct effect on hardware demand is unclear."
       },
       "sources": [
         {
-          "publisher": "經濟日報 Economic Daily News（路透）",
-          "url": "https://money.udn.com/money/story/5612/9971946"
+          "publisher": "聯合新聞網 UDN（中央社）",
+          "url": "https://udn.com/news/story/6813/9975412"
         }
       ]
     },
     {
-      "id": "nvidia-neocloud-2027-risks",
+      "id": "jeffries-calls-ai-development-pause",
       "category": "ai",
-      "published_date": "2026-12-31",
-      "published_at": "2026-12-31T10:55:00+08:00",
+      "published_date": "2027-01-02",
+      "published_at": "2027-01-02T05:33:00+08:00",
       "title": {
-        "zh-TW": "輝達深度投資Neocloud雲端新創，分析師預估2027年恐現併購潮",
-        "en": "Nvidia's deep ties to neoclouds draw warnings of 2027 consolidation"
+        "zh-TW": "美眾院候任議長傑佛瑞斯籲暫停先進AI模型開發，直到安全獲保障",
+        "en": "Incoming House Speaker Jeffries urges pausing advanced AI development until safety is assured"
       },
       "summary": {
-        "zh-TW": "科技新報引述The Verge及PitchBook資料，輝達投資CoreWeave、Crusoe、Lambda、Nebius、Nscale等多家AI雲端業者，同時是其GPU供應商。Nscale已於12月暫停西維吉尼亞州8GW資料中心計畫；CoreWeave季報將相關承諾自360億美元下修至320億美元。SemiAnalysis分析師預估2027年至少有四宗、各逾5億美元的AI雲端併購。",
-        "en": "TechNews, citing The Verge and PitchBook, said Nvidia has invested in CoreWeave, Crusoe, Lambda, Nebius, Nscale and others while also supplying their GPUs. Nscale paused an 8 GW West Virginia data center in December, and CoreWeave's filing cut related commitments from US$36 billion to US$32 billion. A SemiAnalysis analyst forecasts at least four AI cloud deals of over US$500 million each in 2027."
+        "zh-TW": "中央社引述外媒報導，民主黨將於1月3日接掌國會，候任眾議院議長傑佛瑞斯接受金融時報訪問表示，先進AI模型開發應放慢，並在以美國人民與全人類安全為核心前暫停。他表示密切關注市場對AI泡沫的疑慮，上月曾支持對先進模型進行強制獨立安全測試，並主張禁止以AI進行監控。報導指奧特曼、阿莫迪、馬斯克、皮查伊與祖克柏預計下月赴眾院能源與商業委員會作證。",
+        "en": "CNA said Democrats take control of Congress Jan 3, and incoming House Speaker Hakeem Jeffries told the Financial Times advanced AI development should slow and pause until centered on public safety. He is watching AI bubble concerns, backed mandatory independent safety testing last month and favors banning AI surveillance. Top AI CEOs are expected to testify to a House committee next month."
       },
       "impact": {
-        "zh-TW": "投資關係與專案暫停為報導事實；併購潮為分析師預估。推論：若融資收緊導致中小型AI雲端業者縮減資料中心建置，伺服器與零組件需求的能見度可能下降。",
-        "en": "Investments and the project pause are reported fact; the M&A wave is an analyst forecast. Inference: if tighter funding makes smaller AI clouds cut data center builds, visibility for server and component demand may decline."
+        "zh-TW": "發言內容為事實，但尚非立法；作證為預定活動。推論：美國聯邦AI監管政策不確定性升高，可能增加AI相關類股的評價波動。",
+        "en": "The remarks are fact but not legislation; the hearings are scheduled. Inference: higher uncertainty over federal AI regulation may add valuation volatility to AI-related stocks."
       },
       "sources": [
         {
-          "publisher": "科技新報 TechNews",
-          "url": "https://technews.tw/2026/12/31/nvidia-funded-an-explosion-of-ai-companies-now-it-might-leave-them-hanging/"
+          "publisher": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/aopl/202701020006.aspx"
         }
       ]
     }
@@ -149,43 +137,88 @@
         "en": "Semiconductors / Foundry"
       },
       "reason": {
-        "zh-TW": "封關日收2,150元跌1.15%；外電指Google TPU於台積電等代工廠投片量估追平輝達，客戶組合變化值得追蹤。",
-        "en": "Closed down 1.15% at NT$2,150 on Dec 31; reports say Google's TPU output at foundries like TSMC may match Nvidia's, so customer-mix shifts are worth tracking."
+        "zh-TW": "1月14日法說會將揭露2027年展望與資本支出，分析師聚焦2奈米占比、先進製程價格與毛利率走向。",
+        "en": "Its Jan 14 investor conference will give 2027 outlook and capex; analysts focus on 2nm share, advanced-node pricing and margins."
       },
       "risk": {
-        "zh-TW": "費半12月31日跌1.6%；台積電不評論傳聞，TPU預估未經證實；外資賣壓若延續可能加大波動。",
-        "en": "The SOX fell 1.6% on Dec 31; TSMC does not comment on rumours and the TPU estimate is unconfirmed; continued foreign selling could add volatility."
+        "zh-TW": "資本支出與毛利率數字為分析師預估；2奈米折舊、海外廠稀釋及美國出口管制新法可能帶來壓力。",
+        "en": "Capex and margin figures are analyst estimates; 2nm depreciation, overseas dilution and new US export controls may weigh."
       },
       "article_ids": [
-        "taiex-2026-record-point-gain",
-        "google-tpu-output-match-nvidia",
-        "us-stocks-year-end-fourth-loss"
+        "tsmc-investor-conference-jan14"
       ],
       "relationship": "direct"
     },
     {
-      "symbol": "2454.TW",
+      "symbol": "3037.TW",
       "name": {
-        "zh-TW": "聯發科",
-        "en": "MediaTek"
+        "zh-TW": "欣興",
+        "en": "Unimicron"
       },
       "sector": {
-        "zh-TW": "半導體／IC設計",
-        "en": "Semiconductors / IC design"
+        "zh-TW": "電子零組件／IC載板",
+        "en": "Electronic components / IC substrates"
       },
       "reason": {
-        "zh-TW": "報導指其為Google TPU v8、v9主要夥伴，目標2027年約160億美元AI加速器區間上緣；封關日股價漲0.54%。",
-        "en": "Reported as a key partner on Google TPU v8 and v9, targeting the top of a roughly US$16 billion 2027 AI accelerator range; shares rose 0.54% on Dec 31."
+        "zh-TW": "報導指其為輝達三大AI基板合作夥伴之一，輝達預期三年內基板可用產能達目前2.5倍。",
+        "en": "Reported as one of Nvidia's three AI substrate partners; Nvidia expects substrate capacity to reach 2.5 times current levels in three years."
       },
       "risk": {
-        "zh-TW": "營收目標屬公司預期、尚未實現；ASIC量產進度與客戶集中度風險。",
-        "en": "Revenue targets are expectations, not results; ASIC ramp timing and customer concentration are risks."
+        "zh-TW": "輝達若大額投資三星電機擴產，台日韓同業競爭可能加劇；報導未提及欣興相關投資金額。",
+        "en": "If Nvidia funds Samsung Electro-Mechanics' expansion, regional competition may intensify; no investment figure for Unimicron was reported."
       },
       "article_ids": [
-        "google-tpu-output-match-nvidia",
-        "taiex-2026-record-point-gain"
+        "nvidia-ai-substrate-suppliers"
       ],
       "relationship": "direct"
+    },
+    {
+      "symbol": "3189.TW",
+      "name": {
+        "zh-TW": "景碩",
+        "en": "Kinsus Interconnect"
+      },
+      "sector": {
+        "zh-TW": "電子零組件／IC載板",
+        "en": "Electronic components / IC substrates"
+      },
+      "reason": {
+        "zh-TW": "產業推論：AI基板產能擴張為產業趨勢，台灣載板同業的供需與報價變化值得觀察。",
+        "en": "Industry inference: AI substrate capacity expansion is an industry trend, so supply, demand and pricing for Taiwan substrate peers are worth watching."
+      },
+      "risk": {
+        "zh-TW": "本則報導未直接提及景碩；新增產能可能壓抑報價，且AI需求若放緩將影響訂單。",
+        "en": "The report does not mention Kinsus; new capacity may pressure pricing, and slower AI demand would affect orders."
+      },
+      "article_ids": [
+        "nvidia-ai-substrate-suppliers"
+      ],
+      "relationship": "industry_inference"
+    },
+    {
+      "symbol": "2382.TW",
+      "name": {
+        "zh-TW": "廣達",
+        "en": "Quanta Computer"
+      },
+      "sector": {
+        "zh-TW": "電腦及週邊設備／AI伺服器",
+        "en": "Computers / AI servers"
+      },
+      "reason": {
+        "zh-TW": "產業推論：政府規劃主權AI基礎設施與2GW算力，且AI伺服器需求被列為台積電展望重點，伺服器代工需求可觀察。",
+        "en": "Industry inference: government plans for sovereign AI infrastructure and 2 GW of compute, plus AI server demand cited in TSMC's outlook, make server demand worth watching."
+      },
+      "risk": {
+        "zh-TW": "主權AI投資為政策規劃、時程未定；美國AI監管不確定性與AI泡沫疑慮可能影響客戶資本支出。",
+        "en": "Sovereign AI spending is a plan with uncertain timing; US AI regulatory uncertainty and bubble concerns may affect client capex."
+      },
+      "article_ids": [
+        "taiwan-2026-growth-new-year-address",
+        "tsmc-investor-conference-jan14",
+        "jeffries-calls-ai-development-pause"
+      ],
+      "relationship": "industry_inference"
     },
     {
       "symbol": "2308.TW",
@@ -198,65 +231,17 @@
         "en": "Electronic components / Power"
       },
       "reason": {
-        "zh-TW": "封關日逆勢漲2.29%收1,115元，為四大權值股中漲幅最大；AI資料中心電源需求是觀察面向。",
-        "en": "Rose 2.29% to NT$1,115 on Dec 31, the best of four heavyweights; AI data center power demand is a watch point."
+        "zh-TW": "產業推論：2GW先進算力規劃涉及資料中心電力與散熱需求，電源供應商為可觀察面向。",
+        "en": "Industry inference: a 2 GW compute plan implies data center power and cooling needs, making power suppliers a watch point."
       },
       "risk": {
-        "zh-TW": "若AI雲端業者因融資收緊縮減建置，資料中心相關需求可能放緩（推論）；銅價上漲可能推升材料成本。",
-        "en": "If AI clouds cut builds on tighter funding, data center demand may slow (inference); higher copper may lift material costs."
+        "zh-TW": "談話未點名特定廠商；政策落實進度、電力供給限制及AI需求變化皆具不確定性。",
+        "en": "The address named no companies; policy execution, power supply limits and AI demand shifts are all uncertain."
       },
       "article_ids": [
-        "taiex-2026-record-point-gain",
-        "nvidia-neocloud-2027-risks",
-        "us-refined-copper-tariff"
+        "taiwan-2026-growth-new-year-address"
       ],
-      "relationship": "direct"
-    },
-    {
-      "symbol": "1605.TW",
-      "name": {
-        "zh-TW": "華新",
-        "en": "Walsin Lihwa"
-      },
-      "sector": {
-        "zh-TW": "電線電纜",
-        "en": "Wires & cables"
-      },
-      "reason": {
-        "zh-TW": "經濟日報點名為國內線纜業者之一；美國精煉銅關稅上路、銅價大漲，可觀察售價與庫存價值變化。",
-        "en": "Named by Economic Daily News among Taiwan cable makers; with the US copper tariff in force and prices surging, watch pricing and inventory value."
-      },
-      "risk": {
-        "zh-TW": "銅價波動劇烈；缺乏價格調整條款的長約可能面臨成本壓力。",
-        "en": "Copper prices are highly volatile; long contracts without price-adjustment clauses may face cost pressure."
-      },
-      "article_ids": [
-        "us-refined-copper-tariff"
-      ],
-      "relationship": "direct"
-    },
-    {
-      "symbol": "1609.TW",
-      "name": {
-        "zh-TW": "大亞",
-        "en": "Ta Ya Electric Wire & Cable"
-      },
-      "sector": {
-        "zh-TW": "電線電纜",
-        "en": "Wires & cables"
-      },
-      "reason": {
-        "zh-TW": "經濟日報點名為國內線纜業者之一；業者表示產品多以銅價加工費計價，高壓電纜長期需求受AI資料中心與電網帶動。",
-        "en": "Named by Economic Daily News among Taiwan cable makers; the industry prices on copper plus fees, with long-term high-voltage demand cited from AI data centers and grids."
-      },
-      "risk": {
-        "zh-TW": "銅價上漲帶動營收屬業者說法，不代表獲利提升；銅價回落可能造成庫存損失。",
-        "en": "Revenue gains from copper are the industry's view and need not lift profit; a copper pullback could cause inventory losses."
-      },
-      "article_ids": [
-        "us-refined-copper-tariff"
-      ],
-      "relationship": "direct"
+      "relationship": "industry_inference"
     }
   ]
 }
